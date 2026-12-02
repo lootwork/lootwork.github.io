@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software Engineer, Infrastructure — Griffin | LOOTWORK</title>
+<meta name="description" content="ABOUT GRIFFIN
+
+Hi, we’re Griffin. We’re a fully regulated UK bank that powers the accounts and payments offerings of product-led fintechs and platforms like Uber,…">
+<link rel="canonical" href="https://lootwork.github.io/job/ab-griffin-4c417ad4-4095-4871-8842-e7051d70e437/">
+<meta property="og:site_name" content="LOOTWORK">
+<meta property="og:title" content="Software Engineer, Infrastructure — Griffin | LOOTWORK">
+<meta property="og:description" content="ABOUT GRIFFIN
+
+Hi, we’re Griffin. We’re a fully regulated UK bank that powers the accounts and payments offerings of product-led fintechs and platforms like Uber,…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lootwork.github.io/job/ab-griffin-4c417ad4-4095-4871-8842-e7051d70e437/">
+<meta property="og:image" content="https://lootwork.github.io/og.png">
+<meta name="theme-color" content="#0c0a1a">
+<script>
+  // Ставим тему до отрисовки, иначе страница мигнёт тёмным и станет светлой.
+  // Фигурные скобки удвоены: этот кусок лежит внутри f-строки Python.
+  try {
+    var t = localStorage.getItem("theme");
+    if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+    if (t === "light") {
+      document.querySelector('meta[name="theme-color"]').setAttribute("content", "#f6f5fb");
+    }
+  } catch (e) {}
+</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "JobPosting", "title": "Software Engineer, Infrastructure", "description": "ABOUT GRIFFIN\n\nHi, we’re Griffin. We’re a fully regulated UK bank that powers the accounts and payments offerings of product-led fintechs and platforms like Uber, Yonder, Prosper, and Sidekick. By doing the heavy lifting behind the scenes, our customers can focus on what they do best - delivering amazing customer experiences.\n\nWe’ve grown rapidly since our launch in 2024, and today provide the banking backbone behind products in remittance, payroll, wealth, insurance, proptech, payments, neobanking and more.\n\nWe’re moving into card issuing, stablecoin infrastructure, and agentic finance next as we continue to support the next generation of product-led companies.\n\nLearn more about what we do https://griffin.com\n\nOUR CULTURE\n\nWe believe that smart, motivated, conscientious people thrive in high-trust, high-autonomy environments and have done our best to create such an environment at Griffin. People who thrive here don’t require much hand-holding, and go out of their way to figure out how to contribute in the most valuable way possible.\n\nWe've been remote-first since we were established in 2017 and we remain so today. Work here is asynchronous and fully flexible - because we want to be a part of your life in a way that helps you to get the most out of both your work and home life.\n\nWe understand that our culture and ways of working aren’t for everyone, and we’re very intentional about our hiring process as a result. We won't hire people who don’t seem like a strong fit for our core values, even if they're otherwise extremely qualified.\n\nOur strong culture has helped us to remain a mission-driven company as we have scaled, and gives our people a clear, explicit operating framework and the space to focus on delivering real value for our customers.\n\nLearn more about our culture. https://griffin.com/culture\n\nWHY THIS ROLE IS DIFFERENT\n\nGriffin is a bank built by engineers. Rather than buying a core banking platform and configuring it, we built our own, and we run it on infrastructure we operate ourselves.\n\nYou won't be looking after one slice of a stack that a vendor or another team controls. Together with the rest of the team, you'll own the whole system the bank runs on: our FoundationDB clusters, Kubernetes, the build farm, the deployment pipeline, and the hardware we run in third-party data centres alongside AWS. Whether it's upgrading a live database without downtime or failing over between sites, it's ours to design and build.\n\nAs a bank, we also have to show our regulators that all of this is operationally resilient. The bar is high, and so is the impact of getting it right.\n\nTHE TEAM\n\nThere are three of us: two engineers and me (Peter). We sit within Craft and work closely with Allen Rohner, our CTO and Founder.\n\nLike every team at Griffin, we're small on purpose. It keeps us focused, gives everyone clear ownership and means we spend our time building rather than coordinating.\n\nHOW WE MAKE DECISIONS\n\nAt Griffin, product decides why we build something and engineers decide how. In Infrastructure, most of the technical decisions are ours.\n\nWe explore several solutions before we pick one. We write RFCs, build proofs of concept and run experiments to validate our approach. We don't rush this stage, because shortcuts taken early tend to become technical and regulatory debt later.\n\nOnce we commit, we choose maintainability over cleverness, observability over hoping it works, and scalability over premature optimisation. We take the time to ship quality work rather than chase arbitrary deadlines. Once something is live, we refactor the rough edges rather than polish what already works.\n\nWHAT YOU'LL WORK ON DAY TO DAY\n\nYou'll write the infrastructure the bank runs on, both in the cloud and on our own hardware. That includes:\n\n- building the control plane to run FoundationDB, enabling hitless upgrades\n\n- running Kubernetes\n\n- writing infrastructure as code in Pulumi and CDK, in TypeScript\n\n- running the Bazel build farm\n\n- owning the deployment pipeline, from CircleCI through to production\n\n- building resilience with replica clusters and multi-region failover, and testing it through chaos engineering\n\n- managing security access, DataDog integration and cloud spend\n\nWhere it makes sense, we write our tooling in Clojure, and there's some Rust too.\n\nWHAT WE'RE BUILDING NEXT\n\n- Self-hosted infrastructure for hybrid cloud, to remove our reliance on a single vendor\n\n- Improvements to how Kubernetes scales\n\n- A better build farm, so builds are faster and more reliable for every engineering team\n\n- Our PKI infrastructure, for issuing and managing certificates\n\n- A global HTTP routing layer, so we can fail over rapidly between sites\n\nWHAT YOU'LL OWN\n\n- Architecture decisions: how we structure our systems, which approaches we take and which tools we build\n\n- Production reliability: keeping our database, compute, build farm and deployment pipelines running, and constantly improving them\n\n- Automation: taking manual, error-prone", "identifier": {"@type": "PropertyValue", "name": "Griffin", "value": "ab-griffin-4c417ad4-4095-4871-8842-e7051d70e437"}, "hiringOrganization": {"@type": "Organization", "name": "Griffin"}, "directApply": false, "url": "https://lootwork.github.io/job/ab-griffin-4c417ad4-4095-4871-8842-e7051d70e437/", "datePosted": "2026-12-01", "jobLocation": [{"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London or within the United Kingdom"}}], "jobLocationType": "TELECOMMUTE"}</script>
+</head>
+<body>
+<div class="wrap">
+<header><a class="logo" href="../../">LOOT<b>WORK</b></a></header>
+<div class="crumbs"><a href="../../">Вакансии</a> ·
+  <a href="../../company/griffin/">Griffin</a></div>
+<h1>Software Engineer, Infrastructure</h1>
+<div class="sub">Griffin · London or within the United Kingdom · опубликовано 1 декабря</div>
+<div class="tags"><span class="tag remote">Удалёнка в регионе</span><span class="tag">Программирование</span><span class="tag">DevOps</span><span class="tag">TypeScript</span><span class="tag">AWS</span><span class="tag">Kubernetes</span></div>
+<a class="apply" href="https://jobs.ashbyhq.com/griffin/4c417ad4-4095-4871-8842-e7051d70e437" target="_blank" rel="nofollow noopener">Откликнуться на сайте студии</a>
+<div class="desc"><h2>О GRIFFIN</h2>
+<p>Hi, we’re Griffin. We’re a fully regulated UK bank that powers the accounts and payments offerings of product-led fintechs and platforms like Uber, Yonder, Prosper, and Sidekick. By doing the heavy lifting behind the scenes, our customers can focus on what they do best - delivering amazing customer experiences.</p>
+<p>We’ve grown rapidly since our launch in 2024, and today provide the banking backbone behind products in remittance, payroll, wealth, insurance, proptech, payments, neobanking and more.</p>
+<p>We’re moving into card issuing, stablecoin infrastructure, and agentic finance next as we continue to support the next generation of product-led companies.</p>
+<p>Learn more about what we do https://griffin.com</p>
+<h2>OUR CULTURE</h2>
+<p>We believe that smart, motivated, conscientious people thrive in high-trust, high-autonomy environments and have done our best to create such an environment at Griffin. People who thrive here don’t require much hand-holding, and go out of their way to figure out how to contribute in the most valuable way possible.</p>
+<p>We've been remote-first since we were established in 2017 and we remain so today. Work here is asynchronous and fully flexible - because we want to be a part of your life in a way that helps you to get the most out of both your work and home life.</p>
+<p>We understand that our culture and ways of working aren’t for everyone, and we’re very intentional about our hiring process as a result. We won't hire people who don’t seem like a strong fit for our core values, even if they're otherwise extremely qualified.</p>
+<p>Our strong culture has helped us to remain a mission-driven company as we have scaled, and gives our people a clear, explicit operating framework and the space to focus on delivering real value for our customers.</p>
+<p>Learn more about our culture. https://griffin.com/culture</p>
+<h2>WHY THIS ROLE IS DIFFERENT</h2>
+<p>Griffin is a bank built by engineers. Rather than buying a core banking platform and configuring it, we built our own, and we run it on infrastructure we operate ourselves.</p>
+<p>You won't be looking after one slice of a stack that a vendor or another team controls. Together with the rest of the team, you'll own the whole system the bank runs on: our FoundationDB clusters, Kubernetes, the build farm, the deployment pipeline, and the hardware we run in third-party data centres alongside AWS. Whether it's upgrading a live database without downtime or failing over between sites, it's ours to design and build.</p>
+<p>As a bank, we also have to show our regulators that all of this is operationally resilient. The bar is high, and so is the impact of getting it right.</p>
+<h2>Команда</h2>
+<p>There are three of us: two engineers and me (Peter). We sit within Craft and work closely with Allen Rohner, our CTO and Founder.</p>
+<p>Like every team at Griffin, we're small on purpose. It keeps us focused, gives everyone clear ownership and means we spend our time building rather than coordinating.</p>
+<h2>HOW WE MAKE DECISIONS</h2>
+<p>At Griffin, product decides why we build something and engineers decide how. In Infrastructure, most of the technical decisions are ours.</p>
+<p>We explore several solutions before we pick one. We write RFCs, build proofs of concept and run experiments to validate our approach. We don't rush this stage, because shortcuts taken early tend to become technical and regulatory debt later.</p>
+<p>Once we commit, we choose maintainability over cleverness, observability over hoping it works, and scalability over premature optimisation. We take the time to ship quality work rather than chase arbitrary deadlines. Once something is live, we refactor the rough edges rather than polish what already works.</p>
+<h2>WHAT YOU'LL WORK ON DAY TO DAY</h2>
+<p>You'll write the infrastructure the bank runs on, both in the cloud and on our own hardware. That includes:</p>
+<p>- building the control plane to run FoundationDB, enabling hitless upgrades</p>
+<p>- running Kubernetes</p>
+<p>- writing infrastructure as code in Pulumi and CDK, in TypeScript</p>
+<p>- running the Bazel build farm</p>
+<p>- owning the deployment pipeline, from CircleCI through to production</p>
+<p>- building resilience with replica clusters and multi-region failover, and testing it through chaos engineering</p>
+<p>- managing security access, DataDog integration and cloud spend</p>
+<p>Where it makes sense, we write our tooling in Clojure, and there's some Rust too.</p>
+<h2>WHAT WE'RE BUILDING NEXT</h2>
+<p>- Self-hosted infrastructure for hybrid cloud, to remove our reliance on a single vendor</p>
+<p>- Improvements to how Kubernetes scales</p>
+<p>- A better build farm, so builds are faster and more reliable for every engineering team</p>
+<p>- Our PKI infrastructure, for issuing and managing certificates</p>
+<p>- A global HTTP routing layer, so we can fail over rapidly between sites</p>
+<h2>WHAT YOU'LL OWN</h2>
+<p>- Architecture decisions: how we structure our systems, which approaches we take and which tools we build</p>
+<p>- Production reliability: keeping our database, compute, build farm and deployment pipelines running, and constantly improving them</p>
+<p>- Automation: taking manual, error-prone processes and codifying them in automatically tested, resilient software</p>
+<p>- What other teams depend on to ship: CI/CD, security access, monitoring and the infrastructure that lets engineers deploy safely</p>
+<p>- Cost and efficiency: managing spend and resource usage across AWS and DataDog</p>
+<h2>WHAT GOOD LOOKS LIKE</h2>
+<p>Infrastructure problems become production problems fast. Doing this job well means spotting issues with scale, security or compliance early and fixing them before they affect our services.</p>
+<p>A year from now, we'd hope to point to work like:</p>
+<p>- removing an entire class of incidents by fixing the underlying architectural issue</p>
+<p>- proving, with our backend teams, that our database and compute platform can handle ten times today's traffic</p>
+<p>- halving deploy times by rethinking how the pipeline works</p>
+<p>- testing multi-region failover under realistic failure scenarios, and seeing it work…</p>
+<p>Текст вакансии длинный, здесь показана его часть. Полностью — на сайте студии.</p></div>
+
+
+
+<div class="note">Отклик принимает студия на своём сайте. LOOTWORK только показывает вакансию.</div>
+<h2>Ещё в Griffin</h2><a class="card" href="../ab-griffin-41f7a49a-cd20-47b0-98d7-f8218b927461/"><div>Software Engineer</div><div class="cmp">London or within the United Kingdom</div></a><a class="card" href="../ab-griffin-fa9db3fd-9272-45ed-b48c-51f7e102c60a/"><div>Treasury Lead</div><div class="cmp">London or within the United Kingdom</div></a><a class="card" href="../ab-griffin-f571c264-79f6-4ed3-8221-1e09407517a5/"><div>Compliance Advisory Manager</div><div class="cmp">London or within the United Kingdom</div></a>
+
+<footer>
+  Вакансии собираются автоматически с карьерных страниц компаний.
+  Мы не работодатель и не принимаем отклики — откликаться нужно на сайте компании.<br>
+  <a href="../../">Все вакансии на LOOTWORK</a>
+</footer>
+</div>
+</body>
+</html>
