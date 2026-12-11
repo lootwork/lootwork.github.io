@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-10",
-  "jobs": 3493,
+  "date": "2026-12-11",
+  "jobs": 3479,
   "studios": 59,
-  "withSalary": 926,
-  "remote": 1124,
-  "dropped": 34,
+  "withSalary": 923,
+  "remote": 1118,
+  "dropped": 31,
   "failedSources": 7,
-  "reusedSources": 1,
+  "reusedSources": 2,
   "emptySources": 13,
   "sources": [
     "ashby",
