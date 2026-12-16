@@ -1,13 +1,13 @@
 {
   "date": "2026-12-16",
-  "jobs": 3455,
+  "jobs": 3450,
   "studios": 58,
-  "withSalary": 933,
-  "remote": 1083,
-  "dropped": 29,
+  "withSalary": 931,
+  "remote": 1089,
+  "dropped": 30,
   "failedSources": 7,
   "reusedSources": 2,
-  "emptySources": 13,
+  "emptySources": 14,
   "sources": [
     "ashby",
     "greenhouse",

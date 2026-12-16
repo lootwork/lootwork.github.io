@@ -1,10 +1,1797 @@
 // jobs-fintech.js — сгенерировано collect.py, руками не править.
-// Отрасль: fintech. Обновлено: 2026-12-16. Вакансий: 2535.
+// Отрасль: fintech. Обновлено: 2026-12-16. Вакансий: 2536.
 
 window.JOBS_FINTECH_UPDATED = "2026-12-16";
 window.JOBS_FINTECH_STUDIOS = 91;
 
 window.JOBS_FINTECH = [
+  {
+    "id": "gh-monzo-8476088",
+    "title": "Associate Lead Fincrime Analyst",
+    "company": "Monzo",
+    "locations": [
+      "Cardiff, London or"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8476088",
+    "site": "monzo.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Аналитика",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-monzo-8493925",
+    "title": "Compliance Advisory Manager - Investments",
+    "company": "Monzo",
+    "locations": [
+      "Dublin"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8493925",
+    "site": "monzo.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-monzo-8494473",
+    "title": "Compliance Advisory Manager - Payments and Digital Assets",
+    "company": "Monzo",
+    "locations": [
+      "Cardiff, London or"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8494473",
+    "site": "monzo.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-monzo-8494043",
+    "title": "Risk and Operational Controls Lead, 6 Month Fixed Term Contract",
+    "company": "Monzo",
+    "locations": [],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8494043",
+    "site": "monzo.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Риски",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-n26-8456811",
+    "title": "Senior Fraud Risk Management Analyst",
+    "company": "N26",
+    "locations": [
+      "Berlin"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811",
+    "site": "n26.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Антифрод",
+    "grade": "Senior",
+    "spec": null,
+    "reloc": true,
+    "stack": [
+      "Python",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About the opportunity We are seeking a Senior Fraud Risk Analyst to join our Fraud Risk Management (FRM) team within Biz/Product, where you will uncover emerging fraud patterns in our data and turn your findings into rules and controls that protect N26 and our customers. As N26’s first-line fraud risk team, FRM owns financial fraud prevention monitoring across the entire customer lifecycle spanning account takeover, phishing and scams, card fraud, payment abuse, and social engineering. We identify threats early, build and calibrate fraud risk rules, assess new products before launch, and steer incident remediation across the business while coordinating scalable solutions with our different…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8352483",
+    "title": "AI Tech Risk Officer",
+    "company": "Adyen",
+    "locations": [
+      "New York"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 145 000 – 260 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8352483",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": null,
+    "spec": null,
+    "payMin": 145000,
+    "payMax": 260000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. AI Tech Risk Officer Adyen combines the agility of a global…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8269079",
+    "title": "CDD Risk Analyst, Event Driven Reviews",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 85 000 – 110 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8269079",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": null,
+    "spec": null,
+    "payMin": 85000,
+    "payMax": 110000,
+    "stack": [
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the Team: As a CDD Risk Analyst, you will be focused on…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8301681",
+    "title": "Collections Analyst",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 100 000 – 130 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8301681",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": null,
+    "spec": null,
+    "payMin": 100000,
+    "payMax": 130000,
+    "stack": [
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8041403",
+    "title": "Engineering Manager - Bank Payments",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 180 000 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8041403",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Платежи",
+    "payMin": 180000,
+    "payMax": 243000,
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager - Bank Payments NORAM As an Engineering…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8090434",
+    "title": "Engineering Manager - Debit Card Payments",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 180 000 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8090434",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Платежи",
+    "payMin": 180000,
+    "payMax": 243000,
+    "permit": true,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager - Debit Card Payments NORAM As an…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8302558",
+    "title": "Engineering Manager - Financial Products",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 00 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8302558",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 243000,
+    "payMax": 243000,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role: We’re looking for an Engineering Manager to lead a…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8349682",
+    "title": "Engineering Manager - IAM",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 198 000 – 293 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8349682",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 198000,
+    "payMax": 293000,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager, IAM The “Identity and Access Management”…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8096256",
+    "title": "Engineering Manager - Identity and Access Management",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 198 000 – 293 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8096256",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 198000,
+    "payMax": 293000,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager, Identity and Access Management The…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8146108",
+    "title": "Engineering Manager - Issuing",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 00 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8146108",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Платежи",
+    "payMin": 243000,
+    "payMax": 243000,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role: We’re looking for an Engineering Manager to lead a…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8188021",
+    "title": "Global Oversight Manager, Payment Methods",
+    "company": "Adyen",
+    "locations": [
+      "New York",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8188021",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Платежи",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the role We are looking for a strategic, structured, and…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8312348",
+    "title": "Group Product Manager, Revenue Platform",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 235 000 – 317 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8312348",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Продакт",
+    "grade": null,
+    "spec": null,
+    "payMin": 235000,
+    "payMax": 317000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Group Product Manager, Revenue Platform The Opportunity Adyen…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7939712",
+    "title": "GTM Forward Deployed Engineer",
+    "company": "Adyen",
+    "locations": [
+      "New York"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 169 000 – 222 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7939712",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 169000,
+    "payMax": 222000,
+    "stack": [
+      "Python",
+      "JavaScript"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the Role The GTM Engineer builds the automations, custom…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8162304",
+    "title": "Head of CDD and KYC, Americas",
+    "company": "Adyen",
+    "locations": [
+      "Chicago",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 190 000 – 260 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8162304",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Комплаенс",
+    "grade": "Lead",
+    "spec": null,
+    "payMin": 190000,
+    "payMax": 260000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The role As part of our regional growth, we are looking for a…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8207694",
+    "title": "KYC/CDD Knowledge Manager",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8207694",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role Adyen is moving fast, and our Merchant Operations…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8160966",
+    "title": "Machine Learning Engineering Manager, Credit & Underwriting",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8160966",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen. Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Financial Products About the Role The Financial Products org…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8113712",
+    "title": "Manager, Data Science - Checkout",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 207 000 – 279 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8113712",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Данные и ML",
+    "grade": null,
+    "spec": null,
+    "payMin": 207000,
+    "payMax": 279000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The opportunity Every time a shopper reaches an Adyen checkout…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8103468",
+    "title": "Mobile Staff Engineer - (Payments & Terminal Experiences)",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 235 – 317k",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8103468",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Платежи",
+    "payMin": 235,
+    "payMax": 317000,
+    "stack": [
+      "Kotlin",
+      "Swift"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Mobile Staff Engineer - Payments As a Staff Engineer in the…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8227268",
+    "title": "Payments & Product Partnerships Counsel, Americas",
+    "company": "Adyen",
+    "locations": [
+      "New York",
+      "San Francisco",
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 160 000 – 230 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8227268",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Платежи",
+    "grade": null,
+    "spec": null,
+    "payMin": 160000,
+    "payMax": 230000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team and role Adyen’s Payment & Product Partnerships…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8161148",
+    "title": "Principal Product Manager, AI-Native Merchant Experiences",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 330 000 – 462 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8161148",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Платежи",
+    "grade": "Lead",
+    "spec": null,
+    "payMin": 330000,
+    "payMax": 462000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Principal Product Manager, AI-Native Merchant Experiences The…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8114423",
+    "title": "Product Compliance Manager, Scheme Compliance",
+    "company": "Adyen",
+    "locations": [
+      "New York",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 195 000 – 263 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8114423",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "reloc": true,
+    "payMin": 195000,
+    "payMax": 263000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Product Compliance Manager, Scheme Compliance We are looking…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8356380",
+    "title": "Product Compliance Officer, Growth",
+    "company": "Adyen",
+    "locations": [
+      "New York",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 120 000 – 195 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8356380",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "reloc": true,
+    "payMin": 120000,
+    "payMax": 195000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Compliance Officer, Growth Programs We are looking for a highly…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8414492",
+    "title": "Senior AI Engineer (Forward Deployed Engineering)",
+    "company": "Adyen",
+    "locations": [
+      "Amsterdam"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8414492",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. For our teams, we create an environment with opportunities for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8331933",
+    "title": "Senior CDD Risk Analyst, Direct Customer Onboarding",
+    "company": "Adyen",
+    "locations": [
+      "Chicago",
+      "San Francisco",
+      "Amsterdam"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 119 000 – 154 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8331933",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 119000,
+    "payMax": 154000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. CDD Direct Customer Onboarding Team Our Direct Customer…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8354222",
+    "title": "Senior Collections Analyst, Commercial Credit",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 100 000 – 130 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354222",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 100000,
+    "payMax": 130000,
+    "stack": [
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8354255",
+    "title": "Senior Commercial Collections Specialist, Fintech",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354255",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8187387",
+    "title": "Senior Commercial Strategy Manager, Digital Content",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco",
+      "New York"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 186 000 – 275 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8187387",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Маркетинг",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 186000,
+    "payMax": 275000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the Vertical The Digital Content, Media & Communications…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7994249",
+    "title": "Senior Compliance Officer",
+    "company": "Adyen",
+    "locations": [
+      "New York",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 000.00 – 230 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7994249",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Комплаенс",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 230000,
+    "payMax": 230000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Compliance Officer Our fast-paced Compliance Advisory…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8354239",
+    "title": "Senior Credit Operations Analyst, Collections & Recovery",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354239",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8049101",
+    "title": "Senior Employer Brand Program Manager, Events and Partnerships",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco",
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 145 000 – 195 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8049101",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Маркетинг",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 145000,
+    "payMax": 195000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Employer Brand Program Manager, Events & Partnerships…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8002425",
+    "title": "Senior Forward Deployed Engineer",
+    "company": "Adyen",
+    "locations": [
+      "Amsterdam"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8002425",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. For our teams, we create an environment with opportunities for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8214548",
+    "title": "Senior Implementation Engineer",
+    "company": "Adyen",
+    "locations": [
+      "Toronto",
+      "London",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 170 000 – 240 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8214548",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 170000,
+    "payMax": 240000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Implementation Engineer As a Senior Implementation…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8012800",
+    "title": "Senior Manager, Community Marketing",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 145 000 – 195 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8012800",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Маркетинг",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 145000,
+    "payMax": 195000,
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role We are hiring an experienced Senior Manager of…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8160537",
+    "title": "Senior Partner Solution Engineer",
+    "company": "Adyen",
+    "locations": [
+      "Chicago",
+      "New York",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8160537",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Senior Partner Solutions Engineer Adyen is looking for a Senior Partner Solutions Engineer with a hands-on track record of working with technologies like APIs and front end development. You can plan and execute complex system integration projects, and your mastery of our technologies enables you to build and maintain deep technical relationships with our most important strategic partners. This role focuses on ensuring our partners can successfully leverage the full potential of the Adyen platform for their customers through expert technical guidance and problem solving, product roadmap alignment, and architectural recommendations. As a Senior Partner Solutions Engineer, you will be a…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8232429",
+    "title": "Senior Partner Solution Engineer - Hardware",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8232429",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Partner Solutions Engineer, Hardware Adyen is looking…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7684222",
+    "title": "Senior Platform Engineer",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 180 000 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7684222",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "DevOps",
+    "payMin": 180000,
+    "payMax": 243000,
+    "stack": [
+      "Python",
+      "Kotlin",
+      "Swift",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior CI/CD Engineer Adyen is looking for an Infrastructure…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7989148",
+    "title": "Senior Platform Engineer - Container Services",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 180 000 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7989148",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "DevOps",
+    "payMin": 180000,
+    "payMax": 243000,
+    "permit": true,
+    "stack": [
+      "Python",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Opportunity We are looking for a Platform Engineer for the…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8303418",
+    "title": "Senior Product Manager, Capital",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 201 600 – 302 400",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8303418",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Продакт",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 201600,
+    "payMax": 302400,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Product Manager, Capital We have a massive opportunity…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8302785",
+    "title": "Senior Product Manager - Domestic Card Schemes",
+    "company": "Adyen",
+    "locations": [
+      "Amsterdam"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8302785",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Продакт",
+    "grade": "Senior",
+    "spec": "Платежи",
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Product Manager - Domestic Card Schemes Payments in EMEA…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8018202",
+    "title": "Senior Product Manager, Issuing",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 180 000 – 250 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8018202",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Платежи",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 180000,
+    "payMax": 250000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Product Manager, Issuing We have a massive opportunity…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8471167",
+    "title": "Senior Product Manager - Local Payment Methods EMEA",
+    "company": "Adyen",
+    "locations": [
+      "Amsterdam"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8471167",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Платежи",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Product Manager - Local Payment Methods EMEA Payments in…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8045874",
+    "title": "Senior Software Engineer, Agentic Experiences",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 198 000 – 293 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8045874",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 198000,
+    "payMax": 293000,
+    "stack": [
+      "Python",
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role As a Senior Full Stack Engineer for Customer…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8128101",
+    "title": "Senior Software Engineer (Java) - Banking Accounts",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 180 000 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8128101",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Бэкенд",
+    "payMin": 180000,
+    "payMax": 243000,
+    "permit": true,
+    "stack": [
+      "Java",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, US Bank Accounts Team We’re looking…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7919162",
+    "title": "Senior Software Engineer (Java) - Banking Network",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 180 000 – 243 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7919162",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Бэкенд",
+    "payMin": 180000,
+    "payMax": 243000,
+    "permit": true,
+    "stack": [
+      "Java",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, Banking Network Team The Banking…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7683100",
+    "title": "Senior Software Engineer - Lending",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 190 000 – 290 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7683100",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 190000,
+    "payMax": 290000,
+    "permit": true,
+    "stack": [
+      "Java",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, Lending Build lending at Adyen from…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7919124",
+    "title": "Software Engineer II (Java) - Issuing",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 154 000 – 200 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7919124",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Платежи",
+    "payMin": 154000,
+    "payMax": 200000,
+    "permit": true,
+    "stack": [
+      "Java",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, Issuing Team The Adyen Issuing…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8210671",
+    "title": "Software Engineer II (Kotlin) - Core Experience",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 000.00 – 200 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8210671",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Бэкенд",
+    "payMin": 200000,
+    "payMax": 200000,
+    "permit": true,
+    "stack": [
+      "C++",
+      "Kotlin"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Adyen is looking for full-time Kotlin Engineers to help us…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-7773220",
+    "title": "Staff Engineer - Customer Interfaces (External Agentic Experiences)",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 258 – 367k",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/7773220",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 258,
+    "payMax": 367000,
+    "permit": true,
+    "stack": [
+      "Java",
+      "TypeScript"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Customer Interfaces As a Staff Engineer for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8300952",
+    "title": "Staff Engineer - Data Foundations",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 258 – 367k",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8300952",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 258,
+    "payMax": 367000,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for global customers like Meta, Uber, H&M, and Microsoft, making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. We create an environment with opportunities for our people to succeed, backed by a culture that encourages ownership and provides the support to truly own your career. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team, delivering innovative and ethical solutions that help businesses achieve their ambitions faster. Data Foundations Adyen is building a top-tier data team across San…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-6897762",
+    "title": "Staff Engineer - Financial Products",
+    "company": "Adyen",
+    "locations": [
+      "Chicago",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 235k – 317k",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/6897762",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 235000,
+    "payMax": 317000,
+    "permit": true,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Financial Products In this role, you will be a…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8097513",
+    "title": "Staff Engineer - Intelligent Customer Experiences",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 258 – 367k",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8097513",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 258,
+    "payMax": 367000,
+    "permit": true,
+    "stack": [
+      "Java",
+      "TypeScript"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Intelligent Customer Experiences As a Staff…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8354657",
+    "title": "Staff Engineer - Mobile Payments & Terminal Experiences",
+    "company": "Adyen",
+    "locations": [
+      "Chicago"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 235 – 317k",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354657",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Платежи",
+    "payMin": 235,
+    "payMax": 317000,
+    "stack": [
+      "Kotlin",
+      "Swift"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Payments As a Staff Engineer in the Payments…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-adyen-8160968",
+    "title": "Staff Machine Learning Engineer, Financial Products",
+    "company": "Adyen",
+    "locations": [
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8160968",
+    "site": "adyen.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Python",
+      "Java",
+      "SQL",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "This is Adyen. Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Financial Products About the Role The Financial Products org…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-tide-7734331003",
+    "title": "Financial Crime and Investigations Lead - EU",
+    "company": "Tide",
+    "locations": [
+      "Bulgaria"
+    ],
+    "remote": false,
+    "rkind": "zone",
+    "salary": "€ 50 000 – 55 450",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/7734331003",
+    "site": "tide.co",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Комплаенс",
+    "grade": "Lead",
+    "spec": null,
+    "payMin": 54000,
+    "payMax": 59886,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "ABOUT TIDE At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-tide-8032824003",
+    "title": "Fraud Investigation Analyst UK/Europe (6 months contract)",
+    "company": "Tide",
+    "locations": [
+      "India, Hyderabad"
+    ],
+    "remote": false,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/8032824003",
+    "site": "tide.co",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Антифрод",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "ABOUT TIDE At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-clearbank-8484974",
+    "title": "Lead Product Manager, Digital Identity & Payments",
+    "company": "ClearBank",
+    "locations": [
+      "New York, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8484974",
+    "site": "clear.bank",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Платежи",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "CLEAR is building THE secure identity company of the future. Our mission is to make experiences safer and easier—physically and digitally. With more than 43 million Members and a growing network of partners across the world, CLEAR's secure identity platform is transforming the way people live, work, and travel. Whether it’s at the airport, stadium, or throughout your everyday life, CLEAR unlocks the magic of frictionless experiences. As a Lead Product Manager, Digital Identity & Payments, you will define and build the next generation of interoperable digital identity and biometric payments products at CLEAR. Working closely with Design, Engineering, Product Leadership, Marketing, and…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-sumup-8962151002",
+    "title": "Marketing Designer",
+    "company": "SumUp",
+    "locations": [
+      "London, United Kingdom"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://sumup.com/careers/positions/8962151002?gh_jid=8962151002",
+    "site": "sumup.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Дизайн",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Figma"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Office setup: Office-first About the team The Central Marketing Creative Team sits at the heart of how SumUp shows up in the world, shaping the visual identity of a brand trusted by over 4 million small businesses across 37 markets. Within the team, the Brand pillar owns everything from campaign creative and social content to event design and brand governance, ensuring SumUp looks and feels consistent wherever it appears. We're a collaborative, craft-focused group that moves fast, holds high standards, and genuinely cares about the quality of what we put out, and this role sits right at the centre of that. This is an opportunity to join a high-output creative team at a pivotal moment, as we…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-sumup-8969831002",
+    "title": "Marketing Design Lead",
+    "company": "SumUp",
+    "locations": [
+      "London, United Kingdom"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://sumup.com/careers/positions/8969831002?gh_jid=8969831002",
+    "site": "sumup.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Дизайн",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Marketing Design Lead, Consumer Department: Marketing Design, Consumer Location: London, United Kingdom Employment type: Full time, permanent. Team description SumUp Consumer team is growing into a core growth engine, and the design team behind it shapes everything customers see, from our website to paid ads, lifecycle messages, social content and co-branded cards. As Marketing Design Lead, you'll build and lead this team in London, setting its quality bar, ways of working and production process across six markets, while staying close to the craft yourself and working hand in hand with SumUp's central brand team. What you'll do • Lead creative execution for SumUp's consumer business…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-sumup-8586092002",
+    "title": "Senior Backend Engineer",
+    "company": "SumUp",
+    "locations": [
+      "Florianópolis, Brazil"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://sumup.com/careers/positions/8586092002?gh_jid=8586092002",
+    "site": "sumup.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Бэкенд",
+    "stack": [
+      "Java",
+      "Kotlin",
+      "AWS"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "At SumUp, we believe small merchants are the heartbeat of our communities. By joining the Cards squad, you'll help shape the card infrastructure that directly powers how millions of merchants access, manage, and grow their finances in Brazil and beyond. As a Senior Backend Engineer, you will play a central role in evolving our card domain - from credit card launches and digital wallet integrations to regulatory compliance and cross-market scalability. This is a role for engineers who want their work to matter and who thrive at the intersection of technical excellence and real-world impact. What you'll do • Shape the card domain globally: Take ownership of complex backend features across the…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-sumup-8427124002",
+    "title": "Senior Product Designer",
+    "company": "SumUp",
+    "locations": [
+      "London, United Kingdom"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://sumup.com/careers/positions/8427124002?gh_jid=8427124002",
+    "site": "sumup.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Дизайн",
+    "grade": "Senior",
+    "spec": null,
+    "permit": true,
+    "stack": [
+      "Figma"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "SumUp | Product & Design | London, United Kingdom Competitive salary · Office-first This role does not support Visa sponsorship and candidates must have the right to work in the UK. About the team The Consumer Bank squad sits at the heart of one of SumUp's most exciting growth bets — scaling SumUp Pay, our consumer fintech product, to millions of active users across Europe. The team owns end-to-end UX and product design across the full user lifecycle, from onboarding and activation through to engagement features like Spaces, Open Banking insights, and budget tracking. This is a high-craft, high-autonomy environment where design isn't just execution — it's central to defining the problems…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-sumup-8690946002",
+    "title": "Senior Software Engineer",
+    "company": "SumUp",
+    "locations": [
+      "Florianópolis, Brazil",
+      "São Paulo, Brazil"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://sumup.com/careers/positions/8690946002?gh_jid=8690946002",
+    "site": "sumup.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "At SumUp, we believe small merchants are the heartbeat of our communities. By joining the Lending team, you'll help keep a core credit product running for businesses across Europe and Brazil, one that's already proven, already trusted, and still has plenty of room to get better. As a Senior Backend Engineer, you'll be a technical anchor on the Servicing squad, operating with real autonomy to challenge existing patterns rather than just maintain them. This is a role for someone who's energised by complex, live systems, comfortable owning hard trade offs between speed and stability, and excited to help scale a regulated, high stakes platform without breaking what already works. What you'll do…",
+    "hasDesc": true
+  },
+  {
+    "id": "lv-nium-2309faa6-a554-4a20-8cf2-174bafaddc8f",
+    "title": "Senior Manager – Financial Crime Strategy",
+    "company": "Nium",
+    "locations": [
+      "Bangalore"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.lever.co/nium/2309faa6-a554-4a20-8cf2-174bafaddc8f",
+    "source": "lever",
+    "site": "nium.com",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Комплаенс",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Nium provides global infrastructure for real-time cross-border payments. We were founded on the mission to deliver the global payments infrastructure of tomorrow, today. Our platform enables banks, fintechs, and global businesses to move money instantly, everywhere. Co-headquartered in San Francisco and Singapore with offices in 14 markets worldwide, we are entering one of the most exciting chapters in our journey. In March 2026, we delivered the largest month in our 11-year history with record revenue, record volumes, and EBITDA profitability. Today, Nium moves nearly $60B in payments annually, almost entirely for enterprises, while continuing to strengthen an already healthy balance…",
+    "hasDesc": true
+  },
   {
     "id": "ab-airwallex-f3f0c438-7172-4197-b05c-fc9a365aa704",
     "title": "Senior Compliance Manager & MLRO, HK",
@@ -27,6 +1814,1167 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than…",
+    "hasDesc": true
+  },
+  {
+    "id": "ab-paddle-e802f2b7-f0df-4354-a2a1-1c322e2706fd",
+    "title": "Senior AI Engineer (GTM)",
+    "company": "Paddle",
+    "locations": [
+      "United Kingdom",
+      "Toronto"
+    ],
+    "remote": true,
+    "rkind": null,
+    "salary": "CA$0 – CA$150K",
+    "posted": "2026-12-16",
+    "url": "https://jobs.ashbyhq.com/paddle/e802f2b7-f0df-4354-a2a1-1c322e2706fd",
+    "source": "ashby",
+    "site": "paddle.com",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 109500,
+    "payMax": 109500,
+    "stack": [
+      "Python",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "What do we do? Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payment fragmentation. It’s faster, safer, cheaper, and, above all, way better. We’re backed by investors including KKR, FTV Capital, Kindred, Notion, and 83North and serve over 10,000 software sellers in 245 territories globally. The role: We’re looking for an entrepreneurial and technically strong Senior AI Engineer to join our Data & AI team and work with our Go-To-Market organisation. This…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-ebury-5081258101",
+    "title": "Business Developer / FX Sales Associate - Flemish Speaking",
+    "company": "Ebury",
+    "locations": [
+      "Brussels"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5081258101",
+    "site": "ebury.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Business Developer / FX Sales Associate - Flemish Speaking Ebury Brussels - Office based Launch Your FinTech Career as a Business Developer / FX Sales Associate at Ebury in our dynamic Brussels team. Kickstart a meaningful…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-ebury-5078359101",
+    "title": "Security Analyst",
+    "company": "Ebury",
+    "locations": [
+      "Málaga"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5078359101",
+    "site": "ebury.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Аналитика",
+    "grade": null,
+    "spec": "Безопасность",
+    "stack": [
+      "AWS"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Security Analyst Ebury Malaga Office - Hybrid: 4 days in the office, 1 day working from home per week As a Security Operations Analyst, you will work with senior team members to understand threats and risks, apply security…",
+    "hasDesc": true
+  },
+  {
+    "id": "ab-zilch-926c7c77-07e7-445d-ad97-6f554235e523",
+    "title": "Engineering Manager II",
+    "company": "Zilch",
+    "locations": [
+      "Zilch United Kingdom"
+    ],
+    "remote": true,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.ashbyhq.com/zilch/926c7c77-07e7-445d-ad97-6f554235e523",
+    "source": "ashby",
+    "site": "payzilch.com",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "C#",
+      "Java",
+      "AWS"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Who we are: We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay. We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers. Our mission is to become the best way to pay for anything, anywhere and say goodbye to credit costs for everyone. This is huge. Want to join us? About the role: As our Engineering Manager you'll play a pivotal role as a servant leader, directing, encouraging, and driving the team to excel. Your expertise will guide technical direction, mentor the team, and contribute hands-on. Day to day, you'll lead teams…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-fxpro-5073770101",
+    "title": "Deputy Head of Treasury",
+    "company": "FxPro",
+    "locations": [
+      "Cyprus, Ypsonas"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/fxpro/jobs/5073770101",
+    "site": "fxpro.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Платежи",
+    "grade": "Lead",
+    "spec": null,
+    "reloc": true,
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Join FxPro: be a part of our expanding international team, with offices in Limassol, London, Nassau, Dubai, and Yerevan FxPro boasts a diverse workforce of over 600 employees representing 50 nationalities, making it an exciting and dynamic workplace At FxPro, we see each team member as an integral part of our success story We are looking for a Deputy Head of Treasury to oversee day-to-day treasury operations, manage relationships with banks and other financial institutions, and oversee the handling of client funds. You will work closely with the Head of Treasury to manage liquidity, strengthen treasury controls, and lead the team in their absence Responsibilities • Oversee daily treasury…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5002667101",
+    "title": "AI Agent  Engineer",
+    "company": "Binance",
+    "locations": [
+      "Hong Kong",
+      "Singapore"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002667101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Python",
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5002683101",
+    "title": "Algorithm Engineer - Search & Recommendation（APAC - Remote)",
+    "company": "Binance",
+    "locations": [
+      "Hong Kong",
+      "Singapore",
+      "Taiwan"
+    ],
+    "remote": true,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002683101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Responsibilities • Design and manage search recommendation services and models to support the content team, empowering content ecosystem…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5002687101",
+    "title": "Financial Data Engineer, AI/LLM",
+    "company": "Binance",
+    "locations": [
+      "Hong Kong",
+      "Singapore",
+      "Taiwan"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002687101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Данные",
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About Binance Binance is the global leading blockchain ecosystem, operating the world's largest digital asset trading platform by volume…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5014488101",
+    "title": "Financial Data Engineer, Stock & AI Data（APAC - Remote)",
+    "company": "Binance",
+    "locations": [
+      "Australia",
+      "Hong Kong",
+      "Singapore",
+      "Taiwan"
+    ],
+    "remote": true,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5014488101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Данные",
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About Binance Binance is the global leading blockchain ecosystem, operating the world's largest digital asset trading platform by volume…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5002565101",
+    "title": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
+    "company": "Binance",
+    "locations": [
+      "Hong Kong",
+      "Singapore",
+      "Taiwan"
+    ],
+    "remote": true,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Данные и ML",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Python"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About the Pioneer Talent Program Are you an early-career professional ready to kickstart your career in the dynamic world of blockchain?…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5005422101",
+    "title": "Risk Analyst (SQL), Fraud Prevention",
+    "company": "Binance",
+    "locations": [
+      "Australia",
+      "Hong Kong",
+      "Singapore",
+      "Taiwan",
+      "United Arab Emirates"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5005422101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Антифрод",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Python",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Responsibilities: • Monitor and analyze fraud risk across the platform, spanning payment fraud, account takeover, scams, and other…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-coinbase-8154342",
+    "title": "Staff Software Engineer (Institutional, FCM)",
+    "company": "Coinbase",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "$ 218 025 – 256 500",
+    "posted": "2026-12-16",
+    "url": "https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342",
+    "site": "coinbase.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "payMin": 218025,
+    "payMax": 256500,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-fireblocks-4701843006",
+    "title": "Senior Technical Support Engineer, Japan",
+    "company": "Fireblocks",
+    "locations": [
+      "Japan"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://www.fireblocks.com/careers/position?gh_jid=4701843006",
+    "site": "fireblocks.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Fireblocks is the company bringing global finance onchain. Backed by over $1 billion in capital, we are the premier digital asset infrastructure provider trusted by thousands of industry-defining financial institutions, including banks, payment providers, fintechs, and global corporates such as BNY Mellon, BNP Paribas, ANZ Bank, Western Union, Stripe, and Revolut. Built for institutional scale and security, our enterprise-grade platform and network have powered over $14 trillion in digital asset transfers worldwide. What you’ll do Ready to join the fast-paced world of navigating the shifting landscape of regulations for cryptocurrency and DeFi? We’re looking for an experienced Sr. Technical…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-ripple-8051961",
+    "title": "Senior Software Engineer, Risk",
+    "company": "Ripple",
+    "locations": [
+      "London, United Kingdom"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://ripple.com/careers/all-jobs/job/8051961?gh_jid=8051961",
+    "site": "ripple.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "C#",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "At Ripple, we’re building a world where value moves like information does today. It’s big, it’s bold, and we’re already doing it. Through our crypto solutions for financial institutions, businesses, governments and developers, we are improving the global financial system and creating greater economic fairness and opportunity for more people, in more places around the world. And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs. If you’re ready to see your impact and unlock incredible career growth opportunities, join us, and build real world value. Job Requisition Profile The mission, should you choose to accept it, is to pioneer and…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-ripple-8129139",
+    "title": "Staff Software Engineer, AI Platform",
+    "company": "Ripple",
+    "locations": [
+      "Chicago, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://ripple.com/careers/all-jobs/job/8129139?gh_jid=8129139",
+    "site": "ripple.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "At Ripple, we’re building a world where value moves like information does today. It’s big, it’s bold, and we’re already doing it. Through our crypto solutions for financial institutions, businesses, governments and developers, we are improving the global financial system and creating greater economic fairness and opportunity for more people, in more places around the world. And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs. If you’re ready to see your impact and unlock incredible career growth opportunities, join us, and build real world value. The Opportunity The mission, should you choose to accept it, is to pioneer and scale…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-ripple-7944348",
+    "title": "Staff Software Engineer, Liquidity Management (C#/.NET)",
+    "company": "Ripple",
+    "locations": [
+      "New York, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://ripple.com/careers/all-jobs/job/7944348?gh_jid=7944348",
+    "site": "ripple.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "C#",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "At Ripple, we’re building a world where value moves like information does today. It’s big, it’s bold, and we’re already doing it. Through our crypto solutions for financial institutions, businesses, governments and developers, we are improving the global financial system and creating greater economic fairness and opportunity for more people, in more places around the world. And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs. If you’re ready to see your impact and unlock incredible career growth opportunities, join us, and build real world value. The mission, should you choose to accept it, is to pioneer and scale Ripple Treasury's…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-5078872101",
+    "title": "Blockchain Risk Control Analysit",
+    "company": "Bybit",
+    "locations": [
+      "Kuala Lumpur, Malaysia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078872101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Риски",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-5003060101",
+    "title": "Data Analyst Director",
+    "company": "Bybit",
+    "locations": [
+      "Abu Dhabi, UAE",
+      "Hong Kong SAR",
+      "Kuala Lumpur, Malaysia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5003060101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Данные и ML",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [
+      "Python",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-4948701101",
+    "title": "Database Development Engineer",
+    "company": "Bybit",
+    "locations": [
+      "Hong Kong SAR",
+      "Kuala Lumpur, Malaysia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948701101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Go",
+      "AWS"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-4988000101",
+    "title": "[EU] AML Specialist, KYB",
+    "company": "Bybit",
+    "locations": [
+      "Vienna, Austria"
+    ],
+    "remote": false,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4988000101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-5015355101",
+    "title": "Principal Database Development Engineer",
+    "company": "Bybit",
+    "locations": [
+      "Hong Kong SAR",
+      "Kuala Lumpur, Malaysia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015355101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [
+      "Java",
+      "SQL",
+      "AWS"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-5008561101",
+    "title": "Principal DevOps Engineer",
+    "company": "Bybit",
+    "locations": [
+      "Kuala Lumpur, Malaysia",
+      "Hong Kong SAR"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5008561101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": "DevOps",
+    "stack": [
+      "Python",
+      "Java",
+      "SQL",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-5001784101",
+    "title": "Principal DevOps Engineer (Cloud Network)",
+    "company": "Bybit",
+    "locations": [
+      "Kuala Lumpur, Malaysia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5001784101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": "DevOps",
+    "stack": [
+      "Python",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-4948669101",
+    "title": "Principal SRE Engineer",
+    "company": "Bybit",
+    "locations": [
+      "Kuala Lumpur, Malaysia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948669101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": "DevOps",
+    "stack": [
+      "Python",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-bybit-4948647101",
+    "title": "Senior Principal Site Reliability Engineer",
+    "company": "Bybit",
+    "locations": [
+      "Kuala Lumpur, Malaysia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948647101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [
+      "AWS",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-okx-8012599003",
+    "title": "Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
+    "company": "OKX",
+    "locations": [
+      "APAC",
+      "EMEA",
+      "Roles - EMEA"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8012599003",
+    "site": "okx.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Комплаенс",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-okx-8038802003",
+    "title": "Head of Compliance, UK (SMF16)",
+    "company": "OKX",
+    "locations": [
+      "London, United Kingdom"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8038802003",
+    "site": "okx.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Комплаенс",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "About OKX OKX is a leading global digital asset group that believes crypto can expand access to financial services and create new opportunities for people around the world. We operate a major crypto exchange and Web3 wallet platform, giving millions of users access to trading and decentralised applications, and we are a trusted partner to hundreds of institutions seeking reliable access to digital asset markets. Security, transparency and regulatory compliance are at the core of our operations. We hold licences across multiple major jurisdictions and have offices across the Americas, Europe, the Middle East and Asia-Pacific. Our UK business is entering a defining stage of development. We…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-okx-7712844003",
+    "title": "Product Manager / Director, Trading Products",
+    "company": "OKX",
+    "locations": [
+      "Singapore",
+      "Hong Kong, Hong Kong SAR"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/7712844003",
+    "site": "okx.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Трейдинг",
+    "grade": "Lead",
+    "spec": null,
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "OKX will be prioritising applicants who have a current right to work in Singapore, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-stripe-8485426",
+    "title": "International People Risk & Compliance Lead",
+    "company": "Stripe",
+    "locations": [
+      "London"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://stripe.com/jobs/search?gh_jid=8485426",
+    "site": "stripe.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Комплаенс",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Employee Relations, People Risk & Compliance team is a relatively new center of excellence here at Stripe. We are striving to build a respectful, balanced…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-stripe-8468513",
+    "title": "Software Engineer, ProServ Operations",
+    "company": "Stripe",
+    "locations": [
+      "Dublin"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://stripe.com/jobs/search?gh_jid=8468513",
+    "site": "stripe.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Professional Services (ProServ) Strategy & Operations team builds the systems, processes, and operational foundations that help ProServ deliver for Stripe’s users at…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-stripe-8236540",
+    "title": "Team Lead (Risk Operations)",
+    "company": "Stripe",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://stripe.com/jobs/search?gh_jid=8236540",
+    "site": "stripe.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Риски",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team User Policy Operations evaluates businesses against Stripe’s Terms of Service and related policies. We help Stripe support businesses responsibly while…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-affirm-8234753003",
+    "title": "Affirm Bank Enterprise Risk Management Manager",
+    "company": "Affirm",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003",
+    "site": "affirm.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Риски",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Role Reports to the Bank Chief Risk Officer (CRO). Affirm Bank is building an independent, FDIC-regulated risk management function. The Bank’s Enterprise Risk Management (ERM) team is focused on enabling informed, risk-based decisions by establishing standards, governance practices and independent risk oversight programs that keep the Bank safe and sound. Because Affirm, Inc. builds and operates many of the models and processes the Bank relies on, the Bank’s ability to govern, challenge and report on…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-affirm-8228477003",
+    "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
+    "company": "Affirm",
+    "locations": [
+      "Poland",
+      "Spain"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "€ 86 000 – 122 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+    "site": "affirm.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Бэкенд",
+    "stack": [
+      "Python",
+      "Kotlin",
+      "AWS",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The Engineering team builds systems that power Affirm's mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we're enabling new ways to pay, ensuring our platforms can scale to the most demanding levels in the industry, or developing seamless servicing experiences, our focus is on solving complex problems through exceptional engineering. About the team The Data and Storage Services team is responsible for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-sofi-8037984003",
+    "title": "Principal Software Engineer, Data Platform — Data Trust & AI Context",
+    "company": "SoFi",
+    "locations": [
+      "Seattle",
+      "Cottonwood Heights",
+      "San Francisco"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://sofi.com/careers/job/8037984003?gh_jid=8037984003",
+    "site": "sofi.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": "Данные",
+    "stack": [
+      "AWS"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Employee Applicant Privacy Notice Who we are: Shape a brighter financial future with us. Together with our members, we’re changing the way people think about and interact with personal finance. We’re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals. The industry is going through an unprecedented transformation, and we’re at the forefront. We’re proud to come to work every day knowing that what we do has a direct impact on people’s lives, with our core values guiding us every step of the way. Join us to invest in yourself, your career, and the financial world. The Role: SoFi’s ability to…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-toast-8302709",
+    "title": "QA Engineer II",
+    "company": "Toast",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8302709",
+    "site": "toasttab.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "QA",
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Toast Overview: Toast is a rapidly growing SAAS product company building the first all-in-one restaurant management software platform. Toast’s Android tablet based system helps restaurants operate more efficiently and connect with their customer base in new and innovative ways. We’re growing fast and have a customer base comprised of cafes, restaurants, bars and nightclubs across the country. We work hard and care about our customers’ success and we have a lot of fun doing it. As a company, we move fast and have a lot of opportunities for career growth, so if you’re passionate about your work and want to be in a fun and growing industry, join us! You will be helping Toast to grow our…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-toast-8473546",
+    "title": "Senior Mechanical Engineer",
+    "company": "Toast",
+    "locations": [
+      "Taipei City, Taiwan"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8473546",
+    "site": "toasttab.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. About the Role Toast’s Hardware team designs and builds world-class devices in close collaboration with our JDM and ODM partners. As a Senior Mechanical Engineer, you will work cross-functionally with EE, PM, NPI, Sourcing, Quality, and our manufacturing partners to take reliable, robust products from concept to mass production. Our devices are purpose-built for restaurants, and the hardware you design will keep them running through every rush. A day in the life (Responsibilities) • Own the mechanical…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-toast-8428702",
+    "title": "Senior Product Manager, New Ventures",
+    "company": "Toast",
+    "locations": [
+      "Bengaluru"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8428702",
+    "site": "toasttab.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Продакт",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "About Toast Our focus is on building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. And because our technology is purpose-built for restaurants, by restaurant people, restaurants can trust that we'll deliver on their needs for today while investing in experiences that will power their restaurant of the future. We build experiences that help make operating and growing a restaurant and delighting guests easier and scalable. It's why tens of thousands of restaurant locations love Toast. About this role Toast's New Ventures team builds new products for restaurants from zero to one. We are working on an AI…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-toast-8476672",
+    "title": "Software Engineer II, Instant Deposit",
+    "company": "Toast",
+    "locations": [
+      "Dublin, Ireland"
+    ],
+    "remote": false,
+    "rkind": "hybrid",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8476672",
+    "site": "toasttab.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Java",
+      "Kotlin"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Toast is building the all-in-one restaurant platform that helps restaurants operate their business, increase sales, engage guests, and keep employees happy. Toast connects employees, operations, and guests on a reliable, easy-to-use platform so restaurateurs can stay one step ahead of a rapidly evolving hospitality market. The Instant Deposit team processes millions of dollars a day for Toast’s restaurant customers, giving them access to their money when they need it most. We make payments friction-free…",
+    "hasDesc": true
+  },
+  {
+    "id": "ab-moss-4bf6e4e3-6b54-40b4-98fc-89b0413c0e49",
+    "title": "Senior Security Engineer, Detection & Response (f/m/d)",
+    "company": "Moss",
+    "locations": [
+      "Berlin"
+    ],
+    "remote": true,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.ashbyhq.com/moss/4bf6e4e3-6b54-40b4-98fc-89b0413c0e49",
+    "source": "ashby",
+    "site": "getmoss.com",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Безопасность",
+    "stack": [
+      "Python"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions. Our culture is what makes that possible: we play to win, we obsess over quality, and we win as One Moss, and it works. Moss closed a €35 million Series C in August 2026, crossing a €1 billion valuation, and became one of Europe's fintech unicorns. Join us for what's next. Senior Security Engineer, Detection & Response (f/m/d) Berlin, Hybrid Attackers now run full intrusion campaigns with agentic tooling, chaining vulnerabilities and reaching privileged access within hours. This role owns how Moss detects and responds at that speed: AI agents that investigate every alert…",
+    "hasDesc": true
+  },
+  {
+    "id": "rc-tether-2873858",
+    "title": "Senior Compliance Specialist (Regulatory Compliance)",
+    "company": "Tether",
+    "locations": [
+      "Dubai",
+      "Sao Paulo",
+      "Bogotá",
+      "Mexico City",
+      "Berlin",
+      "Warsaw",
+      "Madrid",
+      "United Kindom"
+    ],
+    "remote": true,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance-9",
+    "source": "recruitee",
+    "site": "tether.io",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Комплаенс",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction. Innovate with Tether Stable Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT…",
+    "hasDesc": true
+  },
+  {
+    "id": "ab-trust-wallet-87c32867-4e32-473c-b818-8eae0306f46a",
+    "title": "Senior AI Engineer",
+    "company": "Trust Wallet",
+    "locations": [],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a",
+    "source": "ashby",
+    "site": "trustwallet.com",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "permit": true,
+    "stack": [
+      "Python",
+      "Go",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About the company Trust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place. About the Role We are looking for a Senior AI Engineer to build AI-powered tools and Agent workflows that help our internal teams work more effectively. Reporting to the Lead AI Engineer, you will turn operational needs and repetitive workflows into reliable AI products. You will work across the full development lifecycle—from understanding…",
+    "hasDesc": true
+  },
+  {
+    "id": "ab-trust-wallet-aec7dcb2-241d-4e76-a876-a45db14a1851",
+    "title": "Senior Data Engineer",
+    "company": "Trust Wallet",
+    "locations": [],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851",
+    "source": "ashby",
+    "site": "trustwallet.com",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Данные",
+    "permit": true,
+    "stack": [
+      "Python",
+      "Java",
+      "SQL",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About the company Trust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place. About the Role As a Senior Data Engineer , you will build and run the services that put data in the hands of Trust Wallet's products, internal teams and partners. Most of your time will go into designing, shipping and operating reliable data APIs and serving layers that turn our lakehouse into data that products can use in real time. You will…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-feedzai-8494502",
+    "title": "Engineering Manager - Performance & Reliability",
+    "company": "Feedzai",
+    "locations": [
+      "United Kingdom",
+      "Portugal"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+    "site": "feedzai.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "AWS",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and prevent financial crime, fraud, and money laundering at scale: the world's top banks, payment networks, and acquirers trust our technology to safeguard more than one billion consumers and $9 trillion in payment volume every year. Feedzai is a Series D company and has raised $282M to date. With a valuation of $2 billion, our technology protects 1 billion consumers and 90 billion transactions each year. The Engineering (Tech) Team is…",
     "hasDesc": true
   },
   {
@@ -104,34 +3052,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "About the opportunity As Portfolio & Product Operations Senior Analyst at N26, you'll support our product, business, and technology segments by leveraging AI driven portfolio management, tracking initiatives, maintaining data accuracy, and supporting intelligent product operations across teams. In this role, you'll support product and technology leaders by tracking key initiatives, maintaining high data quality across agile tools, preparing regular status reports, and monitoring operational metrics. You'll help ensure alignment with product strategy and OKRs while assisting cross functional teams in identifying dependencies and structural bottlenecks. You’ll be working alongside product…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-n26-8456811",
-    "title": "Senior Fraud Risk Management Analyst",
-    "company": "N26",
-    "locations": [
-      "Berlin"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://n26.com/en-eu/careers/positions/8456811?gh_jid=8456811",
-    "site": "n26.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Антифрод",
-    "grade": "Senior",
-    "spec": null,
-    "reloc": true,
-    "stack": [
-      "Python",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About the opportunity We are seeking a Senior Fraud Risk Analyst to join our Fraud Risk Management (FRM) team within Biz/Product, where you will uncover emerging fraud patterns in our data and turn your findings into rules and controls that protect N26 and our customers. As N26’s first-line fraud risk team, FRM owns financial fraud prevention monitoring across the entire customer lifecycle spanning account takeover, phishing and scams, card fraud, payment abuse, and social engineering. We identify threats early, build and calibrate fraud risk rules, assess new products before launch, and steer incident remediation across the business while coordinating scalable solutions with our different…",
     "hasDesc": true
   },
   {
@@ -310,19 +3230,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-tide-7570167003",
+    "id": "gh-tide-7570173003",
     "title": "Engineering Manager",
     "company": "Tide",
     "locations": [
+      "Lithuania",
       "Serbia",
-      "Bulgaria",
-      "Lithuania"
+      "Bulgaria"
     ],
     "remote": false,
     "rkind": null,
     "salary": "€ 72 000 – 101 250",
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/7570167003",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/7570173003",
     "site": "tide.co",
     "source": "greenhouse",
     "industry": "fintech",
@@ -331,12 +3251,12 @@ window.JOBS_FINTECH = [
     "grade": null,
     "spec": null,
     "stack": [
-      "C#",
       "Python",
       "Java",
       "Kotlin",
       "Swift",
-      "AWS"
+      "AWS",
+      "Docker"
     ],
     "seen": "2026-12-16",
     "descShort": "ABOUT TIDE At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can…",
@@ -503,45 +3423,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-tide-7734331003",
-    "title": "Financial Crime and Investigations Lead - EU",
-    "company": "Tide",
-    "locations": [
-      "Bulgaria"
-    ],
-    "remote": false,
-    "rkind": "zone",
-    "salary": "€ 400.00 – 45 450",
-    "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/7734331003",
-    "site": "tide.co",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Комплаенс",
-    "grade": "Lead",
-    "spec": null,
-    "payMin": 432,
-    "payMax": 49086,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "ABOUT TIDE At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting. Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France. Using advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-tide-8046430003",
+    "id": "gh-tide-8046423003",
     "title": "Head of Engineering, Tide Credit Services",
     "company": "Tide",
     "locations": [
-      "Serbia",
       "Bulgaria",
-      "Lithuania"
+      "Lithuania",
+      "Serbia"
     ],
     "remote": false,
     "rkind": null,
-    "salary": "€ 91 600 – 114 500",
+    "salary": "€ 8 600 – 10 800",
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8046430003",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/8046423003",
     "site": "tide.co",
     "source": "greenhouse",
     "industry": "fintech",
@@ -549,8 +3443,6 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Lead",
     "spec": null,
-    "payMin": 98928,
-    "payMax": 123660,
     "stack": [
       "Java",
       "AWS",
@@ -562,19 +3454,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-tide-8035213003",
+    "id": "gh-tide-8047176003",
     "title": "Head of Product, Credit Outcome",
     "company": "Tide",
     "locations": [
-      "India, Hyderabad",
       "India, Bengaluru",
+      "India, Hyderabad",
       "India, Delhi NCR"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8035213003",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
     "site": "tide.co",
     "source": "greenhouse",
     "industry": "fintech",
@@ -617,8 +3509,8 @@ window.JOBS_FINTECH = [
     "company": "Tide",
     "locations": [
       "Serbia",
-      "Lithuania",
-      "Bulgaria"
+      "Bulgaria",
+      "Lithuania"
     ],
     "remote": false,
     "rkind": null,
@@ -1104,19 +3996,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-tide-8044352003",
+    "id": "gh-tide-8044286003",
     "title": "Site Reliability Engineering Manager",
     "company": "Tide",
     "locations": [
-      "Lithuania",
       "Bulgaria",
+      "Lithuania",
       "Serbia"
     ],
     "remote": false,
     "rkind": null,
-    "salary": "EUR 107 000 – 120 000",
+    "salary": "EUR 90 000 – 100 000",
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
     "site": "tide.co",
     "source": "greenhouse",
     "industry": "fintech",
@@ -1124,8 +4016,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": null,
-    "payMin": 115560,
-    "payMax": 129600,
+    "payMin": 97200,
+    "payMax": 108000,
     "stack": [
       "Python",
       "Java",
@@ -1165,18 +4057,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-tide-8215099003",
+    "id": "gh-tide-8215097003",
     "title": "Staff IT Platform Architect",
     "company": "Tide",
     "locations": [
-      "Lithuania",
-      "Bulgaria"
+      "Bulgaria",
+      "Lithuania"
     ],
     "remote": false,
     "rkind": null,
     "salary": "€ 62 000 – 87 200",
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8215099003",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/8215097003",
     "site": "tide.co",
     "source": "greenhouse",
     "industry": "fintech",
@@ -1200,8 +4092,8 @@ window.JOBS_FINTECH = [
     "company": "Tide",
     "locations": [
       "Serbia",
-      "Bulgaria",
-      "Lithuania"
+      "Lithuania",
+      "Bulgaria"
     ],
     "remote": false,
     "rkind": null,
@@ -1281,18 +4173,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-tide-8215096003",
+    "id": "gh-tide-8215098003",
     "title": "Staff Workplace Engineer",
     "company": "Tide",
     "locations": [
-      "Bulgaria",
-      "Lithuania"
+      "Lithuania",
+      "Bulgaria"
     ],
     "remote": false,
     "rkind": null,
     "salary": "€ 62 000 – 87 200",
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/8215096003",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/8215098003",
     "site": "tide.co",
     "source": "greenhouse",
     "industry": "fintech",
@@ -1361,19 +4253,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-tide-7993896003",
+    "id": "gh-tide-7993879003",
     "title": "VP Engineering, Ongoing Monitoring",
     "company": "Tide",
     "locations": [
+      "United Kingdom",
       "India, Hyderabad",
-      "Berlin, Germany",
-      "United Kingdom"
+      "Berlin, Germany"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
+    "url": "https://job-boards.greenhouse.io/tide/jobs/7993879003",
     "site": "tide.co",
     "source": "greenhouse",
     "industry": "fintech",
@@ -1459,6 +4351,30 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-payoneer-8487371",
+    "title": "Marketing Manager, APAC",
+    "company": "Payoneer",
+    "locations": [
+      "Singapore"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-15",
+    "url": "https://www.payoneer.com/careers/position/8487371/?gh_jid=8487371",
+    "site": "payoneer.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Маркетинг",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "About Payoneer Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to serve customers, and partners in over 190 countries and territories. By taking the complexity out of the financial workflows–including everything from global payments and compliance to multi-currency and workforce management, to providing working capital and business intelligence–we give businesses the tools they need to work efficiently worldwide and grow with confidence. The Partnerships Marketing…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-payoneer-8487560",
     "title": "Portfolio Risk Lead, North America",
     "company": "Payoneer",
@@ -1480,32 +4396,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "About Payoneer Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world’s underserved businesses to a rising global economy. We’re a community with over 2,500 colleagues all over the world, working to serve customers, and partners in over 190 countries and territories. By taking the complexity out of the financial workflows–including everything from global payments and compliance to multi-currency and workforce management, to providing working capital and business intelligence–we give businesses the tools they need to work efficiently worldwide and grow with confidence. Role summary Location: New…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-sumup-8962151002",
-    "title": "Marketing Designer",
-    "company": "SumUp",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://sumup.com/careers/positions/8962151002?gh_jid=8962151002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Дизайн",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Figma"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Office setup: Office-first About the team The Central Marketing Creative Team sits at the heart of how SumUp shows up in the world, shaping the visual identity of a brand trusted by over 4 million small businesses across 37 markets. Within the team, the Brand pillar owns everything from campaign creative and social content to event design and brand governance, ensuring SumUp looks and feels consistent wherever it appears. We're a collaborative, craft-focused group that moves fast, holds high standards, and genuinely cares about the quality of what we put out, and this role sits right at the centre of that. This is an opportunity to join a high-output creative team at a pivotal moment, as we…",
     "hasDesc": true
   },
   {
@@ -1532,34 +4422,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "Program Manager, KYC Operations Location: Sofia, Bulgaria Team description Our KYC Operations team helps SumUp verify and onboard businesses safely, so merchants can start taking payments quickly and in line with regulations. As Program Manager, you'll report directly to the Head of KYC Operations and take real ownership of how initiatives are planned, delivered and adopted across Engineering, Product, Compliance and Operations teams. Take a look inside our Sofia office. What you'll do • Own the delivery of complex KYC and compliance initiatives from first scope to final rollout, including plans and timelines • Design the change approach for major transitions, coaching sponsors and team…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-sumup-8586092002",
-    "title": "Senior Backend Engineer",
-    "company": "SumUp",
-    "locations": [
-      "Florianópolis, Brazil"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://sumup.com/careers/positions/8586092002?gh_jid=8586092002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Бэкенд",
-    "stack": [
-      "Java",
-      "Kotlin",
-      "AWS"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "📍 Florianópolis, Brazil At SumUp, we believe small merchants are the heartbeat of our communities. By joining the Cards squad, you'll help shape the card infrastructure that directly powers how millions of merchants access, manage, and grow their finances in Brazil and beyond. As a Senior Backend Engineer, you will play a central role in evolving our card domain - from credit card launches and digital wallet integrations to regulatory compliance and cross-market scalability. This is a role for engineers who want their work to matter and who thrive at the intersection of technical excellence and real-world impact. What you'll do • Shape the card domain globally: Take ownership of complex…",
     "hasDesc": true
   },
   {
@@ -1774,7 +4636,8 @@ window.JOBS_FINTECH = [
     "title": "Senior Security Engineering Manager (Relocation Supported)",
     "company": "Ebury",
     "locations": [
-      "León"
+      "León",
+      "Madrid"
     ],
     "remote": false,
     "rkind": null,
@@ -1794,7 +4657,7 @@ window.JOBS_FINTECH = [
       "Kubernetes"
     ],
     "seen": "2026-12-16",
-    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Location: León, Spain - Hybrid - 4 days onsite, 1 remote *Relocation can be supported for candidates applying outside of León. Role Overview Ebury is investing heavily in product and platform security across our global…",
+    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Location: Madrid, Spain - Hybrid - 4 days onsite, 1 remote *Relocation can be supported for candidates applying outside of Madrid. Role Overview Ebury is investing heavily in product and platform security across our global…",
     "hasDesc": true
   },
   {
@@ -1881,6 +4744,31 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-binance-5073275101",
+    "title": "KYB Product Manager",
+    "company": "Binance",
+    "locations": [
+      "Hong Kong",
+      "Singapore"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-15",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5073275101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About the Role: • The Central Product Team at Binance is where innovation meets user experience. We're shaping the core platforms and…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-binance-5041039101",
     "title": "Platform Engineer (CI/CD & Developer Productivity) - Fully Remote",
     "company": "Binance",
@@ -1912,32 +4800,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You’ll Do: • Design and develop the in-house CI/CD platform, including pipeline orchestration, task scheduling, build caching, and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5057155101",
-    "title": "Product Manager, On-chain Trading (DEX & CEX-DEX)",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5057155101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Трейдинг",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About the Role Millions of our users hold assets on a centralized exchange and have never made an on-chain trade. You will be the PM who…",
     "hasDesc": true
   },
   {
@@ -2096,6 +4958,63 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-coinbase-8180833",
+    "title": "Senior Market Data Engineer",
+    "company": "Coinbase",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "$ 191 250 – 225 000",
+    "posted": "2026-12-15",
+    "url": "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833",
+    "site": "coinbase.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Данные",
+    "payMin": 191250,
+    "payMax": 225000,
+    "stack": [
+      "C++",
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-coinbase-8179311",
+    "title": "Senior Network Engineer",
+    "company": "Coinbase",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "$ 186 065 – 218 900",
+    "posted": "2026-12-15",
+    "url": "https://www.coinbase.com/careers/positions/8179311?gh_jid=8179311",
+    "site": "coinbase.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 186065,
+    "payMax": 218900,
+    "stack": [
+      "Python"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-coinbase-8475722",
     "title": "Senior Software Engineer, Consumer - Onboarding",
     "company": "Coinbase",
@@ -2121,34 +5040,6 @@ window.JOBS_FINTECH = [
       "AWS",
       "Docker",
       "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-coinbase-8237493",
-    "title": "Senior Software Engineer, Core Reliability",
-    "company": "Coinbase",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": "$ 186 065 – 218 900",
-    "posted": "2026-12-15",
-    "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493",
-    "site": "coinbase.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 186065,
-    "payMax": 218900,
-    "stack": [
-      "AWS"
     ],
     "seen": "2026-12-16",
     "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
@@ -2213,8 +5104,93 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-coinbase-8154342",
-    "title": "Staff Software Engineer (Institutional, FCM)",
+    "id": "gh-coinbase-8144772",
+    "title": "Sr. Staff Technical Architect, Unified Trading",
+    "company": "Coinbase",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "$ 253 895 – 298 700",
+    "posted": "2026-12-15",
+    "url": "https://www.coinbase.com/careers/positions/8144772?gh_jid=8144772",
+    "site": "coinbase.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 253895,
+    "payMax": 298700,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-coinbase-8144776",
+    "title": "Sr. Staff Technical Risk Architect, Unified Trading",
+    "company": "Coinbase",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "$ 253 895 – 298 700",
+    "posted": "2026-12-15",
+    "url": "https://www.coinbase.com/careers/positions/8144776?gh_jid=8144776",
+    "site": "coinbase.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 253895,
+    "payMax": 298700,
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-coinbase-8144836",
+    "title": "Staff Data Engineer, Market Data",
+    "company": "Coinbase",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "$ 207 485 – 244 100",
+    "posted": "2026-12-15",
+    "url": "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836",
+    "site": "coinbase.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Данные",
+    "payMin": 207485,
+    "payMax": 244100,
+    "stack": [
+      "C++",
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-coinbase-8366842",
+    "title": "Staff Software Engineer, AI Developer Productivity",
     "company": "Coinbase",
     "locations": [
       "United States"
@@ -2223,7 +5199,7 @@ window.JOBS_FINTECH = [
     "rkind": "zone",
     "salary": "$ 218 025 – 256 500",
     "posted": "2026-12-15",
-    "url": "https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342",
+    "url": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842",
     "site": "coinbase.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -2234,89 +5210,11 @@ window.JOBS_FINTECH = [
     "payMin": 218025,
     "payMax": 256500,
     "stack": [
+      "Python",
       "Java"
     ],
     "seen": "2026-12-16",
     "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-ripple-8051961",
-    "title": "Senior Software Engineer, Risk",
-    "company": "Ripple",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://ripple.com/careers/all-jobs/job/8051961?gh_jid=8051961",
-    "site": "ripple.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "C#",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "At Ripple, we’re building a world where value moves like information does today. It’s big, it’s bold, and we’re already doing it. Through our crypto solutions for financial institutions, businesses, governments and developers, we are improving the global financial system and creating greater economic fairness and opportunity for more people, in more places around the world. And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs. If you’re ready to see your impact and unlock incredible career growth opportunities, join us, and build real world value. Job Requisition Profile The mission, should you choose to accept it, is to pioneer and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-ripple-8129139",
-    "title": "Staff Software Engineer, AI Platform",
-    "company": "Ripple",
-    "locations": [
-      "Chicago, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://ripple.com/careers/all-jobs/job/8129139?gh_jid=8129139",
-    "site": "ripple.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "At Ripple, we’re building a world where value moves like information does today. It’s big, it’s bold, and we’re already doing it. Through our crypto solutions for financial institutions, businesses, governments and developers, we are improving the global financial system and creating greater economic fairness and opportunity for more people, in more places around the world. And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs. If you’re ready to see your impact and unlock incredible career growth opportunities, join us, and build real world value. The Opportunity The mission, should you choose to accept it, is to pioneer and scale…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-ripple-7944348",
-    "title": "Staff Software Engineer, Liquidity Management (C#/.NET)",
-    "company": "Ripple",
-    "locations": [
-      "New York, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://ripple.com/careers/all-jobs/job/7944348?gh_jid=7944348",
-    "site": "ripple.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "C#",
-      "Docker",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "At Ripple, we’re building a world where value moves like information does today. It’s big, it’s bold, and we’re already doing it. Through our crypto solutions for financial institutions, businesses, governments and developers, we are improving the global financial system and creating greater economic fairness and opportunity for more people, in more places around the world. And we get to do the best work of our career and grow our skills surrounded by colleagues who have our backs. If you’re ready to see your impact and unlock incredible career growth opportunities, join us, and build real world value. The mission, should you choose to accept it, is to pioneer and scale Ripple Treasury's…",
     "hasDesc": true
   },
   {
@@ -2376,27 +5274,54 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-8038802003",
-    "title": "Head of Compliance, UK (SMF16)",
+    "id": "gh-okx-8236657003",
+    "title": "Growth Risk Specialist (Senior Manager)",
     "company": "OKX",
     "locations": [
-      "London, United Kingdom"
+      "Hong Kong, Hong Kong SAR",
+      "Singapore"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8038802003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8236657003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
     "kind": "Крипта",
-    "role": "Комплаенс",
-    "grade": "Lead",
+    "role": "Риски",
+    "grade": "Senior",
     "spec": null,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About OKX OKX is a leading global digital asset group that believes crypto can expand access to financial services and create new opportunities for people around the world. We operate a major crypto exchange and Web3 wallet platform, giving millions of users access to trading and decentralised applications, and we are a trusted partner to hundreds of institutions seeking reliable access to digital asset markets. Security, transparency and regulatory compliance are at the core of our operations. We hold licences across multiple major jurisdictions and have offices across the Americas, Europe, the Middle East and Asia-Pacific. Our UK business is entering a defining stage of development. We…",
+    "descShort": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-okx-7777028003",
+    "title": "Principal/Senior Product Manager, AI & Web3 Wallet",
+    "company": "OKX",
+    "locations": [
+      "Singapore",
+      "Hong Kong, Hong Kong SAR"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-15",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/7777028003",
+    "site": "okx.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Продакт",
+    "grade": "Lead",
+    "spec": "Блокчейн",
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "OKX will be prioritising applicants who have a current right to work in Hong Kong, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things…",
     "hasDesc": true
   },
   {
@@ -2544,18 +5469,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-stripe-8271657",
+    "id": "gh-stripe-8181024",
     "title": "Account Executive Product - Fraud & Risk",
     "company": "Stripe",
     "locations": [
-      "London OR Dublin",
-      "Chicago, San Francisco"
+      "Chicago, San Francisco",
+      "London OR Dublin"
     ],
-    "remote": false,
-    "rkind": null,
+    "remote": true,
+    "rkind": "zone",
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://stripe.com/jobs/search?gh_jid=8271657",
+    "url": "https://stripe.com/jobs/search?gh_jid=8181024",
     "site": "stripe.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -3303,18 +6228,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-stripe-7292520",
+    "id": "gh-stripe-7476555",
     "title": "Backend Engineer, Developer & End-user Experience Platform",
     "company": "Stripe",
     "locations": [
-      "Toronto Canada, in Canada",
-      "SEA, Toronto"
+      "SEA, Toronto",
+      "Toronto Canada, in Canada"
     ],
-    "remote": true,
-    "rkind": "zone",
+    "remote": false,
+    "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://stripe.com/jobs/search?gh_jid=7292520",
+    "url": "https://stripe.com/jobs/search?gh_jid=7476555",
     "site": "stripe.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -3427,30 +6352,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team The UI Platform team, known as Sail, builds the foundations behind Stripe’s Dashboard and many other user interfaces. Sail Services owns the systems that evaluate…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-stripe-8202831",
-    "title": "Benefits Program Manager, EMEA",
-    "company": "Stripe",
-    "locations": [
-      "Dublin, London"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://stripe.com/jobs/search?gh_jid=8202831",
-    "site": "stripe.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Продюсирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the gross domestic product of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team The Benefits team is fundamental to the Stripe experience and directly supports our global workforce. The team ensures that our programs are…",
     "hasDesc": true
   },
   {
@@ -3731,18 +6632,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-stripe-5416444",
+    "id": "gh-stripe-5601881",
     "title": "Data Analyst",
     "company": "Stripe",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
     "site": "stripe.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -4704,18 +7605,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-stripe-8195058",
+    "id": "gh-stripe-8112448",
     "title": "Fraud Strategist",
     "company": "Stripe",
     "locations": [
-      "Singapore",
-      "Chicago, Toro"
+      "Chicago, Toro",
+      "Singapore"
     ],
-    "remote": false,
-    "rkind": null,
+    "remote": true,
+    "rkind": "zone",
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://stripe.com/jobs/search?gh_jid=8195058",
+    "url": "https://stripe.com/jobs/search?gh_jid=8112448",
     "site": "stripe.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -4724,6 +7625,7 @@ window.JOBS_FINTECH = [
     "grade": null,
     "spec": null,
     "stack": [
+      "Python",
       "SQL"
     ],
     "seen": "2026-12-16",
@@ -4870,56 +7772,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team Stripe's Enterprise and Ecosystem team is focused on enhancing migration, activation, and cross-product experiences for enterprises. This position will be integral…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-stripe-8214616",
-    "title": "Full Stack Engineer, Enterprise Engineering",
-    "company": "Stripe",
-    "locations": [],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://stripe.com/jobs/search?gh_jid=8214616",
-    "site": "stripe.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team As part of the Enterprise Product team, the Enterprise Engineering team is responsible for bridging the gap between Stripe's core capabilities and the bespoke needs…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-stripe-6447175",
-    "title": "Full Stack Engineer, Link",
-    "company": "Stripe",
-    "locations": [
-      "Toronto"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://stripe.com/jobs/search?gh_jid=6447175",
-    "site": "stripe.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "AWS",
-      "Docker",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Who we are About the team Link is a digital wallet designed for effortless and secure online payments and digital transactions. With Link, consumers enjoy convenience and peace of mind—it works on any device or browser, is backed by the highest security mechanisms, offers purchase protections on eligible items, and ensures seamless and quick payments. Across the Link Engineering org, we focus on building delightful payment experiences and allowing our global consumer base to pay with their preferred payment methods. Our team's work spans the entire stack from front-end experiences, to infrastructure that supports low-latency transactions, to intelligent systems that help protect consumers…",
     "hasDesc": true
   },
   {
@@ -5528,7 +8380,7 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-toast-8333416",
+    "id": "gh-toast-8038744",
     "title": "Android Software Engineer",
     "company": "Toast",
     "locations": [
@@ -5538,7 +8390,7 @@ window.JOBS_FINTECH = [
     "rkind": "hybrid",
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8038744",
     "site": "toasttab.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -5579,13 +8431,13 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-toast-8488174",
+    "id": "gh-toast-8488172",
     "title": "Customer Growth Account Executive",
     "company": "Toast",
     "locations": [
-      "Spokane, United States",
       "Portland, United States",
       "Salt Lake City, United States",
+      "Spokane, United States",
       "Buffalo, United States",
       "Syracuse, United States"
     ],
@@ -5593,7 +8445,7 @@ window.JOBS_FINTECH = [
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8488174",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8488172",
     "site": "toasttab.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -6549,30 +9401,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-toast-8486754",
-    "title": "Inside Account Executive, Growth - Remote",
-    "company": "Toast",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8486754",
-    "site": "toasttab.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Маркетинг",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Join Toast's rapidly expanding Customer Growth (Upsell) Sales team! We empower existing SMB Toast POS customers to maximize their success by expanding their product offerings. As a Growth Account Executive, you’ll grow and manage a portfolio of SMB accounts, with a goal of driving revenue through expansion and product adoption. This is a full-cycle role where you’ll partner with cross-functional teams to deliver value across the Toast platform. Our sales culture is a dynamic blend of competitive drive and…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-toast-7795649",
     "title": "Lead Salesforce Developer",
     "company": "Toast",
@@ -6803,30 +9631,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Toast is hiring a Product Marketing Manager to own go-to-market strategy for our Hotels and Sports & Entertainment (S&E) segments: hotel brands, management companies, and properties, along with stadiums, arenas, event centers, and other venues. Hotels and S&E are two of the fastest-growing segments in Toast's Enterprise business. These buyers run many food and beverage outlets within a single property or venue, depend on integrations with systems like their property management system (PMS), evaluate…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-toast-8302709",
-    "title": "QA Engineer II",
-    "company": "Toast",
-    "locations": [
-      "Bengaluru, India"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8302709",
-    "site": "toasttab.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "QA",
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Toast Overview: Toast is a rapidly growing SAAS product company building the first all-in-one restaurant management software platform. Toast’s Android tablet based system helps restaurants operate more efficiently and connect with their customer base in new and innovative ways. We’re growing fast and have a customer base comprised of cafes, restaurants, bars and nightclubs across the country. We work hard and care about our customers’ success and we have a lot of fun doing it. As a company, we move fast and have a lot of opportunities for career growth, so if you’re passionate about your work and want to be in a fun and growing industry, join us! You will be helping Toast to grow our…",
     "hasDesc": true
   },
   {
@@ -7123,30 +9927,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Ability to work East Coast hours required! Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Who We Are The Payments teams are the hidden heroes and heroines of Toast. As an integrated payment processor, Toast processes millions of dollars daily for customers of all sizes. Join us on our mission to empower the restaurant community to delight guests, do what they love, and thrive. Bready* to make a change? We’re looking for a Senior Product Manager to own the payment experience as Toast expands into new international markets. You’ll lead the product journey…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-toast-8428702",
-    "title": "Senior Product Manager, New Ventures",
-    "company": "Toast",
-    "locations": [
-      "Bengaluru"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8428702",
-    "site": "toasttab.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Продакт",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "About Toast Our focus is on building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. And because our technology is purpose-built for restaurants, by restaurant people, restaurants can trust that we'll deliver on their needs for today while investing in experiences that will power their restaurant of the future. We build experiences that help make operating and growing a restaurant and delighting guests easier and scalable. It's why tens of thousands of restaurant locations love Toast. About this role Toast's New Ventures team builds new products for restaurants from zero to one. We are working on an AI…",
     "hasDesc": true
   },
   {
@@ -7886,33 +10666,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-toast-8386144",
-    "title": "Software Engineer II, Support AI",
-    "company": "Toast",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8386144",
-    "site": "toasttab.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Java",
-      "Kotlin"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ability to work East Coast hours required. Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Are you bready* for a change? The Support AI team is building voice and chat systems that handle customer support at scale—helping restaurants resolve issues quickly, often before they ever reach a human. This is high-impact, real-world AI. When these systems work well, customers get unblocked instantly. When they don’t, it directly affects a restaurant’s ability to operate. Accuracy, speed, and reliability aren’t nice-to-haves—they’re critical. We’re early in…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-toast-8403418",
     "title": "Software Engineering Manager II, Retail",
     "company": "Toast",
@@ -8052,6 +10805,7 @@ window.JOBS_FINTECH = [
     "company": "Toast",
     "locations": [
       "United States",
+      "Bengaluru, India",
       "Canada"
     ],
     "remote": true,
@@ -8071,7 +10825,7 @@ window.JOBS_FINTECH = [
       "Kotlin"
     ],
     "seen": "2026-12-16",
-    "descShort": "Bready* to make a change? Toast is driven by building the restaurant platform that helps restaurants adapt, take control, and get back to what they do best: building the businesses they love. We are looking for a Staff Software Engineer to join the Toast Tables team. Toast Tables is a fast-growing, fully integrated waitlist and reservations platform that allows restaurants to generate and manage demand. It ties in with many of Toast’s other systems so that restaurants can bring a magical, fully digital, end-to-end experience to guests. Who We Are The Toast Tables team at Toast is all about creating exceptional reservations experiences for restaurants and their guests. We’re…",
+    "descShort": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.Toast has grown to be a leading hospitality software company in the US and is now setting its sights on our next stages of growth. As the business continues to grow, there is increased demand to enhance the enterprise level of support in the product. Toast customers who managed several restaurants a few years ago are now expanding their business and adding new locations. New enterprise customers are looking to leverage Toast technology to support the growth of their business in new ways. These exciting new…",
     "hasDesc": true
   },
   {
@@ -8250,18 +11004,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-block-5491913008",
+    "id": "gh-block-5493825008",
     "title": "Content Marketing Manager",
     "company": "Block",
     "locations": [
-      "Melbourne, Australia",
-      "Sydney, Australia"
+      "Sydney, Australia",
+      "Melbourne, Australia"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "http://block.xyz/careers/jobs/5491913008?gh_jid=5491913008",
+    "url": "http://block.xyz/careers/jobs/5493825008?gh_jid=5493825008",
     "site": "block.xyz",
     "source": "greenhouse",
     "industry": "fintech",
@@ -8752,18 +11506,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-block-5434325008",
+    "id": "gh-block-5424561008",
     "title": "Senior Analytics Engineer, AI & DX Analytics",
     "company": "Block",
     "locations": [
-      "New York, United States",
-      "Bay Area, United States"
+      "Bay Area, United States",
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "http://block.xyz/careers/jobs/5434325008?gh_jid=5434325008",
+    "url": "http://block.xyz/careers/jobs/5424561008?gh_jid=5424561008",
     "site": "block.xyz",
     "source": "greenhouse",
     "industry": "fintech",
@@ -8858,19 +11612,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-block-5431394008",
+    "id": "gh-block-5498132008",
     "title": "Senior iOS Software Engineer, Banking",
     "company": "Block",
     "locations": [
+      "Bay Area, United States",
       "Seattle, United States",
-      "New York, United States",
-      "Bay Area, United States"
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "http://block.xyz/careers/jobs/5431394008?gh_jid=5431394008",
+    "url": "http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008",
     "site": "block.xyz",
     "source": "greenhouse",
     "industry": "fintech",
@@ -8968,18 +11722,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-block-5494600008",
+    "id": "gh-block-5494606008",
     "title": "Senior Model Risk Analyst, AI & Model Risk",
     "company": "Block",
     "locations": [
-      "Bay Area, United States",
-      "Vancouver, Canada"
+      "Vancouver, Canada",
+      "Bay Area, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "http://block.xyz/careers/jobs/5494600008?gh_jid=5494600008",
+    "url": "http://block.xyz/careers/jobs/5494606008?gh_jid=5494606008",
     "site": "block.xyz",
     "source": "greenhouse",
     "industry": "fintech",
@@ -9282,19 +12036,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-block-5509010008",
+    "id": "gh-block-5505294008",
     "title": "Software Engineer, Bank Rails",
     "company": "Block",
     "locations": [
+      "Bay Area, United States",
       "Seattle, United States",
-      "Melbourne, Australia",
-      "Bay Area, United States"
+      "Melbourne, Australia"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008",
+    "url": "http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008",
     "site": "block.xyz",
     "source": "greenhouse",
     "industry": "fintech",
@@ -9613,8 +12367,8 @@ window.JOBS_FINTECH = [
     "company": "Block",
     "locations": [
       "New York, United States",
-      "Toronto, Canada",
-      "Bay Area, United States"
+      "Bay Area, United States",
+      "Toronto, Canada"
     ],
     "remote": false,
     "rkind": null,
@@ -9634,19 +12388,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-block-5421096008",
+    "id": "gh-block-5414624008",
     "title": "Staff Software Engineer, Financial Platform - Issuing",
     "company": "Block",
     "locations": [
+      "Bay Area, United States",
       "Seattle, United States",
-      "Melbourne, Australia",
-      "Bay Area, United States"
+      "Melbourne, Australia"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "http://block.xyz/careers/jobs/5421096008?gh_jid=5421096008",
+    "url": "http://block.xyz/careers/jobs/5414624008?gh_jid=5414624008",
     "site": "block.xyz",
     "source": "greenhouse",
     "industry": "fintech",
@@ -9660,18 +12414,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-block-5372210008",
+    "id": "gh-block-5447957008",
     "title": "Staff Software Engineer, Payments Acquiring",
     "company": "Block",
     "locations": [
-      "Bay Area, United States",
-      "Seattle, United States"
+      "Seattle, United States",
+      "Bay Area, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-15",
-    "url": "http://block.xyz/careers/jobs/5372210008?gh_jid=5372210008",
+    "url": "http://block.xyz/careers/jobs/5447957008?gh_jid=5447957008",
     "site": "block.xyz",
     "source": "greenhouse",
     "industry": "fintech",
@@ -9794,30 +12548,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "ABOUT THE COMPANY Rain is the global stablecoin payments platform for enterprises, neobanks, platforms, developers, and AI agents. Our technology allows partners to move, store, and use stablecoins instantly and compliantly through global payment cards, rewards, on/offramps, wallets, and cross-border rails. As both a Visa and Mastercard Principal Member, Rain issues cards that work at more than 175 million merchant locations in over 220 countries and territories. Built natively for stablecoins and trusted by more than 100 organizations worldwide, Rain delivers secure, scalable infrastructure that makes money move freely and instantly around the world. You will have the opportunity to…",
-    "hasDesc": true
-  },
-  {
-    "id": "rc-tether-2872939",
-    "title": "Senior Compliance Specialist (Regulatory Compliance)",
-    "company": "Tether",
-    "locations": [
-      "United Kindom"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://tether.recruitee.com/o/senior-compliance-specialist-regulatory-compliance",
-    "source": "recruitee",
-    "site": "tether.io",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Комплаенс",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction. Innovate with Tether Stable Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT…",
     "hasDesc": true
   },
   {
@@ -10930,33 +13660,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-monzo-8398665",
-    "title": "Senior Treasury Product Control Analyst",
-    "company": "Monzo",
-    "locations": [
-      "Cardiff, London or",
-      "London"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": null,
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/monzo/jobs/8398665",
-    "site": "monzo.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Платежи",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-monzo-6758449",
     "title": "Software Engineer III",
     "company": "Monzo",
@@ -10986,18 +13689,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-monzo-6656228",
+    "id": "gh-monzo-8392560",
     "title": "Staff Backend Engineer",
     "company": "Monzo",
     "locations": [
-      "Barcelona",
-      "London"
+      "London",
+      "Barcelona"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
+    "url": "https://job-boards.greenhouse.io/monzo/jobs/8392560",
     "site": "monzo.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -11093,118 +13796,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8302558",
-    "title": "Engineering Manager - Financial Products",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 00 – 243 000",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8302558",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 243000,
-    "payMax": 243000,
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role: We’re looking for an Engineering Manager to lead a…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8349682",
-    "title": "Engineering Manager - IAM",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 198 000 – 293 000",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8349682",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 198000,
-    "payMax": 293000,
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager, IAM The “Identity and Access Management”…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8096256",
-    "title": "Engineering Manager - Identity and Access Management",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 198 000 – 293 000",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8096256",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 198000,
-    "payMax": 293000,
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager, Identity and Access Management The…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8146108",
-    "title": "Engineering Manager - Issuing",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 00 – 243 000",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8146108",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Платежи",
-    "payMin": 243000,
-    "payMax": 243000,
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role: We’re looking for an Engineering Manager to lead a…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-7842667",
     "title": "Financial Risk Analyst",
     "company": "Adyen",
@@ -11232,35 +13823,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8103468",
-    "title": "Mobile Staff Engineer - (Payments & Terminal Experiences)",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 235 – 317k",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8103468",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Платежи",
-    "payMin": 235,
-    "payMax": 317000,
-    "stack": [
-      "Kotlin",
-      "Swift"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Mobile Staff Engineer - Payments As a Staff Engineer in the…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8476636",
     "title": "Senior Product Manager - Risk Capabilities Engine",
     "company": "Adyen",
@@ -11282,121 +13844,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The opportunity: Every time an Adyen customer wants to accept a…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7773220",
-    "title": "Staff Engineer - Customer Interfaces (External Agentic Experiences)",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 258 – 367k",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7773220",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 258,
-    "payMax": 367000,
-    "permit": true,
-    "stack": [
-      "Java",
-      "TypeScript"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Customer Interfaces As a Staff Engineer for…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8300952",
-    "title": "Staff Engineer - Data Foundations",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 258 – 367k",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8300952",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 258,
-    "payMax": 367000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for global customers like Meta, Uber, H&M, and Microsoft, making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. We create an environment with opportunities for our people to succeed, backed by a culture that encourages ownership and provides the support to truly own your career. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team, delivering innovative and ethical solutions that help businesses achieve their ambitions faster. Data Foundations Adyen is building a top-tier data team across San…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8097513",
-    "title": "Staff Engineer - Intelligent Customer Experiences",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 258 – 367k",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8097513",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 258,
-    "payMax": 367000,
-    "permit": true,
-    "stack": [
-      "Java",
-      "TypeScript"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Intelligent Customer Experiences As a Staff…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8354657",
-    "title": "Staff Engineer - Mobile Payments & Terminal Experiences",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 235 – 317k",
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354657",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Платежи",
-    "payMin": 235,
-    "payMax": 317000,
-    "stack": [
-      "Kotlin",
-      "Swift"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Payments As a Staff Engineer in the Payments…",
     "hasDesc": true
   },
   {
@@ -11695,19 +14142,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-5072289101",
+    "id": "gh-ebury-5078425101",
     "title": "Credit Risk Analyst",
     "company": "Ebury",
     "locations": [
-      "Düsseldorf",
       "Frankfurt",
+      "Düsseldorf",
       "Hamburg"
     ],
     "remote": false,
     "rkind": "hybrid",
     "salary": null,
     "posted": "2026-12-14",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5072289101",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5078425101",
     "site": "ebury.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -11771,7 +14218,7 @@ window.JOBS_FINTECH = [
     "lang": "it",
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "Chi siamo Le banche tradizionali non ti hanno mai dato pieno controllo della tua vita finanziaria. Satispay esiste per cambiare le cose: per mettere il potere della finanza nelle mani delle persone. Questo significa rendere i servizi finanziari semplici e accessibili per oltre 6,5M di utenti. Abbiamo iniziato dai pagamenti, poi i benefit, gli investimenti, le carte… e non abbiamo finito. Anzi, siamo solo all’inizio. Ogni volta seguiamo la stessa logica: trovare un problema reale, risolverlo come si deve, e passare al successivo. La destinazione? Costruire la piattaforma finanziaria più amata al mondo. Se ti prendi la responsabilità dei risultati e non solo dei compiti, se resti accanto a…",
+    "descShort": "Chi siamo Le banche tradizionali non ti hanno mai dato pieno controllo della tua vita finanziaria. Satispay esiste per cambiare le cose: per mettere il potere della finanza nelle mani delle persone. Questo significa rendere i servizi finanziari semplici e accessibili per oltre 7M di utenti. Abbiamo iniziato dai pagamenti, poi i benefit, gli investimenti, le carte… e non abbiamo finito. Anzi, siamo solo all’inizio. Ogni volta seguiamo la stessa logica: trovare un problema reale, risolverlo come si deve, e passare al successivo. La destinazione? Costruire la piattaforma finanziaria più amata al mondo. Se ti prendi la responsabilità dei risultati e non solo dei compiti, se resti accanto a ciò…",
     "hasDesc": true
   },
   {
@@ -11798,7 +14245,7 @@ window.JOBS_FINTECH = [
     "payMax": 75600,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -11825,7 +14272,7 @@ window.JOBS_FINTECH = [
     "payMax": 93960,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -11853,55 +14300,7 @@ window.JOBS_FINTECH = [
       "SQL"
     ],
     "seen": "2026-12-16",
-    "descShort": "Please note that this job requires mandatory relocation to Luxembourg. About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5077744101",
-    "title": "AI Evaluation Product Manager",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-14",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5077744101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Продакт",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You'll Do • Build the evaluation framework for Binance AI Assistant and Agent products across core scenarios such as Q&A, trading…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5077743101",
-    "title": "AI Evaluation Product Manager - Data",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-14",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5077743101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Продакт",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You'll Do • Build the evaluation framework for financial data quality in AI-generated content — covering accuracy, timeliness, and…",
+    "descShort": "Please note that this job requires mandatory relocation to Luxembourg. About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's…",
     "hasDesc": true
   },
   {
@@ -12085,31 +14484,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About the Role: • Serve as the first point of contact for internal IT support, handling incidents and service requests across hardware…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5073275101",
-    "title": "KYB Product Manager",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong",
-      "Singapore"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-14",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5073275101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Комплаенс",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About the Role: • The Central Product Team at Binance is where innovation meets user experience. We're shaping the core platforms and…",
     "hasDesc": true
   },
   {
@@ -12597,37 +14971,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-coinbase-8443257",
-    "title": "Senior Software Engineer",
-    "company": "Coinbase",
-    "locations": [
-      "Berlin, Germany",
-      "Brazil",
-      "United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "€ 420.00 – 103 600",
-    "posted": "2026-12-14",
-    "url": "https://www.coinbase.com/careers/positions/8443257?gh_jid=8443257",
-    "site": "coinbase.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 453,
-    "payMax": 111888,
-    "stack": [
-      "Go",
-      "Docker"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-coinbase-8092651",
     "title": "Senior Software Engineer, Backend (Consumer - Growth Foundations)",
     "company": "Coinbase",
@@ -12658,18 +15001,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-coinbase-7930686",
+    "id": "gh-coinbase-8351163",
     "title": "Senior Software Engineer, Backend (Consumer - Risk)",
     "company": "Coinbase",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 191 100 – 191 100",
+    "salary": "$ 186 065 – 186 065",
     "posted": "2026-12-14",
-    "url": "https://www.coinbase.com/careers/positions/7930686?gh_jid=7930686",
+    "url": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163",
     "site": "coinbase.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -12677,8 +15020,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
-    "payMin": 191100,
-    "payMax": 191100,
+    "payMin": 186065,
+    "payMax": 186065,
     "stack": [
       "Python",
       "Java"
@@ -13024,35 +15367,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-coinbase-8144836",
-    "title": "Staff Data Engineer, Market Data",
-    "company": "Coinbase",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": "$ 207 485 – 244 100",
-    "posted": "2026-12-14",
-    "url": "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836",
-    "site": "coinbase.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Данные",
-    "payMin": 207485,
-    "payMax": 244100,
-    "stack": [
-      "C++",
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-coinbase-8439583",
     "title": "Staff Product Designer, Equities & Options",
     "company": "Coinbase",
@@ -13103,18 +15417,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-coinbase-8356846",
+    "id": "gh-coinbase-8359515",
     "title": "Staff Software Engineer - Backend (Consumer - Agentic Trading)",
     "company": "Coinbase",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 218 025 – 256 500",
+    "salary": "$ 217 900 – 217 900",
     "posted": "2026-12-14",
-    "url": "https://www.coinbase.com/careers/positions/8356846?gh_jid=8356846",
+    "url": "https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515",
     "site": "coinbase.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -13122,8 +15436,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": "Бэкенд",
-    "payMin": 218025,
-    "payMax": 256500,
+    "payMin": 217900,
+    "payMax": 217900,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
@@ -13694,18 +16008,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-7671614003",
+    "id": "gh-okx-7671615003",
     "title": "Senior/Principal Product Manager, DEX Trading",
     "company": "OKX",
     "locations": [
-      "Singapore",
-      "Hong Kong, Hong Kong SAR"
+      "Hong Kong, Hong Kong SAR",
+      "Singapore"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7671614003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/7671615003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -13721,18 +16035,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-8234292003",
+    "id": "gh-okx-8025867003",
     "title": "(Senior/Principal) Product Manager, Perp DEX Trading & API",
     "company": "OKX",
     "locations": [
-      "Singapore",
-      "Hong Kong, Hong Kong SAR"
+      "Hong Kong, Hong Kong SAR",
+      "Singapore"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8234292003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8025867003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -13746,18 +16060,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-8229095003",
+    "id": "gh-okx-8229096003",
     "title": "Senior Product Designer, Risk",
     "company": "OKX",
     "locations": [
-      "Singapore",
-      "Hong Kong, Hong Kong SAR"
+      "Hong Kong, Hong Kong SAR",
+      "Singapore"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8229095003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8229096003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -13765,7 +16079,6 @@ window.JOBS_FINTECH = [
     "role": "Риски",
     "grade": "Senior",
     "spec": null,
-    "permit": true,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "OKX will be prioritising applicants who have a current right to work in Singapore, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things…",
@@ -13797,18 +16110,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-8233831003",
+    "id": "gh-okx-8233835003",
     "title": "(Senior) Product Manager, DEX Institution Trading",
     "company": "OKX",
     "locations": [
-      "Hong Kong, Hong Kong SAR",
-      "Singapore"
+      "Singapore",
+      "Hong Kong, Hong Kong SAR"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8233831003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8233835003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -13825,18 +16138,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-8200181003",
+    "id": "gh-okx-8233840003",
     "title": "(Senior) Product Manager, Web3 Security and Risk Control",
     "company": "OKX",
     "locations": [
-      "Hong Kong, Hong Kong SAR",
-      "Singapore"
+      "Singapore",
+      "Hong Kong, Hong Kong SAR"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8200181003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8233840003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -14150,18 +16463,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8013442003",
+    "id": "gh-affirm-8013444003",
     "title": "Senior Software Engineer, Backend (Lakehouse Infra)",
     "company": "Affirm",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 195 000 – 255 000",
+    "salary": "$ 153 000 – 213 000",
     "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013442003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013444003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -14169,8 +16482,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
-    "payMin": 195000,
-    "payMax": 255000,
+    "payMin": 153000,
+    "payMax": 213000,
     "stack": [
       "Python",
       "Kotlin",
@@ -15571,8 +17884,8 @@ window.JOBS_FINTECH = [
     "company": "OKX",
     "locations": [
       "Singapore",
-      "San Jose, United States",
-      "New York, United States"
+      "New York, United States",
+      "San Jose, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -15882,43 +18195,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8207694",
-    "title": "KYC/CDD Knowledge Manager",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-11",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8207694",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Комплаенс",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role Adyen is moving fast, and our Merchant Operations…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8258802",
+    "id": "gh-adyen-8288362",
     "title": "Senior Compliance Officer - Brand Integrity",
     "company": "Adyen",
     "locations": [
+      "Singapore",
       "San Francisco",
-      "New York",
-      "Singapore"
+      "New York"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 145 000 – 195 000",
     "posted": "2026-12-11",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8258802",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8288362",
     "site": "adyen.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -15926,8 +18215,6 @@ window.JOBS_FINTECH = [
     "role": "Комплаенс",
     "grade": "Senior",
     "spec": null,
-    "payMin": 145000,
-    "payMax": 195000,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Compliance Officer We are looking for a highly…",
@@ -16068,8 +18355,7 @@ window.JOBS_FINTECH = [
     "title": "Analytics Engineer",
     "company": "GoCardless",
     "locations": [
-      "Lisbon, Portugal",
-      "Riga, Latvia"
+      "Lisbon, Portugal"
     ],
     "remote": false,
     "rkind": null,
@@ -16093,18 +18379,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-gocardless-8230417",
+    "id": "gh-gocardless-8210486",
     "title": "Data Engineer",
     "company": "GoCardless",
     "locations": [
-      "Riga, Latvia",
-      "Lisbon, Portugal"
+      "Lisbon, Portugal",
+      "Riga, Latvia"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-11",
-    "url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
+    "url": "https://job-boards.greenhouse.io/gocardless/jobs/8210486",
     "site": "gocardless.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -16127,8 +18413,8 @@ window.JOBS_FINTECH = [
     "company": "GoCardless",
     "locations": [
       "London, United Kingdom",
-      "Riga, Latvia",
-      "Lisbon, Portugal"
+      "Lisbon, Portugal",
+      "Riga, Latvia"
     ],
     "remote": false,
     "rkind": null,
@@ -16416,42 +18702,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-sumup-8969831002",
-    "title": "Marketing Design Lead",
-    "company": "SumUp",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-11",
-    "url": "https://sumup.com/careers/positions/8969831002?gh_jid=8969831002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Дизайн",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Marketing Design Lead, Consumer Department: Marketing Design, Consumer Location: London, United Kingdom Employment type: Full time, permanent. Team description SumUp Consumer team is growing into a core growth engine, and the design team behind it shapes everything customers see, from our website to paid ads, lifecycle messages, social content and co-branded cards. As Marketing Design Lead, you'll build and lead this team in London, setting its quality bar, ways of working and production process across six markets, while staying close to the craft yourself and working hand in hand with SumUp's central brand team. What you'll do • Lead creative execution for SumUp's consumer business…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-sumup-8966820002",
+    "id": "gh-sumup-8785374002",
     "title": "Senior Backend Engineer (Golang) - Business Account",
     "company": "SumUp",
     "locations": [
-      "Berlin, Germany",
-      "Vilnius, Lithuania"
+      "Vilnius, Lithuania",
+      "Berlin, Germany"
     ],
     "remote": false,
     "rkind": null,
     "salary": "4 366 – 7 280",
     "posted": "2026-12-11",
-    "url": "https://sumup.com/careers/positions/8966820002?gh_jid=8966820002",
+    "url": "https://sumup.com/careers/positions/8785374002?gh_jid=8785374002",
     "site": "sumup.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -16459,6 +18721,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
+    "payMin": 4366,
+    "payMax": 7280,
     "stack": [
       "Go",
       "Java",
@@ -16802,32 +19066,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Key Account Manager - Introductory Brokers Ebury Amsterdam - 4 days in office, 1 day home office / week The Opportunity Ebury is looking for a high-energy Key Account Manager to join our growing Amsterdam team. Our…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-fxpro-5073770101",
-    "title": "Deputy Head of Treasury",
-    "company": "FxPro",
-    "locations": [
-      "Cyprus, Ypsonas"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-11",
-    "url": "https://job-boards.eu.greenhouse.io/fxpro/jobs/5073770101",
-    "site": "fxpro.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Платежи",
-    "grade": "Lead",
-    "spec": null,
-    "reloc": true,
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Deputy Head of Treasury Join FxPro: be a part of our expanding international team, with offices in Limassol, London, Nassau, Dubai, and Yerevan FxPro boasts a diverse workforce of over 600 employees representing 50 nationalities, making it an exciting and dynamic workplace At FxPro, we see each team member as an integral part of our success story We are looking for a Deputy Head of Treasury to oversee day-to-day treasury operations, manage relationships with banks and other financial institutions, and oversee the handling of client funds. You will work closely with the Head of Treasury to manage liquidity, strengthen treasury controls, and lead the team in their absence Responsibilities •…",
     "hasDesc": true
   },
   {
@@ -17380,20 +19618,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8983326002",
+    "id": "gh-brex-8983403002",
     "title": "Commissions Analyst",
     "company": "Brex",
     "locations": [
-      "San Francisco, United States",
-      "New York, United States",
       "Vancouver, Canada",
+      "New York, United States",
+      "San Francisco, United States",
       "Seattle, United States"
     ],
     "remote": false,
     "rkind": null,
-    "salary": "$ 97 632 – 122 040",
+    "salary": "$ 86 400 – 108 000",
     "posted": "2026-12-11",
-    "url": "https://www.brex.com/careers/8983326002?gh_jid=8983326002",
+    "url": "https://www.brex.com/careers/8983403002?gh_jid=8983403002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -17401,8 +19639,8 @@ window.JOBS_FINTECH = [
     "role": "Аналитика",
     "grade": null,
     "spec": null,
-    "payMin": 97632,
-    "payMax": 122040,
+    "payMin": 86400,
+    "payMax": 108000,
     "stack": [
       "SQL"
     ],
@@ -17416,8 +19654,8 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "Seattle, United States",
-      "San Francisco, United States",
-      "New York, United States"
+      "New York, United States",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -17494,18 +19732,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8223054003",
+    "id": "gh-affirm-8223056003",
     "title": "Analytics Lead, Full Stack (Merchant Pricing)",
     "company": "Affirm",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 185 000 – 245 000",
+    "salary": "$ 145 000 – 205 000",
     "posted": "2026-12-11",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8223054003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8223056003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -17513,8 +19751,8 @@ window.JOBS_FINTECH = [
     "role": "Платежи",
     "grade": "Lead",
     "spec": null,
-    "payMin": 185000,
-    "payMax": 245000,
+    "payMin": 145000,
+    "payMax": 205000,
     "stack": [
       "SQL"
     ],
@@ -18110,7 +20348,8 @@ window.JOBS_FINTECH = [
     "title": "ICT GRC – Risk & Compliance Manager",
     "company": "N26",
     "locations": [
-      "Berlin"
+      "Berlin",
+      "Madrid"
     ],
     "remote": false,
     "rkind": null,
@@ -18410,57 +20649,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-sumup-8938524002",
-    "title": "Analytics Engineer - Global Fraud Prevention",
-    "company": "SumUp",
-    "locations": [
-      "Berlin, Germany"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://sumup.com/careers/positions/8938524002?gh_jid=8938524002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Антифрод",
-    "stack": [
-      "Python",
-      "AWS"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About the team: Our Global Fraud Prevention team protects SumUp and our merchants from fraud across onboarding, banking and card products. As our Analytics Engineer, you'll build one trusted source of truth for fraud data, working closely with the fraud strategy team and Risk Analytics. If your looking for a role where your work will have a real impact across our global approach to fraud prevention, this is it. What you'll do: • Build and own global data models for fraud, including fraud markings, classifications and checkpoint decisions, so every team works from the same definitions • Turn raw data from engineering and data science teams in different regions into clean, well structured…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-sumup-8938525002",
-    "title": "Compliance Officer",
-    "company": "SumUp",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://sumup.com/careers/positions/8938525002?gh_jid=8938525002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Комплаенс",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Compliance Officer Location: London, United Kingdom, office-first Employment type: Permanent Team description You’ll join our UK Compliance team. Together, we make sure SumUp operates safely, ethically, and in line with regulatory expectations across Europe. In this role, you’ll take the lead on compliance reviews and thematic testing across UK and EU regulatory areas such as PSD2/PSD3, Consumer Duty, and AML/CFT obligations. You’ll dive deep into emerging regulation, perform gap analyses, and turn findings into practical, actionable improvements that strengthen our compliance culture. You’ll work closely with stakeholders across Product, Operations, and Risk, building strong partnerships…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-sumup-8729773002",
     "title": "​​Senior Financial Analyst – Revenue Streams",
     "company": "SumUp",
@@ -18671,34 +20859,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-binance-5002667101",
-    "title": "AI Agent  Engineer",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong",
-      "Singapore"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002667101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Python",
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-binance-5025840101",
     "title": "AI Agent Product Manager",
     "company": "Binance",
@@ -18752,30 +20912,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About the Role: • This role requires both security and AI depth. You will use large language models, agents, and machine learning to…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5002533101",
-    "title": "AI Product Manager",
-    "company": "Binance",
-    "locations": [
-      "Singapore"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002533101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Продакт",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Responsibilities • Support the rollout and implementation of 2C AI product features; • Translate product requirements from stakeholders…",
     "hasDesc": true
   },
   {
@@ -18860,32 +20996,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You’ll Do: • Design and manage search recommendation services and models to support the content team, empowering content ecosystem…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5002683101",
-    "title": "Algorithm Engineer - Search & Recommendation（APAC - Remote)",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong",
-      "Singapore",
-      "Taiwan"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002683101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Responsibilities • Design and manage search recommendation services and models to support the content team, empowering content ecosystem…",
     "hasDesc": true
   },
   {
@@ -19003,33 +21113,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Responsibilities • Collaborate with relevant stakeholders to convert business requirements into services with solid code and meaningful…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5002679101",
-    "title": "Backend Engineer, Java - Web 3 Wallet",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong",
-      "Singapore"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002679101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Бэкенд",
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. The Binance Wallet team is building a decentralized version of Binance, featuring on-chain infrastructure, self-custody wallets, a DEX…",
     "hasDesc": true
   },
   {
@@ -19802,59 +21885,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-binance-5002687101",
-    "title": "Financial Data Engineer, AI/LLM",
-    "company": "Binance",
-    "locations": [
-      "Hong Kong",
-      "Singapore",
-      "Taiwan"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002687101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Данные",
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About Binance Binance is the global leading blockchain ecosystem, operating the world's largest digital asset trading platform by volume…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-binance-5014488101",
-    "title": "Financial Data Engineer, Stock & AI Data（APAC - Remote)",
-    "company": "Binance",
-    "locations": [
-      "Australia",
-      "Hong Kong",
-      "Singapore",
-      "Taiwan"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5014488101",
-    "site": "binance.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Данные",
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About Binance Binance is the global leading blockchain ecosystem, operating the world's largest digital asset trading platform by volume…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-binance-5002661101",
     "title": "Frontend Engineer - KYC",
     "company": "Binance",
@@ -20456,6 +22486,83 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-binance-5002479101",
+    "title": "MLRO - ADGM",
+    "company": "Binance",
+    "locations": [
+      "United Arab Emirates"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-10",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002479101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Комплаенс",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. The Money Laundering Reporting Officer (MLRO) will be responsible for ensuring compliance with applicable AML/CFT and virtual asset…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5041410101",
+    "title": "Operational Risk Specialist",
+    "company": "Binance",
+    "locations": [
+      "Australia",
+      "Hong Kong",
+      "Singapore",
+      "Taiwan",
+      "Thailand"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-10",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5041410101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Риски",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. About the Role: Own and execute the Country Risk dimension of the Group ERMF — the third face of the 3 Dimension risk model (Product ×…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-binance-5005249101",
+    "title": "OTC Sales Trader",
+    "company": "Binance",
+    "locations": [
+      "Hong Kong",
+      "United Arab Emirates"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-10",
+    "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5005249101",
+    "site": "binance.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Трейдинг",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. Responsibility • Support the OTC desk in driving trade volume by engaging with clients to understand their liquidity and trading needs…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-coinbase-8289798",
     "title": "Senior Complaints Analyst",
     "company": "Coinbase",
@@ -20758,6 +22865,34 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-bybit-4908928101",
+    "title": "Principal Backend Development Engineer",
+    "company": "Bybit",
+    "locations": [
+      "Kuala Lumpur, Malaysia",
+      "Abu Dhabi, UAE",
+      "Hong Kong SAR"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-10",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4908928101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": "Бэкенд",
+    "stack": [
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-bybit-4962938101",
     "title": "Principal Backend Development Engineer(Risk)",
     "company": "Bybit",
@@ -20862,18 +22997,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-7777032003",
+    "id": "gh-okx-7777031003",
     "title": "Senior Staff Software Engineer, Mobile Infrastructure",
     "company": "OKX",
     "locations": [
-      "Hong Kong, Hong Kong SAR",
-      "Singapore"
+      "Singapore",
+      "Hong Kong, Hong Kong SAR"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-10",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7777032003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/7777031003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -21062,19 +23197,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8981468002",
+    "id": "gh-brex-8981484002",
     "title": "Director, Fraud Risk & Operations",
     "company": "Brex",
     "locations": [
-      "San Francisco, United States",
+      "Seattle, United States",
       "New York, United States",
-      "Seattle, United States"
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-10",
-    "url": "https://www.brex.com/careers/8981468002?gh_jid=8981468002",
+    "url": "https://www.brex.com/careers/8981484002?gh_jid=8981484002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -21088,18 +23223,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8900330002",
+    "id": "gh-brex-8965492002",
     "title": "Senior Finance Manager, Marketing",
     "company": "Brex",
     "locations": [
-      "New York, United States",
-      "San Francisco, United States"
+      "San Francisco, United States",
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 203 400 – 254 250",
     "posted": "2026-12-10",
-    "url": "https://www.brex.com/careers/8900330002?gh_jid=8900330002",
+    "url": "https://www.brex.com/careers/8965492002?gh_jid=8965492002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -21115,19 +23250,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8980173002",
+    "id": "gh-brex-8980175002",
     "title": "Staff Product Manager, Growth (Onboarding & Credit)",
     "company": "Brex",
     "locations": [
-      "San Francisco, United States",
       "Seattle, United States",
+      "San Francisco, United States",
       "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-10",
-    "url": "https://www.brex.com/careers/8980173002?gh_jid=8980173002",
+    "url": "https://www.brex.com/careers/8980175002?gh_jid=8980175002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -22000,7 +24135,7 @@ window.JOBS_FINTECH = [
       "SQL"
     ],
     "seen": "2026-12-16",
-    "descShort": "Please note that this job requires mandatory relocation to Luxembourg. About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix…",
+    "descShort": "Please note that this job requires mandatory relocation to Luxembourg. About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's…",
     "hasDesc": true
   },
   {
@@ -22163,6 +24298,30 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Blockchain is connecting the world to the future of finance. As the most trusted and fastest-growing global crypto company, it helps millions of people worldwide safely access cryptocurrency. Since its inception in 2011, Blockchain has earned the trust of over 90 million wallet holders and more than 40 million verified users, facilitating over $1 trillion in crypto transactions. We are seeking a US Marketing Manager to grow our US business with a focus on Blockchain Wealth and GTM across the United States. This is a role for a skilled marketer and growth engineer, adept at creating content and at running the campaigns that activate a market. You will own US marketing end to end, from…",
+    "hasDesc": true
+  },
+  {
+    "id": "lv-coingecko-e292fa7e-4727-4aa6-8681-f051e8364500",
+    "title": "Full Stack Engineer (L2)",
+    "company": "CoinGecko",
+    "locations": [
+      "Selangor"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-09",
+    "url": "https://jobs.lever.co/coingecko/e292fa7e-4727-4aa6-8681-f051e8364500",
+    "source": "lever",
+    "site": "coingecko.com",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Coingecko is a global leader in tracking cryptocurrency data. Operating since 2014, Coingecko has built the world's largest cryptocurrency data platform, tracking over 10,000 tokens across more than 400 exchanges, serving over 300 million page views in more than 100 countries, and handling more than 45 billion API calls every month. We are proud to have played a major part in mainstream awareness, adoption, and education of cryptocurrency globally. We at Coingecko believe that cryptocurrency and blockchain will define the future of finance, bringing greater financial and economic freedom around the world. In anticipation of that future, Coingecko is building the foundation to scale…",
     "hasDesc": true
   },
   {
@@ -22533,19 +24692,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-8014747003",
+    "id": "gh-okx-8016694003",
     "title": "Head of Marketing Compliance",
     "company": "OKX",
     "locations": [
-      "Roles - EMEA",
       "EMEA",
+      "Roles - EMEA",
       "San Jose, United States"
     ],
     "remote": true,
     "rkind": "zone",
     "salary": null,
     "posted": "2026-12-09",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8014747003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8016694003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -22586,20 +24745,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8980161002",
+    "id": "gh-brex-8980162002",
     "title": "GRC Engineer II",
     "company": "Brex",
     "locations": [
-      "Seattle, United States",
-      "Vancouver, Canada",
       "San Francisco, United States",
-      "New York, United States"
+      "Seattle, United States",
+      "New York, United States",
+      "Vancouver, Canada"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-09",
-    "url": "https://www.brex.com/careers/8980161002?gh_jid=8980161002",
+    "url": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -22668,19 +24827,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8229177003",
+    "id": "gh-affirm-7801371003",
     "title": "Senior Software Engineer, Backend (Identity International)",
     "company": "Affirm",
     "locations": [
-      "United Kingdom",
       "Poland",
-      "Spain"
+      "Spain",
+      "United Kingdom"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "£ 120 000 – 168 000",
+    "salary": "€ 86 000 – 122 000",
     "posted": "2026-12-09",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8229177003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7801371003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -22688,9 +24847,6 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
-    "payMin": 152400,
-    "payMax": 213360,
-    "permit": true,
     "stack": [
       "Python",
       "Kotlin",
@@ -22892,18 +25048,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-robinhood-8374634",
+    "id": "gh-robinhood-8436046",
     "title": "Customer Experience Manager, Brokerage Services",
     "company": "Robinhood",
     "locations": [
-      "Denver, United States",
-      "Westlake, United States"
+      "Westlake, United States",
+      "Denver, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-09",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8436046?t=gh_src=&gh_jid=8436046",
     "site": "robinhood.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -23237,32 +25393,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8352483",
-    "title": "AI Tech Risk Officer",
-    "company": "Adyen",
-    "locations": [
-      "New York"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 145 000 – 260 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8352483",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Риски",
-    "grade": null,
-    "spec": null,
-    "payMin": 145000,
-    "payMax": 260000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. AI Tech Risk Officer Adyen combines the agility of a global…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8009789",
     "title": "APAC AML/CFT Compliance Lead",
     "company": "Adyen",
@@ -23284,62 +25414,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen is the financial technology platform of choice for leading companies. By providing end-to-end payments capabilities, data-driven insights, and financial products in a single global solution, Adyen helps businesses achieve their ambitions faster. With offices around the world, Adyen works with the likes of Facebook, Uber, H&M, eBay, and Microsoft. To maintain our momentum, we need people to join us in finding new ways of solving our unique challenges - people like you. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8269079",
-    "title": "CDD Risk Analyst, Event Driven Reviews",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 85 000 – 110 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8269079",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Риски",
-    "grade": null,
-    "spec": null,
-    "payMin": 85000,
-    "payMax": 110000,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the Team: As a CDD Risk Analyst, you will be focused on…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8301681",
-    "title": "Collections Analyst",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 100 000 – 130 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8301681",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Риски",
-    "grade": null,
-    "spec": null,
-    "payMin": 100000,
-    "payMax": 130000,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
     "hasDesc": true
   },
   {
@@ -23393,62 +25467,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8041403",
-    "title": "Engineering Manager - Bank Payments",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 180 000 – 243 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8041403",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Платежи",
-    "payMin": 180000,
-    "payMax": 243000,
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager - Bank Payments NORAM As an Engineering…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8090434",
-    "title": "Engineering Manager - Debit Card Payments",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 180 000 – 243 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8090434",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Платежи",
-    "payMin": 180000,
-    "payMax": 243000,
-    "permit": true,
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Engineering Manager - Debit Card Payments NORAM As an…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8438120",
     "title": "Event Marketing Manager",
     "company": "Adyen",
@@ -23474,31 +25492,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8188021",
-    "title": "Global Oversight Manager, Payment Methods",
-    "company": "Adyen",
-    "locations": [
-      "New York",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8188021",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Платежи",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the role We are looking for a strategic, structured, and…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-7862254",
     "title": "Group Product Manager – Fraud Intelligence",
     "company": "Adyen",
@@ -23520,88 +25513,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Opportunity Adyen is a full-stack payment processor and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8312348",
-    "title": "Group Product Manager, Revenue Platform",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 235 000 – 317 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8312348",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Продакт",
-    "grade": null,
-    "spec": null,
-    "payMin": 235000,
-    "payMax": 317000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Group Product Manager, Revenue Platform The Opportunity Adyen…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7939712",
-    "title": "GTM Forward Deployed Engineer",
-    "company": "Adyen",
-    "locations": [
-      "New York"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 169 000 – 222 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7939712",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 169000,
-    "payMax": 222000,
-    "stack": [
-      "Python",
-      "JavaScript"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the Role The GTM Engineer builds the automations, custom…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8162304",
-    "title": "Head of CDD and KYC, Americas",
-    "company": "Adyen",
-    "locations": [
-      "Chicago",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 190 000 – 260 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8162304",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Комплаенс",
-    "grade": "Lead",
-    "spec": null,
-    "payMin": 190000,
-    "payMax": 260000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The role As part of our regional growth, we are looking for a…",
     "hasDesc": true
   },
   {
@@ -23631,24 +25542,24 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8142106",
+    "id": "gh-adyen-8405650",
     "title": "Implementation Engineer",
     "company": "Adyen",
     "locations": [
-      "Chicago",
-      "New York",
-      "Singapore",
+      "London",
       "Mexico City",
       "Prague",
-      "London",
-      "Toronto",
-      "San Francisco"
+      "Singapore",
+      "San Francisco",
+      "Chicago",
+      "New York",
+      "Toronto"
     ],
     "remote": false,
     "rkind": null,
-    "salary": "$ 130 000 – 175 000",
+    "salary": "$ 140 000 – 220 000",
     "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8142106",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8405650",
     "site": "adyen.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -23656,9 +25567,6 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": null,
-    "payMin": 130000,
-    "payMax": 175000,
-    "permit": true,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Implementation Engineer Adyen is looking for an Implementation…",
@@ -23739,56 +25647,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8160966",
-    "title": "Machine Learning Engineering Manager, Credit & Underwriting",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8160966",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen. Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Financial Products About the Role The Financial Products org…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8113712",
-    "title": "Manager, Data Science - Checkout",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 207 000 – 279 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8113712",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Данные и ML",
-    "grade": null,
-    "spec": null,
-    "payMin": 207000,
-    "payMax": 279000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The opportunity Every time a shopper reaches an Adyen checkout…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8345927",
     "title": "Partnerships Growth & Operations Lead",
     "company": "Adyen",
@@ -23813,60 +25671,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8227268",
-    "title": "Payments & Product Partnerships Counsel, Americas",
-    "company": "Adyen",
-    "locations": [
-      "New York",
-      "San Francisco",
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 160 000 – 230 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8227268",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Платежи",
-    "grade": null,
-    "spec": null,
-    "payMin": 160000,
-    "payMax": 230000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team and role Adyen’s Payment & Product Partnerships…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8161148",
-    "title": "Principal Product Manager, AI-Native Merchant Experiences",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 330 000 – 462 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8161148",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Платежи",
-    "grade": "Lead",
-    "spec": null,
-    "payMin": 330000,
-    "payMax": 462000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Principal Product Manager, AI-Native Merchant Experiences The…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8396282",
     "title": "Principal Product Manager -  Data Foundations",
     "company": "Adyen",
@@ -23888,62 +25692,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The role Adyen runs payments, data, and financial products for…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8114423",
-    "title": "Product Compliance Manager, Scheme Compliance",
-    "company": "Adyen",
-    "locations": [
-      "New York",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 195 000 – 263 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8114423",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Комплаенс",
-    "grade": null,
-    "spec": null,
-    "reloc": true,
-    "payMin": 195000,
-    "payMax": 263000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Product Compliance Manager, Scheme Compliance We are looking…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8356380",
-    "title": "Product Compliance Officer, Growth",
-    "company": "Adyen",
-    "locations": [
-      "New York",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 120 000 – 195 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8356380",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Комплаенс",
-    "grade": null,
-    "spec": null,
-    "reloc": true,
-    "payMin": 120000,
-    "payMax": 195000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Compliance Officer, Growth Programs We are looking for a highly…",
     "hasDesc": true
   },
   {
@@ -24069,34 +25817,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8331933",
-    "title": "Senior CDD Risk Analyst, Direct Customer Onboarding",
-    "company": "Adyen",
-    "locations": [
-      "Chicago",
-      "San Francisco",
-      "Amsterdam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 119 000 – 154 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8331933",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Риски",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 119000,
-    "payMax": 154000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. CDD Direct Customer Onboarding Team Our Direct Customer…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8258553",
     "title": "Senior CDD Risk Analyst, Onboarding",
     "company": "Adyen",
@@ -24145,114 +25865,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8354222",
-    "title": "Senior Collections Analyst, Commercial Credit",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 100 000 – 130 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354222",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Риски",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 100000,
-    "payMax": 130000,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8354255",
-    "title": "Senior Commercial Collections Specialist, Fintech",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354255",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Риски",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8187387",
-    "title": "Senior Commercial Strategy Manager, Digital Content",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco",
-      "New York"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 186 000 – 275 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8187387",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Маркетинг",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 186000,
-    "payMax": 275000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the Vertical The Digital Content, Media & Communications…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7994249",
-    "title": "Senior Compliance Officer",
-    "company": "Adyen",
-    "locations": [
-      "New York",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 000.00 – 230 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7994249",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Комплаенс",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 230000,
-    "payMax": 230000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Compliance Officer Our fast-paced Compliance Advisory…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8305610",
     "title": "Senior Corporate Communications Manager",
     "company": "Adyen",
@@ -24277,85 +25889,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8354239",
-    "title": "Senior Credit Operations Analyst, Collections & Recovery",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8354239",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Риски",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. About the team Credit Risk Operations owns Adyen's global…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8242349",
-    "title": "Senior Digital Designer",
-    "company": "Adyen",
-    "locations": [
-      "Amsterdam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8242349",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Дизайн",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Figma"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Adyen is seeking a structured, proactive, and collaborative…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8397314",
-    "title": "Senior Employer Brand Program Manager, Events and Partnerships",
-    "company": "Adyen",
-    "locations": [
-      "Chicago",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 145 000 – 195 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8397314",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Маркетинг",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 145000,
-    "payMax": 195000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Employer Brand Program Manager, Events & Partnerships…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8069118",
     "title": "Senior Fraud Risk Management Expert",
     "company": "Adyen",
@@ -24377,35 +25910,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Fraud Risk Management Expert A key part of building our…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7848094",
-    "title": "Senior Implementation Engineer",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco",
-      "Toronto",
-      "London"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 184 000 – 276 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7848094",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 184000,
-    "payMax": 276000,
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Implementation Engineer As a Senior Implementation…",
     "hasDesc": true
   },
   {
@@ -24486,64 +25990,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-8012800",
-    "title": "Senior Manager, Community Marketing",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 145 000 – 195 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8012800",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Маркетинг",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 145000,
-    "payMax": 195000,
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role We are hiring an experienced Senior Manager of…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8160537",
-    "title": "Senior Partner Solution Engineer",
-    "company": "Adyen",
-    "locations": [
-      "Chicago",
-      "New York",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8160537",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Python",
-      "Java",
-      "JavaScript",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Senior Partner Solutions Engineer Adyen is looking for a Senior Partner Solutions Engineer with a hands-on track record of working with technologies like APIs and front end development. You can plan and execute complex system integration projects, and your mastery of our technologies enables you to build and maintain deep technical relationships with our most important strategic partners. This role focuses on ensuring our partners can successfully leverage the full potential of the Adyen platform for their customers through expert technical guidance and problem solving, product roadmap alignment, and architectural recommendations. As a Senior Partner Solutions Engineer, you will be a…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8352766",
     "title": "Senior Partner Solution Engineer - Device Assurance",
     "company": "Adyen",
@@ -24565,30 +26011,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Partner Solution Engineer - Device Assurance As a Senior…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8232429",
-    "title": "Senior Partner Solution Engineer - Hardware",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8232429",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Partner Solutions Engineer, Hardware Adyen is looking…",
     "hasDesc": true
   },
   {
@@ -24641,67 +26063,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-7684222",
-    "title": "Senior Platform Engineer",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 180 000 – 243 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7684222",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "DevOps",
-    "payMin": 180000,
-    "payMax": 243000,
-    "stack": [
-      "Python",
-      "Kotlin",
-      "Swift",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior CI/CD Engineer Adyen is looking for an Infrastructure…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7989148",
-    "title": "Senior Platform Engineer - Container Services",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 180 000 – 243 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7989148",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "DevOps",
-    "payMin": 180000,
-    "payMax": 243000,
-    "permit": true,
-    "stack": [
-      "Python",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Opportunity We are looking for a Platform Engineer for the…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-adyen-8281712",
     "title": "Senior Product Manager, AML",
     "company": "Adyen",
@@ -24723,58 +26084,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The opportunity: We are seeking a Senior Product Manager to…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8303418",
-    "title": "Senior Product Manager, Capital",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 201 600 – 302 400",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8303418",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Продакт",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 201600,
-    "payMax": 302400,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Product Manager, Capital We have a massive opportunity…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8018202",
-    "title": "Senior Product Manager, Issuing",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 180 000 – 250 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8018202",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Платежи",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 180000,
-    "payMax": 250000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Product Manager, Issuing We have a massive opportunity…",
     "hasDesc": true
   },
   {
@@ -24823,185 +26132,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "This is Adyen Adyen is the payments platform of choice for the world's top companies, delivering frictionless payments across online, mobile, and in-store channels. Our team members are motivated individuals that help each other do remarkable things every day. We face unique challenges and we solve those as a team. And together, we deliver innovative and ethical solutions that transform the way the world pays. Senior Regulatory Counsel Adyen is looking for a Senior Regulatory Counsel with extensive experience in banking, financial services, payments, or card networks. As a senior member of the team, you will deeply influence the importance of regulatory compliance in India and act as a…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8045874",
-    "title": "Senior Software Engineer, Agentic Experiences",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 198 000 – 293 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8045874",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 198000,
-    "payMax": 293000,
-    "stack": [
-      "Python",
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. The Role As a Senior Full Stack Engineer for Customer…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8128101",
-    "title": "Senior Software Engineer (Java) - Banking Accounts",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 180 000 – 243 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8128101",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Бэкенд",
-    "payMin": 180000,
-    "payMax": 243000,
-    "permit": true,
-    "stack": [
-      "Java",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, US Bank Accounts Team We’re looking…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7919162",
-    "title": "Senior Software Engineer (Java) - Banking Network",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 180 000 – 243 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7919162",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Бэкенд",
-    "payMin": 180000,
-    "payMax": 243000,
-    "permit": true,
-    "stack": [
-      "Java",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, Banking Network Team The Banking…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7683100",
-    "title": "Senior Software Engineer - Lending",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 190 000 – 290 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7683100",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 190000,
-    "payMax": 290000,
-    "permit": true,
-    "stack": [
-      "Java",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, Lending Build lending at Adyen from…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7919124",
-    "title": "Software Engineer II (Java) - Issuing",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 154 000 – 200 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7919124",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Платежи",
-    "payMin": 154000,
-    "payMax": 200000,
-    "permit": true,
-    "stack": [
-      "Java",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Senior Software Engineer, Issuing Team The Adyen Issuing…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8210671",
-    "title": "Software Engineer II (Kotlin) - Core Experience",
-    "company": "Adyen",
-    "locations": [
-      "Chicago"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 000.00 – 200 000",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8210671",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Бэкенд",
-    "payMin": 200000,
-    "payMax": 200000,
-    "permit": true,
-    "stack": [
-      "C++",
-      "Kotlin"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Adyen is looking for full-time Kotlin Engineers to help us…",
     "hasDesc": true
   },
   {
@@ -25107,152 +26237,11 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-adyen-6897762",
-    "title": "Staff Engineer - Financial Products",
-    "company": "Adyen",
-    "locations": [
-      "Chicago",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 235k – 317k",
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/6897762",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 235000,
-    "payMax": 317000,
-    "permit": true,
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Financial Products In this role, you will be a…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8160968",
-    "title": "Staff Machine Learning Engineer, Financial Products",
-    "company": "Adyen",
-    "locations": [
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8160968",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Python",
-      "Java",
-      "SQL",
-      "Docker",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen. Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Financial Products About the Role The Financial Products org…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8288601",
-    "title": "Staff Machine Learning Platform Engineer",
-    "company": "Adyen",
-    "locations": [
-      "Amsterdam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8288601",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "DevOps",
-    "stack": [
-      "Python",
-      "Java",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Machine Learning Platform Engineer As a Staff Engineer in…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-8003083",
-    "title": "Staff Software Engineer - Fraud Intelligence",
-    "company": "Adyen",
-    "locations": [
-      "Amsterdam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/8003083",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Антифрод",
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Java Engineer - Fraud Intelligence As a Staff Software…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-adyen-7124398",
-    "title": "Staff Software Engineer - Money Movement",
-    "company": "Adyen",
-    "locations": [
-      "Amsterdam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://job-boards.greenhouse.io/adyen/jobs/7124398",
-    "site": "adyen.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "This is Adyen Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. Staff Engineer - Money Movement In this role, you will be a…",
-    "hasDesc": true
-  },
-  {
     "id": "ab-mollie-a58c1ae6-c9b5-4365-8039-751d5cb206c8",
     "title": "Merchant Risk Analyst",
     "company": "Mollie",
     "locations": [
-      "Maastricht",
-      "Amsterdam"
+      "Maastricht"
     ],
     "remote": false,
     "rkind": null,
@@ -25720,34 +26709,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-coinbase-8167571",
-    "title": "Staff Software Engineer, Security Platform",
-    "company": "Coinbase",
-    "locations": [
-      "India",
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571",
-    "site": "coinbase.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Безопасность",
-    "stack": [
-      "Go",
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-fireblocks-4721467006",
     "title": "DevOps Team Leader",
     "company": "Fireblocks",
@@ -26046,34 +27007,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Fireblocks is the company bringing global finance onchain. Backed by over $1 billion in capital, we are the premier digital asset infrastructure provider trusted by thousands of industry-defining financial institutions, including banks, payment providers, fintechs, and global corporates such as BNY Mellon, BNP Paribas, ANZ Bank, Western Union, Stripe, and Revolut. Built for institutional scale and security, our enterprise-grade platform and network have powered over $14 trillion in digital asset transfers worldwide. About the Role This is an opportunity to join a fast-growing team and drive sales growth across Asia Pacific. You'll work closely with regional sales teams and leadership to…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-fireblocks-4701843006",
-    "title": "Senior Technical Support Engineer, Japan",
-    "company": "Fireblocks",
-    "locations": [
-      "Japan"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-08",
-    "url": "https://www.fireblocks.com/careers/position?gh_jid=4701843006",
-    "site": "fireblocks.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Python",
-      "JavaScript",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Fireblocks is the company bringing global finance onchain. Backed by over $1 billion in capital, we are the premier digital asset infrastructure provider trusted by thousands of industry-defining financial institutions, including banks, payment providers, fintechs, and global corporates such as BNY Mellon, BNP Paribas, ANZ Bank, Western Union, Stripe, and Revolut. Built for institutional scale and security, our enterprise-grade platform and network have powered over $14 trillion in digital asset transfers worldwide. Fireblocks is the company bringing global finance onchain. Backed by over $1 billion in capital, we are the premier digital asset infrastructure provider trusted by thousands of…",
     "hasDesc": true
   },
   {
@@ -26728,8 +27661,8 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "Seattle, United States",
-      "New York, United States",
-      "San Francisco, United States"
+      "San Francisco, United States",
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -28003,18 +28936,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-thunes-8011551003",
+    "id": "gh-thunes-7821244003",
     "title": "Business Intelligence Analyst",
     "company": "Thunes",
     "locations": [
-      "Singapore",
-      "Barcelona, Spain"
+      "Barcelona, Spain",
+      "Singapore"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-07",
-    "url": "https://www.thunes.com/jobs/8011551003?gh_jid=8011551003",
+    "url": "https://www.thunes.com/jobs/7821244003?gh_jid=7821244003",
     "site": "thunes.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -28348,34 +29281,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-5059771101",
-    "title": "Business Developer",
-    "company": "Ebury",
-    "locations": [
-      "Antwerp",
-      "Málaga",
-      "Madrid",
-      "Stockholm, Sweden",
-      "Auckland, New Zealand"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-07",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5059771101",
-    "site": "ebury.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Business Developer / FX Sales Associate Ebury Stockholm - Office based Launch Your FinTech Career as a Graduate Business Developer / FX Sales Associate at Ebury in our dynamic Stockholm team. Kickstart a meaningful sales…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-ebury-5060011101",
     "title": "Business Developer - French Speaking",
     "company": "Ebury",
@@ -28660,34 +29565,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-bybit-4948701101",
-    "title": "Database Development Engineer",
-    "company": "Bybit",
-    "locations": [
-      "Hong Kong SAR",
-      "Kuala Lumpur, Malaysia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-07",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948701101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Go",
-      "AWS"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-bybit-5039767101",
     "title": "Data Warehouse Engineer",
     "company": "Bybit",
@@ -28740,35 +29617,6 @@ window.JOBS_FINTECH = [
       "Python",
       "Java",
       "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-bybit-5015355101",
-    "title": "Principal Database Development Engineer",
-    "company": "Bybit",
-    "locations": [
-      "Hong Kong SAR",
-      "Kuala Lumpur, Malaysia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-07",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015355101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [
-      "Java",
-      "SQL",
-      "AWS"
     ],
     "seen": "2026-12-16",
     "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
@@ -29587,18 +30435,47 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-8226393003",
-    "title": "Senior Product Manager, Trading Growth",
-    "company": "OKX",
+    "id": "gh-bybit-4942186101",
+    "title": "Lead Backend Development Engineer",
+    "company": "Bybit",
     "locations": [
-      "Singapore",
-      "Hong Kong, Hong Kong SAR"
+      "Hong Kong SAR",
+      "Kuala Lumpur, Malaysia",
+      "Abu Dhabi, UAE"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-06",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/8226393003",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4942186101",
+    "site": "bybit.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": "Бэкенд",
+    "stack": [
+      "Java",
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-okx-8226394003",
+    "title": "Senior Product Manager, Trading Growth",
+    "company": "OKX",
+    "locations": [
+      "Hong Kong, Hong Kong SAR",
+      "Singapore"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-06",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8226394003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -29694,35 +30571,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "ABOUT AIRWALLEX Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific. We're co-headquartered in San Francisco and Singapore, with more than…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-coinbase-8366842",
-    "title": "Staff Software Engineer, AI Developer Productivity",
-    "company": "Coinbase",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": "$ 218 025 – 256 500",
-    "posted": "2026-12-05",
-    "url": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842",
-    "site": "coinbase.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 218025,
-    "payMax": 256500,
-    "stack": [
-      "Python",
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
     "hasDesc": true
   },
   {
@@ -30360,30 +31208,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-bybit-5016234101",
-    "title": "Austria Payment BD Manager",
-    "company": "Bybit",
-    "locations": [
-      "Vienna, Austria"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5016234101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Платежи",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-bybit-4975267101",
     "title": "Card Risk Strategy Specialist",
     "company": "Bybit",
@@ -30661,35 +31485,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-bybit-5027374101",
-    "title": "Lead Backend Development Engineer",
-    "company": "Bybit",
-    "locations": [
-      "Abu Dhabi, UAE",
-      "Hong Kong SAR",
-      "Kuala Lumpur, Malaysia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5027374101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "Бэкенд",
-    "stack": [
-      "C++",
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-bybit-4947347101",
     "title": "Lead Blockchain Development Engineer (Java)",
     "company": "Bybit",
@@ -30774,32 +31569,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-bybit-4936076101",
-    "title": "Principal Backend Development Engineer",
-    "company": "Bybit",
-    "locations": [
-      "Kuala Lumpur, Malaysia",
-      "Abu Dhabi, UAE",
-      "Hong Kong SAR"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4936076101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "Бэкенд",
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-bybit-5013054101",
     "title": "Principal Backend Development Engineer (C++)",
     "company": "Bybit",
@@ -30827,7 +31596,7 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-bybit-4962936101",
+    "id": "gh-bybit-4996350101",
     "title": "Principal Backend Development Engineer(C++)",
     "company": "Bybit",
     "locations": [
@@ -30838,7 +31607,7 @@ window.JOBS_FINTECH = [
     "rkind": null,
     "salary": null,
     "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4962936101",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4996350101",
     "site": "bybit.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -30848,67 +31617,6 @@ window.JOBS_FINTECH = [
     "spec": "Бэкенд",
     "stack": [
       "C++"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-bybit-5008561101",
-    "title": "Principal DevOps Engineer",
-    "company": "Bybit",
-    "locations": [
-      "Kuala Lumpur, Malaysia",
-      "Hong Kong SAR"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5008561101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "DevOps",
-    "stack": [
-      "Python",
-      "Java",
-      "SQL",
-      "AWS",
-      "Docker",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-bybit-5001784101",
-    "title": "Principal DevOps Engineer (Cloud Network)",
-    "company": "Bybit",
-    "locations": [
-      "Kuala Lumpur, Malaysia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5001784101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "DevOps",
-    "stack": [
-      "Python",
-      "AWS",
-      "Docker",
-      "Kubernetes"
     ],
     "seen": "2026-12-16",
     "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
@@ -31040,35 +31748,6 @@ window.JOBS_FINTECH = [
     "grade": "Lead",
     "spec": "Безопасность",
     "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-bybit-4948669101",
-    "title": "Principal SRE Engineer",
-    "company": "Bybit",
-    "locations": [
-      "Kuala Lumpur, Malaysia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948669101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "DevOps",
-    "stack": [
-      "Python",
-      "AWS",
-      "Docker",
-      "Kubernetes"
-    ],
     "seen": "2026-12-16",
     "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
     "hasDesc": true
@@ -31385,33 +32064,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-bybit-4948647101",
-    "title": "Senior Principal Site Reliability Engineer",
-    "company": "Bybit",
-    "locations": [
-      "Kuala Lumpur, Malaysia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-04",
-    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4948647101",
-    "site": "bybit.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [
-      "AWS",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance. Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-bybit-4856962101",
     "title": "Senior Risk Strategy Analyst",
     "company": "Bybit",
@@ -31546,20 +32198,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8963009002",
+    "id": "gh-brex-8963006002",
     "title": "Revenue Operations Senior Analyst",
     "company": "Brex",
     "locations": [
-      "Vancouver, Canada",
       "Seattle, United States",
-      "San Francisco, United States",
-      "New York, United States"
+      "New York, United States",
+      "Vancouver, Canada",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 114 808 – 143 510",
     "posted": "2026-12-04",
-    "url": "https://www.brex.com/careers/8963009002?gh_jid=8963009002",
+    "url": "https://www.brex.com/careers/8963006002?gh_jid=8963006002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -31567,6 +32219,8 @@ window.JOBS_FINTECH = [
     "role": "Аналитика",
     "grade": "Senior",
     "spec": null,
+    "payMin": 114808,
+    "payMax": 143510,
     "stack": [
       "SQL"
     ],
@@ -31744,18 +32398,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8218344003",
+    "id": "gh-affirm-8218346003",
     "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
     "company": "Affirm",
     "locations": [
-      "Spain",
-      "Poland"
+      "Poland",
+      "Spain"
     ],
     "remote": true,
     "rkind": "zone",
     "salary": "€ 86 000 – 122 000",
     "posted": "2026-12-04",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -31763,9 +32417,6 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "DevOps",
-    "payMin": 92880,
-    "payMax": 131760,
-    "permit": true,
     "stack": [
       "Python",
       "Kotlin",
@@ -32341,30 +32992,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "rc-bunq-2854395",
-    "title": "Product Owner - Reporting",
-    "company": "Bunq",
-    "locations": [
-      "Amsterdam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-03",
-    "url": "https://careers.bunq.com/o/product-owner-reporting",
-    "source": "recruitee",
-    "site": "bunq.com",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Продакт",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "bunq is expanding with full local branches in Ireland, Germany, Belgium, Spain, Austria and Portugal. Each one has to file its own regulatory reports, handle audits, and run PARPs (our Product Approval and Review Process, the risk check new products and significant changes pass before launch). As PO Reporting, you own all of it, across every country. You're the link between all the colleagues who own a piece of the puzzle, and you build agents so most of the reporting runs automatically. Why it matters: Our users expect their bank to be compliant at all times. Missed or late reports can delay bunq's expansion. Take Ownership: • Gather reporting needs with the country managers whenever bunq…",
-    "hasDesc": true
-  },
-  {
     "id": "ab-airwallex-c63335e7-1cb0-4cac-8799-4b31cf3ead3f",
     "title": "Account Executive, SME & Growth - BENELUX",
     "company": "Airwallex",
@@ -32483,7 +33110,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -32561,6 +33188,35 @@ window.JOBS_FINTECH = [
     "stack": [
       "Python",
       "Go"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-coinbase-8431811",
+    "title": "Staff Software Engineer, Security Platform",
+    "company": "Coinbase",
+    "locations": [
+      "United States",
+      "India"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-03",
+    "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811",
+    "site": "coinbase.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Безопасность",
+    "stack": [
+      "C++",
+      "Go",
+      "Java"
     ],
     "seen": "2026-12-16",
     "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
@@ -32761,20 +33417,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8971408002",
+    "id": "gh-brex-8971423002",
     "title": "Senior Solutions Architect",
     "company": "Brex",
     "locations": [
-      "San Francisco, United States",
-      "New York, United States",
+      "Vancouver, Canada",
       "Seattle, United States",
-      "Vancouver, Canada"
+      "San Francisco, United States",
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-03",
-    "url": "https://www.brex.com/careers/8971408002?gh_jid=8971408002",
+    "url": "https://www.brex.com/careers/8971423002?gh_jid=8971423002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -32901,7 +33557,7 @@ window.JOBS_FINTECH = [
     "title": "Product Designer",
     "company": "Middesk",
     "locations": [
-      "San Francisco"
+      "New York"
     ],
     "remote": true,
     "rkind": null,
@@ -33008,58 +33664,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "ABOUT NU Nu serves more than 143 million customers, guided by a mission to fight complexity and empower people. The company has been leading an industry transformation through innovative products and human-centered services. Proprietary technology and data at scale power Nu’s digital platform, built to promote financial access, advancement, and transparency. Its business model thrives on customer love and lower costs, feeding a flywheel of growth and profitability. Visit our Institutional Page https://www.nu.com/2026-en MACHINE LEARNING ENGINEER AT NUBANK At Nubank, Machine Learning Engineers sit at the core of how we make decisions at scale. We build, train, and deploy models that drive…",
-    "hasDesc": true
-  },
-  {
-    "id": "wk-starling-bank-69E400A67C",
-    "title": "Operational Resilience Risk Manager - 12 month FTC",
-    "company": "Starling Bank",
-    "locations": [
-      "London, United Kingdom",
-      "Cardiff, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-02",
-    "url": "https://apply.workable.com/j/69E400A67C",
-    "source": "workable",
-    "site": "starlingbank.com",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Риски",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Hello, we’re Starling. We built a new kind of bank because we knew technology had the power to help people save, spend and manage their money in a new and transformative way. We’re a fully licensed UK bank with the culture and spirit of a fast-moving, disruptive tech company. We’re a bank, but better: fairer, easier to use and designed to demystify money for everyone. Starling Bank is powered by Engine, the banking platform we built ourselves and which we are now rolling out to other banks around the world. We employ more than 3,500 people across our London, Southampton, Cardiff and Manchester offices. We are seeking an experienced risk expert to join our team as an Operational Resilience…",
-    "hasDesc": true
-  },
-  {
-    "id": "wk-starling-bank-8695510B9B",
-    "title": "Operational Risk Manager - 6 month FTC",
-    "company": "Starling Bank",
-    "locations": [
-      "London, United Kingdom",
-      "Cardiff, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-02",
-    "url": "https://apply.workable.com/j/8695510B9B",
-    "source": "workable",
-    "site": "starlingbank.com",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Риски",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Hello, we’re Starling. We built a new kind of bank because we knew technology had the power to help people save, spend and manage their money in a new and transformative way. We’re a fully licensed UK bank with the culture and spirit of a fast-moving, disruptive tech company. We’re a bank, but better: fairer, easier to use and designed to demystify money for everyone. Starling Bank is powered by Engine, the banking platform we built ourselves and which we are now rolling out to other banks around the world. We employ more than 3,500 people across our London, Southampton, Cardiff and Manchester offices. We are seeking an experienced risk expert to join our team as an Operational Risk Manager…",
     "hasDesc": true
   },
   {
@@ -33405,18 +34009,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-5043477101",
+    "id": "gh-ebury-5056800101",
     "title": "Senior Data Analyst - Finance",
     "company": "Ebury",
     "locations": [
-      "Málaga",
-      "Madrid"
+      "Madrid",
+      "Málaga"
     ],
     "remote": false,
-    "rkind": null,
+    "rkind": "hybrid",
     "salary": null,
     "posted": "2026-12-02",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5043477101",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5056800101",
     "site": "ebury.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -33515,36 +34119,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Senior Engineer – Whitelabeling & Partner Infrastructure Location: Kaunas, Lithuania (Private Ebury office inside a modern coworking space) Work Model: Hybrid (4 days in office, 1 day remote) About the Role We are looking for…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-ebury-5057466101",
-    "title": "Senior Software Engineer (Money Flows)",
-    "company": "Ebury",
-    "locations": [
-      "Madrid",
-      "London",
-      "Málaga"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-02",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5057466101",
-    "site": "ebury.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Python",
-      "AWS",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Senior Software Engineer (Money Flows) Ebury Madrid Office - Hybrid: 4 days in the office, 1 day working from home About the Role The Engineering team at Ebury is looking for a Senior Software Engineer to play a pivotal role…",
     "hasDesc": true
   },
   {
@@ -33939,20 +34513,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8943780002",
+    "id": "gh-brex-8943782002",
     "title": "Senior GRC Engineer",
     "company": "Brex",
     "locations": [
-      "Seattle, United States",
-      "Vancouver, Canada",
+      "San Francisco, United States",
       "New York, United States",
-      "San Francisco, United States"
+      "Seattle, United States",
+      "Vancouver, Canada"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 153 600 – 192 000",
     "posted": "2026-12-02",
-    "url": "https://www.brex.com/careers/8943780002?gh_jid=8943780002",
+    "url": "https://www.brex.com/careers/8943782002?gh_jid=8943782002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -34264,32 +34838,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-robinhood-8313806",
-    "title": "Platforms Risk and Control Specialist",
-    "company": "Robinhood",
-    "locations": [
-      "Chicago, United States",
-      "Denver, United States",
-      "Westlake, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-02",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8313806?t=gh_src=&gh_jid=8313806",
-    "site": "robinhood.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Риски",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-robinhood-8257636",
     "title": "Senior Product Manager, Money Movement Experiences",
     "company": "Robinhood",
@@ -34538,34 +35086,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "Employee Applicant Privacy Notice Who we are: Shape a brighter financial future with us. Together with our members, we’re changing the way people think about and interact with personal finance. We’re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals. The industry is going through an unprecedented transformation, and we’re at the forefront. We’re proud to come to work every day knowing that what we do has a direct impact on people’s lives, with our core values guiding us every step of the way. Join us to invest in yourself, your career, and the financial world. The role: We are looking…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-sofi-8037984003",
-    "title": "Principal Software Engineer, Data Platform — Data Trust & AI Context",
-    "company": "SoFi",
-    "locations": [
-      "Seattle",
-      "Cottonwood Heights",
-      "San Francisco"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-02",
-    "url": "https://sofi.com/careers/job/8037984003?gh_jid=8037984003",
-    "site": "sofi.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "Данные",
-    "stack": [
-      "AWS"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Employee Applicant Privacy Notice Who we are: Shape a brighter financial future with us. Together with our members, we’re changing the way people think about and interact with personal finance. We’re a next-generation financial services company and national bank using innovative, mobile-first technology to help our millions of members reach their goals. The industry is going through an unprecedented transformation, and we’re at the forefront. We’re proud to come to work every day knowing that what we do has a direct impact on people’s lives, with our core values guiding us every step of the way. Join us to invest in yourself, your career, and the financial world. The Role: SoFi’s ability to…",
     "hasDesc": true
   },
   {
@@ -35899,7 +36419,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we're not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
+    "descShort": "Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we're not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -36185,60 +36705,6 @@ window.JOBS_FINTECH = [
       "C++",
       "Go",
       "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-coinbase-8238716",
-    "title": "Senior Software Engineer (Institutional, Foundations)",
-    "company": "Coinbase",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": "$ 207 955 – 218 900",
-    "posted": "2026-12-01",
-    "url": "https://www.coinbase.com/careers/positions/8238716?gh_jid=8238716",
-    "site": "coinbase.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 207955,
-    "payMax": 218900,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-coinbase-8164730",
-    "title": "Software Engineer, CDP - Payment Acceptance",
-    "company": "Coinbase",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": "$ 152 405 – 179 300",
-    "posted": "2026-12-01",
-    "url": "https://www.coinbase.com/careers/positions/8164730?gh_jid=8164730",
-    "site": "coinbase.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Платежи",
-    "payMin": 152405,
-    "payMax": 179300,
-    "stack": [
-      "TypeScript"
     ],
     "seen": "2026-12-16",
     "descShort": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for…",
@@ -36573,18 +37039,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8735070002",
+    "id": "gh-brex-8783482002",
     "title": "Data Scientist II, Applied ML",
     "company": "Brex",
     "locations": [
-      "São Paulo, Brazil",
-      "San Francisco, United States"
+      "San Francisco, United States",
+      "São Paulo, Brazil"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 152 000 – 190 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
+    "url": "https://www.brex.com/careers/8783482002?gh_jid=8783482002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -36592,6 +37058,8 @@ window.JOBS_FINTECH = [
     "role": "Данные и ML",
     "grade": null,
     "spec": null,
+    "payMin": 152000,
+    "payMax": 190000,
     "stack": [
       "Python",
       "SQL"
@@ -36601,20 +37069,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8914950002",
+    "id": "gh-brex-8914953002",
     "title": "Director, Performance Marketing",
     "company": "Brex",
     "locations": [
-      "New York, United States",
-      "Seattle, United States",
+      "Vancouver, Canada",
       "San Francisco, United States",
-      "Vancouver, Canada"
+      "New York, United States",
+      "Seattle, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8914950002?gh_jid=8914950002",
+    "url": "https://www.brex.com/careers/8914953002?gh_jid=8914953002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -36628,47 +37096,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8963608002",
-    "title": "Engineering Manager, FinCrime Risk",
-    "company": "Brex",
-    "locations": [
-      "San Francisco, United States",
-      "Seattle, United States",
-      "New York, United States",
-      "Vancouver, Canada"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8963608002?gh_jid=8963608002",
-    "site": "brex.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to accelerate operations, gain real-time visibility, and control spend effortlessly. Brex’s AI-native automation and world-class service eliminate manual expense and accounting tasks for customers so they can focus on what matters most. Tens of thousands of the world's best companies run on Brex, including DoorDash, Coinbase, Robinhood, Zoom, Plaid, Reddit, and SeatGeek. Working at Brex allows you to push…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-brex-8857110002",
+    "id": "gh-brex-8877370002",
     "title": "Engineering Manager, Salesforce",
     "company": "Brex",
     "locations": [
+      "New York, United States",
       "San Francisco, United States",
       "Seattle, United States",
-      "Vancouver, Canada",
-      "New York, United States"
+      "Vancouver, Canada"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 240 000 – 300 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8857110002?gh_jid=8857110002",
+    "url": "https://www.brex.com/careers/8877370002?gh_jid=8877370002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -36741,21 +37182,21 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8907623002",
+    "id": "gh-brex-8907499002",
     "title": "Fraud Strategy Associate",
     "company": "Brex",
     "locations": [
-      "Seattle, United States",
-      "São Paulo, Brazil",
-      "San Francisco, United States",
       "Vancouver, Canada",
-      "New York, United States"
+      "São Paulo, Brazil",
+      "Seattle, United States",
+      "New York, United States",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
-    "salary": "$ 111 197 – 138 996",
+    "salary": "$ 95 040 – 118 800",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8907623002?gh_jid=8907623002",
+    "url": "https://www.brex.com/careers/8907499002?gh_jid=8907499002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -36763,8 +37204,8 @@ window.JOBS_FINTECH = [
     "role": "Антифрод",
     "grade": null,
     "spec": null,
-    "payMin": 111197,
-    "payMax": 138996,
+    "payMin": 95040,
+    "payMax": 118800,
     "stack": [
       "Python",
       "SQL"
@@ -36779,8 +37220,8 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "San Francisco, United States",
-      "New York, United States",
-      "Seattle, United States"
+      "Seattle, United States",
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -36916,9 +37357,9 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "New York, United States",
-      "San Francisco, United States",
       "Seattle, United States",
-      "Vancouver, Canada"
+      "Vancouver, Canada",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -36938,19 +37379,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8959354002",
+    "id": "gh-brex-8959174002",
     "title": "Senior Lifecycle Marketing Manager, Customer",
     "company": "Brex",
     "locations": [
-      "Seattle, United States",
+      "New York, United States",
       "San Francisco, United States",
-      "New York, United States"
+      "Seattle, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8959354002?gh_jid=8959354002",
+    "url": "https://www.brex.com/careers/8959174002?gh_jid=8959174002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -36966,18 +37407,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8935731002",
+    "id": "gh-brex-8919847002",
     "title": "Senior Product Designer, T&E",
     "company": "Brex",
     "locations": [
-      "New York, United States",
-      "San Francisco, United States"
+      "San Francisco, United States",
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8935731002?gh_jid=8935731002",
+    "url": "https://www.brex.com/careers/8919847002?gh_jid=8919847002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -36991,19 +37432,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8959595002",
+    "id": "gh-brex-8959593002",
     "title": "Senior Product Manager, Expenses",
     "company": "Brex",
     "locations": [
+      "San Francisco, United States",
       "New York, United States",
-      "Seattle, United States",
-      "San Francisco, United States"
+      "Seattle, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 184 000 – 230 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8959595002?gh_jid=8959595002",
+    "url": "https://www.brex.com/careers/8959593002?gh_jid=8959593002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37052,8 +37493,8 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "Seattle, United States",
-      "New York, United States",
-      "San Francisco, United States"
+      "San Francisco, United States",
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -37085,8 +37526,8 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "New York, United States",
-      "San Francisco, United States",
-      "São Paulo, Brazil"
+      "São Paulo, Brazil",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -37197,19 +37638,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8815512002",
+    "id": "gh-brex-8815438002",
     "title": "Software Engineer II, Backend",
     "company": "Brex",
     "locations": [
-      "Vancouver, Canada",
       "San Francisco, United States",
-      "New York, United States"
+      "New York, United States",
+      "Vancouver, Canada"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 152 000 – 190 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8815512002?gh_jid=8815512002",
+    "url": "https://www.brex.com/careers/8815438002?gh_jid=8815438002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37225,19 +37666,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8605062002",
+    "id": "gh-brex-8605074002",
     "title": "Software Engineer II, Data Enablement Platform",
     "company": "Brex",
     "locations": [
+      "Seattle, United States",
       "New York, United States",
-      "San Francisco, United States",
-      "Seattle, United States"
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 152 000 – 190 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8605062002?gh_jid=8605062002",
+    "url": "https://www.brex.com/careers/8605074002?gh_jid=8605074002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37256,19 +37697,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8939938002",
+    "id": "gh-brex-8928935002",
     "title": "Software Engineer II, Frontend (Banking)",
     "company": "Brex",
     "locations": [
-      "San Francisco, United States",
       "New York, United States",
+      "San Francisco, United States",
       "Seattle, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 152 000 – 190 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8939938002?gh_jid=8939938002",
+    "url": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37337,18 +37778,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8782403002",
+    "id": "gh-brex-8782405002",
     "title": "Staff Brand Designer",
     "company": "Brex",
     "locations": [
-      "San Francisco, United States",
-      "New York, United States"
+      "New York, United States",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 187 000 – 234 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8782403002?gh_jid=8782403002",
+    "url": "https://www.brex.com/careers/8782405002?gh_jid=8782405002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37394,19 +37835,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8777953002",
+    "id": "gh-brex-8777949002",
     "title": "Staff Product Designer",
     "company": "Brex",
     "locations": [
-      "Seattle, United States",
       "San Francisco, United States",
+      "Seattle, United States",
       "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 240 000 – 300 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8777953002?gh_jid=8777953002",
+    "url": "https://www.brex.com/careers/8777949002?gh_jid=8777949002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37453,9 +37894,9 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "Vancouver, Canada",
-      "New York, United States",
+      "San Francisco, United States",
       "Seattle, United States",
-      "San Francisco, United States"
+      "New York, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -37477,20 +37918,20 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8618063002",
+    "id": "gh-brex-8618076002",
     "title": "Staff Software Engineer, Banking",
     "company": "Brex",
     "locations": [
-      "Vancouver, Canada",
-      "San Francisco, United States",
       "Seattle, United States",
-      "New York, United States"
+      "Vancouver, Canada",
+      "New York, United States",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8618063002?gh_jid=8618063002",
+    "url": "https://www.brex.com/careers/8618076002?gh_jid=8618076002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37533,19 +37974,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-brex-8430182002",
+    "id": "gh-brex-8430196002",
     "title": "Staff Software Engineer, Product Data Platform",
     "company": "Brex",
     "locations": [
-      "San Francisco, United States",
       "Vancouver, Canada",
-      "Seattle, United States"
+      "Seattle, United States",
+      "San Francisco, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 240 000 – 300 000",
     "posted": "2026-12-01",
-    "url": "https://www.brex.com/careers/8430182002?gh_jid=8430182002",
+    "url": "https://www.brex.com/careers/8430196002?gh_jid=8430196002",
     "site": "brex.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37569,9 +38010,9 @@ window.JOBS_FINTECH = [
     "company": "Brex",
     "locations": [
       "Seattle, United States",
-      "Vancouver, Canada",
+      "New York, United States",
       "San Francisco, United States",
-      "New York, United States"
+      "Vancouver, Canada"
     ],
     "remote": false,
     "rkind": null,
@@ -37621,19 +38062,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7799329003",
+    "id": "gh-affirm-8011132003",
     "title": "Analytics Lead, Full Stack",
     "company": "Affirm",
     "locations": [
-      "United Kingdom",
+      "Canada",
       "United States",
-      "Canada"
+      "United Kingdom"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "£ 113 000 – 161 000",
+    "salary": "$ 145 000 – 205 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7799329003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011132003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37641,8 +38082,8 @@ window.JOBS_FINTECH = [
     "role": "Аналитика",
     "grade": "Lead",
     "spec": null,
-    "payMin": 143510,
-    "payMax": 204470,
+    "payMin": 145000,
+    "payMax": 205000,
     "stack": [
       "Python",
       "SQL"
@@ -37677,18 +38118,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8048119003",
+    "id": "gh-affirm-8048121003",
     "title": "Compensation Analyst II (Programs & Partnerships)",
     "company": "Affirm",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 115 000 – 165 000",
+    "salary": "$ 89 000 – 139 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8048119003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8048121003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37696,9 +38137,8 @@ window.JOBS_FINTECH = [
     "role": "Аналитика",
     "grade": null,
     "spec": null,
-    "payMin": 115000,
-    "payMax": 165000,
-    "permit": true,
+    "payMin": 89000,
+    "payMax": 139000,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the People Team The People team helps Affirmers cultivate a high-performing, inclusive organization. We focus on three core areas: attracting talent aligned to our mission, enabling growth through people and team development, and retaining employees through thoughtful experiences and rewards. We develop Affirm’s people programs and systems to create a workplace where all employees can thrive and contribute meaningfully. By investing in our people, we create a long-term advantage for the business. About the…",
@@ -37758,36 +38198,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7815950003",
-    "title": "Financial Model Risk Management Lead",
-    "company": "Affirm",
-    "locations": [
-      "Canada",
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": "$ 145 000 – 205 000",
-    "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7815950003",
-    "site": "affirm.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Риски",
-    "grade": "Lead",
-    "spec": null,
-    "payMin": 145000,
-    "payMax": 205000,
-    "stack": [
-      "Python",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About Enterprise Risk & Internal Audit The Enterprise Risk & Internal Audit department protects Affirm’s operations and long-term success. We identify, assess, and monitor risk across the business. Our work includes internal audits, regulatory assurance, fraud prevention, and crisis planning. The team maintains strong controls, tracks key risk indicators, and ensures readiness for external reviews. We uphold accountability, transparency, and resilience to support responsible growth. About the Team We're looking for…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-affirm-8004995003",
     "title": "Group Product Marketing Manager",
     "company": "Affirm",
@@ -37816,18 +38226,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8075412003",
+    "id": "gh-affirm-8075414003",
     "title": "IT Product Manager",
     "company": "Affirm",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 130 000 – 180 000",
+    "salary": "$ 101 000 – 151 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8075412003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8075414003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37835,9 +38245,8 @@ window.JOBS_FINTECH = [
     "role": "Продакт",
     "grade": null,
     "spec": null,
-    "payMin": 130000,
-    "payMax": 180000,
-    "permit": true,
+    "payMin": 101000,
+    "payMax": 151000,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About IT The IT team enables Affirmers to work securely and efficiently. We manage internal devices, networks, and systems, ensuring employees can collaborate and perform at their best. Our team supports onboarding, troubleshooting, and scaling technology across locations. We focus on usability, reliability, and security to maintain a productive work environment. The IT team ensures that Affirmers have the tools and support they need—wherever they work. About the role As an IT Product Manager, you'll help Affirmers…",
@@ -37873,18 +38282,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7821076003",
+    "id": "gh-affirm-7821078003",
     "title": "Manager, Fraud Operations",
     "company": "Affirm",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 145 000 – 205 000",
+    "salary": "$ 101 000 – 151 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7821076003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7821078003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37892,8 +38301,8 @@ window.JOBS_FINTECH = [
     "role": "Антифрод",
     "grade": null,
     "spec": null,
-    "payMin": 145000,
-    "payMax": 205000,
+    "payMin": 101000,
+    "payMax": 151000,
     "stack": [
       "Python",
       "SQL"
@@ -37903,19 +38312,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8041423003",
+    "id": "gh-affirm-8013440003",
     "title": "Manager, Machine Learning Engineering, Checkout",
     "company": "Affirm",
     "locations": [
+      "United Kingdom",
       "Poland",
-      "Spain",
-      "United Kingdom"
+      "Spain"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "€ 103 000 – 139 000",
+    "salary": "£ 142 000 – 190 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -37923,6 +38332,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": null,
+    "payMin": 180340,
+    "payMax": 241300,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. Join Affirm as a Machine Learning Engineering Manager and become a pivotal part of our International Credit Machine Learning group. Specifically, you will manage a team of ML engineers that builds the models powering credit lending decisions in countries across Europe and in Australia. You will lead your team in using novel ML techniques and rich data representations to predict repayment behavior and optimize how we offer loans to our borrowers. In this role, you will help shape the future of machine learning at…",
@@ -37982,18 +38393,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8197744003",
+    "id": "gh-affirm-8197742003",
     "title": "Manager, Software Engineering (Code Standards)",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "181 000 – 241 000",
+    "salary": "$ 230 000 – 290 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8197744003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8197742003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38001,8 +38412,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": null,
-    "payMin": 181000,
-    "payMax": 241000,
+    "payMin": 230000,
+    "payMax": 290000,
     "stack": [
       "Python",
       "Java",
@@ -38065,18 +38476,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8012916003",
+    "id": "gh-affirm-8012914003",
     "title": "Platform Marketing Lead",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 89 000 – 139 000",
+    "salary": "$ 115 000 – 165 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8012916003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8012914003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38084,8 +38495,9 @@ window.JOBS_FINTECH = [
     "role": "Маркетинг",
     "grade": "Lead",
     "spec": null,
-    "payMin": 89000,
-    "payMax": 139000,
+    "payMin": 115000,
+    "payMax": 165000,
+    "permit": true,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Team The Revenue team drives Affirm's top-line growth through strategic partnerships, growth initiatives, and go-to-market execution. We acquire, retain, and expand merchant relationships across eCommerce, in-store, telesales, and the Affirm app. The team leads onboarding, relationship management, and performance optimization to help partners succeed. We deliver value-added solutions, drive adoption, and support long-term business growth by connecting merchants and consumers through Affirm's products.…",
@@ -38226,18 +38638,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7818070003",
+    "id": "gh-affirm-7818068003",
     "title": "Senior Product Manager, 1: Many Merchant Growth",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 153 000 – 213 000",
+    "salary": "$ 195 000 – 255 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7818070003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7818068003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38245,8 +38657,8 @@ window.JOBS_FINTECH = [
     "role": "Платежи",
     "grade": "Senior",
     "spec": null,
-    "payMin": 153000,
-    "payMax": 213000,
+    "payMin": 195000,
+    "payMax": 255000,
     "stack": [
       "Figma"
     ],
@@ -38255,18 +38667,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8009665003",
+    "id": "gh-affirm-8009663003",
     "title": "Senior Product Manager, Consumer Payments",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 153 000 – 213 000",
+    "salary": "$ 195 000 – 255 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8009665003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8009663003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38274,8 +38686,8 @@ window.JOBS_FINTECH = [
     "role": "Платежи",
     "grade": "Senior",
     "spec": null,
-    "payMin": 153000,
-    "payMax": 213000,
+    "payMin": 195000,
+    "payMax": 255000,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision. About the role The…",
@@ -38425,18 +38837,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7820448003",
+    "id": "gh-affirm-7820446003",
     "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
     "company": "Affirm",
     "locations": [
-      "Poland",
-      "Spain"
+      "Spain",
+      "Poland"
     ],
     "remote": true,
     "rkind": "zone",
     "salary": "€ 86 000 – 122 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38444,6 +38856,9 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Платежи",
+    "payMin": 92880,
+    "payMax": 131760,
+    "permit": true,
     "stack": [
       "Python",
       "Kotlin",
@@ -38674,18 +39089,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7808386003",
+    "id": "gh-affirm-7808384003",
     "title": "Senior Software Engineer, Backend (PBA - Growth)",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 153 000 – 213 000",
+    "salary": "$ 195 000 – 255 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808386003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808384003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38693,8 +39108,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
-    "payMin": 153000,
-    "payMax": 213000,
+    "payMin": 195000,
+    "payMax": 255000,
     "stack": [
       "Python",
       "Kotlin",
@@ -38738,18 +39153,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8017284003",
+    "id": "gh-affirm-8017286003",
     "title": "Senior Software Engineer, Backend (Workload Safety)",
     "company": "Affirm",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 195 000 – 255 000",
+    "salary": "$ 153 000 – 213 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8017284003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8017286003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38757,8 +39172,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
-    "payMin": 195000,
-    "payMax": 255000,
+    "payMin": 153000,
+    "payMax": 213000,
     "stack": [
       "Python",
       "Kubernetes"
@@ -38801,19 +39216,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8200180003",
+    "id": "gh-affirm-8200178003",
     "title": "Senior Software Engineer, Fullstack (International Accelerator)",
     "company": "Affirm",
     "locations": [
-      "Poland",
       "Spain",
+      "Poland",
       "United Kingdom"
     ],
     "remote": true,
     "rkind": "zone",
     "salary": "€ 86 000 – 122 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8200178003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38821,6 +39236,9 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": null,
+    "payMin": 92880,
+    "payMax": 131760,
+    "permit": true,
     "stack": [
       "Python",
       "Kotlin",
@@ -38860,18 +39278,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7799935003",
+    "id": "gh-affirm-7799933003",
     "title": "Senior Software Engineer, Mobile (Repayment UX)",
     "company": "Affirm",
     "locations": [
-      "Spain",
-      "Poland"
+      "Poland",
+      "Spain"
     ],
     "remote": true,
     "rkind": "zone",
     "salary": "€ 86 000 – 122 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7799935003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7799933003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38879,8 +39297,6 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Платежи",
-    "payMin": 92880,
-    "payMax": 131760,
     "stack": [
       "TypeScript",
       "JavaScript"
@@ -38890,18 +39306,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8057950003",
+    "id": "gh-affirm-8057948003",
     "title": "Senior Staff Software Engineer, Backend (Compute Platform)",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 209 000 – 269 000",
+    "salary": "$ 265 000 – 325 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8057950003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8057948003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38909,8 +39325,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
-    "payMin": 209000,
-    "payMax": 269000,
+    "payMin": 265000,
+    "payMax": 325000,
     "stack": [
       "Python",
       "AWS",
@@ -38954,18 +39370,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8040751003",
+    "id": "gh-affirm-8040753003",
     "title": "Software Engineer II - CIAM",
     "company": "Affirm",
     "locations": [
-      "United States",
-      "Canada"
+      "Canada",
+      "United States"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 165 000 – 225 000",
+    "salary": "$ 133 000 – 183 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8040751003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8040753003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -38973,8 +39389,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": null,
-    "payMin": 165000,
-    "payMax": 225000,
+    "payMin": 133000,
+    "payMax": 183000,
     "stack": [
       "Python",
       "Kotlin"
@@ -39243,18 +39659,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7994555003",
+    "id": "gh-affirm-7994553003",
     "title": "Staff Security Engineer, Enterprise AI",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 173 000 – 233 000",
+    "salary": "$ 220 000 – 280 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7994555003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7994553003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -39262,8 +39678,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": "Безопасность",
-    "payMin": 173000,
-    "payMax": 233000,
+    "payMin": 220000,
+    "payMax": 280000,
     "stack": [
       "Python",
       "AWS",
@@ -39300,18 +39716,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-8003801003",
+    "id": "gh-affirm-8003799003",
     "title": "Staff Software Engineer, Backend (Identity Decisioning)",
     "company": "Affirm",
     "locations": [
-      "Canada",
-      "United States"
+      "United States",
+      "Canada"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "$ 181 000 – 241 000",
+    "salary": "$ 230 000 – 290 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8003801003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8003799003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -39319,8 +39735,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": null,
     "spec": "Бэкенд",
-    "payMin": 181000,
-    "payMax": 241000,
+    "payMin": 230000,
+    "payMax": 290000,
     "stack": [
       "Python",
       "Kotlin",
@@ -39332,19 +39748,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-affirm-7979134003",
+    "id": "gh-affirm-7931494003",
     "title": "Staff Software Engineer, Backend (Identity International)",
     "company": "Affirm",
     "locations": [
-      "United Kingdom",
       "Spain",
+      "United Kingdom",
       "Poland"
     ],
     "remote": true,
     "rkind": "zone",
-    "salary": "£ 142 000 – 190 000",
+    "salary": "€ 103 000 – 139 000",
     "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7979134003",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
     "site": "affirm.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -39352,8 +39768,9 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Junior",
     "spec": "Бэкенд",
-    "payMin": 180340,
-    "payMax": 241300,
+    "payMin": 111240,
+    "payMax": 150120,
+    "permit": true,
     "stack": [
       "Python",
       "Kotlin",
@@ -39394,37 +39811,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Observability team builds the platform every Affirm engineer relies on to understand the behavior and performance of our systems. Our platform ingests 200+ TB/day of metrics, logs, and traces from hundreds of services across 80+ Kubernetes clusters, and when a user's checkout fails, our data is how engineers find out why. Over the next year, we’re moving to wide events, with one context-rich event per request, improving the signal-to-noise ratio to make debugging faster. We’re also introducing log sampling and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-affirm-7819704003",
-    "title": "Staff Software Engineer, Backend (Order Platform)",
-    "company": "Affirm",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": "$ 230 000 – 290 000",
-    "posted": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/7819704003",
-    "site": "affirm.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Бэкенд",
-    "payMin": 230000,
-    "payMax": 290000,
-    "stack": [
-      "Python",
-      "Kotlin",
-      "AWS",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. As a Staff Software Engineer on the Order Platform team, you'll shape the systems that power every Affirm purchase after checkout — orders, captures, refunds, and settlement — and drive the technical strategy that lets our merchants and consumers transact reliably at scale. Your work raises the bar for reliability and simplicity across our engineering systems, keeping the platform highly available while defining the capabilities that unlock future product needs. We're a small, senior team doing high-leverage work…",
     "hasDesc": true
   },
   {
@@ -39959,33 +40345,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-5020380101",
-    "title": "Data Analyst - Fincrime Reporting",
-    "company": "Ebury",
-    "locations": [
-      "Madrid"
-    ],
-    "remote": false,
-    "rkind": "hybrid",
-    "salary": null,
-    "posted": "2026-11-30",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5020380101",
-    "site": "ebury.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Данные и ML",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Python",
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Data Analyst - FCC Reporting Location: Málaga or Madrid (Spain) - Hybrid: 4 days in the office, 1 day working from home per week Ebury’s strategic growth plan would not be possible without our Data Analytics & Compliance team…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-fxpro-5042439101",
     "title": "Marketing Manager (AI-driven)",
     "company": "FxPro",
@@ -40516,19 +40875,19 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-chime-8948694002",
+    "id": "gh-chime-8958818002",
     "title": "Program Manager, OMX SOTO",
     "company": "Chime",
     "locations": [
-      "San Francisco, United States",
       "Chicago, United States",
+      "San Francisco, United States",
       "New York, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-30",
-    "url": "https://boards.greenhouse.io/chime/jobs/8948694002?gh_jid=8948694002",
+    "url": "https://boards.greenhouse.io/chime/jobs/8958818002?gh_jid=8958818002",
     "site": "chime.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -41851,32 +42210,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-7777028003",
-    "title": "Principal/Senior Product Manager, AI & Web3 Wallet",
-    "company": "OKX",
-    "locations": [
-      "Singapore",
-      "Hong Kong, Hong Kong SAR"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-27",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7777028003",
-    "site": "okx.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Продакт",
-    "grade": "Lead",
-    "spec": "Блокчейн",
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "OKX will be prioritising applicants who have a current right to work in Hong Kong, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-okx-8218197003",
     "title": "Senior Product Manager, Localization Platform and Quality",
     "company": "OKX",
@@ -42369,18 +42702,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-5041088101",
+    "id": "gh-ebury-5041087101",
     "title": "Product Manager - Money Flows",
     "company": "Ebury",
     "locations": [
-      "Madrid",
-      "Valencia"
+      "Valencia",
+      "Madrid"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-26",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5041088101",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5041087101",
     "site": "ebury.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -43248,6 +43581,31 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-okx-8044165003",
+    "title": "Senior Visual Designer",
+    "company": "OKX",
+    "locations": [
+      "Hong Kong, Hong Kong SAR",
+      "Singapore"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-11-25",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/8044165003",
+    "site": "okx.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Крипта",
+    "role": "Дизайн",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "OKX will be prioritising applicants who have a current right to work in Singapore, and do not require OKX's sponsorship of a visa. Who We Are OKX is one of the world's leading crypto platforms — a regulated exchange, a self-custody wallet, and a growing ecosystem of decentralized applications used by millions globally. We move fast, ship constantly, and operate across trading, DeFi, payments, and social products — each with distinct users and design challenges. Our design organization is in the middle of a meaningful transformation: raising craft standards, building tighter brand-to-product coherence, and embedding AI into how we work. We're backed by our core principles — We Before Me, Do…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-robinhood-8331424",
     "title": "Crypto Compliance Lead, DeFi",
     "company": "Robinhood",
@@ -43913,7 +44271,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "Growth Tech Lead About us Satispay began by rethinking the simple act of a payment to remove the friction from our daily routines. But we didn’t stop there. Today, we are building a complete financial platform designed to empower people and concretely improve their lives. By giving our 6 million users a clear, open path to pay, save, and invest, we are evolving into the definitive destination for every financial need. What you’ll be doing As our Growth Tech Lead, you’ll be the person who turns technology, AI and data into Satispay’s next growth engine. You’ll lead a team of growth engineers and growth managers, own the roadmap of what we build, and scale the channels and products that will…",
+    "descShort": "Growth Tech Lead About us Satispay began by rethinking the simple act of a payment to remove the friction from our daily routines. But we didn’t stop there. Today, we are building a complete financial platform designed to empower people and concretely improve their lives. By giving our 7 million users a clear, open path to pay, save, and invest, we are evolving into the definitive destination for every financial need. What you’ll be doing As our Growth Tech Lead, you’ll be the person who turns technology, AI and data into Satispay’s next growth engine. You’ll lead a team of growth engineers and growth managers, own the roadmap of what we build, and scale the channels and products that will…",
     "hasDesc": true
   },
   {
@@ -44556,33 +44914,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-5044287101",
-    "title": "Business Developer / FX Sales Associate",
-    "company": "Ebury",
-    "locations": [
-      "Cluj",
-      "Sydney",
-      "Melbourne",
-      "Bucharest"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-23",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5044287101",
-    "site": "ebury.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Business Developer / FX Sales Associate Ebury Melbourne - Office based Launch Your FinTech Career as a Business Developer / FX Sales Associate at Ebury in our dynamic Melbourne team. Kickstart a meaningful sales career in the…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-ebury-5044846101",
     "title": "Staff Engineer (Money Flows: Payouts)",
     "company": "Ebury",
@@ -44635,7 +44966,7 @@ window.JOBS_FINTECH = [
     "lang": "it",
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "Inside Sales Welfare - SME Chi siamo Le banche tradizionali non ti hanno mai dato pieno controllo della tua vita finanziaria. Satispay esiste per cambiare le cose: per mettere il potere della finanza nelle mani delle persone. Questo significa rendere i servizi finanziari semplici e accessibili per oltre 6,5M di utenti. Abbiamo iniziato dai pagamenti, poi i benefit, gli investimenti, le carte… e non abbiamo finito. Anzi, siamo solo all’inizio. Ogni volta seguiamo la stessa logica: trovare un problema reale, risolverlo come si deve, e passare al successivo. La destinazione? Costruire la piattaforma finanziaria più amata al mondo. Se ti prendi la responsabilità dei risultati e non solo dei…",
+    "descShort": "Chi siamo Le banche tradizionali non ti hanno mai dato pieno controllo della tua vita finanziaria. Satispay esiste per cambiare le cose: per mettere il potere della finanza nelle mani delle persone. Questo significa rendere i servizi finanziari semplici e accessibili per oltre 7M di utenti. Abbiamo iniziato dai pagamenti, poi i benefit, gli investimenti, le carte… e non abbiamo finito. Anzi, siamo solo all’inizio. Ogni volta seguiamo la stessa logica: trovare un problema reale, risolverlo come si deve, e passare al successivo. La destinazione? Costruire la piattaforma finanziaria più amata al mondo. Se ti prendi la responsabilità dei risultati e non solo dei compiti, se resti accanto a ciò…",
     "hasDesc": true
   },
   {
@@ -47324,33 +47655,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-feedzai-7745616",
-    "title": "Engineering Manager - Performance & Reliability",
-    "company": "Feedzai",
-    "locations": [
-      "Portugal"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-19",
-    "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-    "site": "feedzai.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "AWS",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and prevent financial crime, fraud, and money laundering at scale: the world's top banks, payment networks, and acquirers trust our technology to safeguard more than one billion consumers and $9 trillion in payment volume every year. Feedzai is a Series D company and has raised $282M to date. With a valuation of $2 billion, our technology protects 1 billion consumers and 90 billion transactions each year. The Engineering (Tech) Team is…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-riskified-8591838002",
     "title": "Payment Fraud Product Manager",
     "company": "Riskified",
@@ -47403,18 +47707,17 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-riskified-8882903002",
+    "id": "gh-riskified-8938951002",
     "title": "Solutions Engineer",
     "company": "Riskified",
     "locations": [
-      "Melbourne",
       "Shanghai"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-19",
-    "url": "https://www.riskified.com/careers/job-description/?gh_jid=8882903002",
+    "url": "https://www.riskified.com/careers/job-description/?gh_jid=8938951002",
     "site": "riskified.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -48554,6 +48857,34 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-ebury-5039972101",
+    "title": "Business Developer",
+    "company": "Ebury",
+    "locations": [
+      "Stockholm, Sweden",
+      "Antwerp",
+      "Madrid",
+      "Málaga",
+      "Auckland, New Zealand"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-11-17",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5039972101",
+    "site": "ebury.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Business Developer / FX Sales Associate Ebury Stockholm - Office based Launch Your FinTech Career as a Graduate Business Developer / FX Sales Associate at Ebury in our dynamic Stockholm team. Kickstart a meaningful sales…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-ebury-5040434101",
     "title": "Business Developer - Private Markets FX Sales",
     "company": "Ebury",
@@ -48623,7 +48954,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -48648,7 +48979,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -48735,18 +49066,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-okx-7525131003",
+    "id": "gh-okx-6194768003",
     "title": "Principal / Senior Product Manager, Payment",
     "company": "OKX",
     "locations": [
-      "Singapore",
-      "Hong Kong, Hong Kong SAR"
+      "Hong Kong, Hong Kong SAR",
+      "Singapore"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-17",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7525131003",
+    "url": "https://job-boards.greenhouse.io/okx/jobs/6194768003",
     "site": "okx.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -49301,6 +49632,33 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-ebury-5017503101",
+    "title": "Business Developer / FX Sales Associate",
+    "company": "Ebury",
+    "locations": [
+      "Melbourne",
+      "Cluj",
+      "Bucharest",
+      "Sydney"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-11-16",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5017503101",
+    "site": "ebury.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Business Developer / FX Sales Associate Ebury Melbourne - Office based Launch Your FinTech Career as a Business Developer / FX Sales Associate at Ebury in our dynamic Melbourne team. Kickstart a meaningful sales career in the…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-ebury-5020767101",
     "title": "Business Developer (FX Sales Associate)",
     "company": "Ebury",
@@ -49566,18 +49924,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-5017220101",
+    "id": "gh-ebury-5017203101",
     "title": "Senior FX Product Manager - Hedging Conversion",
     "company": "Ebury",
     "locations": [
-      "Madrid",
-      "London"
+      "London",
+      "Madrid"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-16",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5017220101",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5017203101",
     "site": "ebury.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -49587,7 +49945,7 @@ window.JOBS_FINTECH = [
     "spec": null,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. FX Senior Product Manager - Hedging conversion Ebury Madrid Office - Hybrid: 4 days in the office, 1 day working from home per week As Ebury scales globally, we are evolving from a delivery-led organisation into a…",
+    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. FX Senior Product Manager - Hedging conversion Ebury London Office - Hybrid: 4 days in the office, 1 day working from home per week As Ebury scales globally, we are evolving from a delivery-led organisation into a…",
     "hasDesc": true
   },
   {
@@ -49749,18 +50107,48 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-ebury-4956759101",
-    "title": "Staff Engineer (Client Ops)",
+    "id": "gh-ebury-4947819101",
+    "title": "Senior Software Engineer (Money Flows)",
     "company": "Ebury",
     "locations": [
       "Málaga",
+      "London",
       "Madrid"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-16",
-    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4956759101",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4947819101",
+    "site": "ebury.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Платежи",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Python",
+      "AWS",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to succeed. If you’re a collaborator who wants to help transform how businesses operate globally, get in touch - we’d love to discuss how Ebury can accelerate your career so you can shape the future. Senior Software Engineer (Money Flows) Ebury Madrid Office - Hybrid: 4 days in the office, 1 day working from home About the Role The Engineering team at Ebury is looking for a Senior Software Engineer to play a pivotal role…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-ebury-4956760101",
+    "title": "Staff Engineer (Client Ops)",
+    "company": "Ebury",
+    "locations": [
+      "Madrid",
+      "Málaga"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-11-16",
+    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4956760101",
     "site": "ebury.com",
     "source": "greenhouse",
     "industry": "fintech",
@@ -50073,30 +50461,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "ab-upvest-9bc0554e-72c5-4746-9c43-454fb8fd3ace",
-    "title": "Brokerage Operations Intern (f/m/d)",
-    "company": "Upvest",
-    "locations": [
-      "Berlin"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-16",
-    "url": "https://jobs.ashbyhq.com/upvest/9bc0554e-72c5-4746-9c43-454fb8fd3ace",
-    "source": "ashby",
-    "site": "upvest.co",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Трейдинг",
-    "grade": "Junior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "At Upvest, we are on a mission to make investing as easy as spending money. Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so that fintechs and financial institutions can save resources and fully focus on their core business. We are proud to partner with Europe’s leading Fintechs and financial institutions such as DKB, Revolut, N26 and Raisin. Founded in 2017 by Martin Kassing, Upvest now brings together over 270 talented professionals from more than 70 nationalities. Upvest is backed by €280M in total funding from world-class…",
-    "hasDesc": true
-  },
-  {
     "id": "ab-upvest-e8fe1848-bb21-42dd-b678-c19afadc0f00",
     "title": "Treasury and Payments Associate (f/m/d)",
     "company": "Upvest",
@@ -50297,7 +50661,7 @@ window.JOBS_FINTECH = [
     "spec": null,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -50321,7 +50685,7 @@ window.JOBS_FINTECH = [
     "spec": null,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -50585,34 +50949,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "ab-zilch-926c7c77-07e7-445d-ad97-6f554235e523",
-    "title": "Engineering Manager II",
-    "company": "Zilch",
-    "locations": [
-      "Zilch United Kingdom"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-12",
-    "url": "https://jobs.ashbyhq.com/zilch/926c7c77-07e7-445d-ad97-6f554235e523",
-    "source": "ashby",
-    "site": "payzilch.com",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "C#",
-      "Java",
-      "AWS"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Who we are: We're one of Europe's fastest-growing fintech companies – on a mission to create the world's most empowering way to pay. We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers. Our mission is to become the best way to pay for anything, anywhere and say goodbye to credit costs for everyone. This is huge. Want to join us? About the role: As our Engineering Manager you'll play a pivotal role as a servant leader, directing, encouraging, and driving the team to excel. Your expertise will guide technical direction, mentor the team, and contribute hands-on. Day to day, you'll lead teams…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-blockchain-com-6446475",
     "title": "Senior Software Engineer, Trading",
     "company": "Blockchain.com",
@@ -50690,33 +51026,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "OKX will be prioritising applicants who have a current right to work in Singapore, and do not require OKX's sponsorship of a visa. Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-okx-7648794003",
-    "title": "Principal Engineer, Agent Infrastructure & Memory Architecture",
-    "company": "OKX",
-    "locations": [
-      "Hong Kong, Hong Kong SAR",
-      "Singapore",
-      "APAC"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-12",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7648794003",
-    "site": "okx.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "DevOps",
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every…",
     "hasDesc": true
   },
   {
@@ -51827,7 +52136,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "Please note that this opportunity requires relocation to our Luxembourg office. About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to…",
+    "descShort": "Please note that this opportunity requires relocation to our Luxembourg office. About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to…",
     "hasDesc": true
   },
   {
@@ -52280,6 +52589,7 @@ window.JOBS_FINTECH = [
     "spec": null,
     "stack": [
       "Go",
+      "Java",
       "TypeScript",
       "Docker",
       "Kubernetes"
@@ -52591,30 +52901,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Solaris: Europas führende Embedded-Finance-Plattform Solaris ist die Nummer 1 Plattform für Embedded Finance in Europa. Als BaaS-Pionier (Banking-as-a-Service) schlagen wir die Brücke zwischen smarter Finanztechnologie und lizenziertem Banking. 2016 in Berlin gegründet, befähigen wir Fintechs, digitale Ökosysteme und globale Brands dazu, Konten, Karten, Kredite und Payments nahtlos direkt in ihre eigenen Produkte einzubetten. Das Ergebnis: Intuitive Finanzprodukte, die Millionen von Nutzenden im Alltag begeistern. Als deutsche Vollbank kombinieren wir maximale IT-Sicherheit und regulatorische Stärke mit einer modularen, hoch skalierbaren Infrastruktur. Jetzt zünden wir die nächste Stufe…",
-    "hasDesc": true
-  },
-  {
-    "id": "ab-upvest-936058cd-9ffe-4286-9c68-7d024111b2f7",
-    "title": "Growth Strategy Intern (f/m/d)",
-    "company": "Upvest",
-    "locations": [
-      "Berlin"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-09",
-    "url": "https://jobs.ashbyhq.com/upvest/936058cd-9ffe-4286-9c68-7d024111b2f7",
-    "source": "ashby",
-    "site": "upvest.co",
-    "industry": "fintech",
-    "kind": "Банки",
-    "role": "Маркетинг",
-    "grade": "Junior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "At Upvest, we are on a mission to make investing as easy as spending money. Upvest empowers businesses to offer a wide range of investment products and the best experience in the field of capital market investment and retirement planning. Upvest’s Investment API is easy to integrate so that fintechs and financial institutions can save resources and fully focus on their core business. We are proud to partner with Europe’s leading Fintechs and financial institutions such as DKB, Revolut, N26 and Raisin. Founded in 2017 by Martin Kassing, Upvest now brings together over 270 talented professionals from more than 70 nationalities. Upvest is backed by €280M in total funding from world-class…",
     "hasDesc": true
   },
   {
@@ -53022,33 +53308,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-sumup-8427124002",
-    "title": "Senior Product Designer",
-    "company": "SumUp",
-    "locations": [
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-05",
-    "url": "https://sumup.com/careers/positions/8427124002?gh_jid=8427124002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Дизайн",
-    "grade": "Senior",
-    "spec": null,
-    "permit": true,
-    "stack": [
-      "Figma"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "SumUp | Product & Design | London, United Kingdom Competitive salary · Office-first This role does not support Visa sponsorship and candidates must have the right to work in the UK. About the team The Consumer Bank squad sits at the heart of one of SumUp's most exciting growth bets — scaling SumUp Pay, our consumer fintech product, to millions of active users across Europe. The team owns end-to-end UX and product design across the full user lifecycle, from onboarding and activation through to engagement features like Spaces, Open Banking insights, and budget tracking. This is a high-craft, high-autonomy environment where design isn't just execution — it's central to defining the problems…",
-    "hasDesc": true
-  },
-  {
     "id": "lv-nium-5dc59ff4-a0f5-430c-a567-d7a3b998d12c",
     "title": "Senior Product and Regulatory Counsel (APAC & Middle East)",
     "company": "Nium",
@@ -53070,91 +53329,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Nium, Global Leader in Payments Nium, the global leader in real-time, cross-border payments, was founded on the mission to deliver the global payments infrastructure of tomorrow, today. With the onset of the global economy, its payments infrastructure is shaping how banks, fintechs, and businesses everywhere collect, convert, and disburse funds instantly across borders. Its payout network supports 100 currencies and spans 220+ markets, 100 of which in real-time. Funds can be disbursed to accounts, wallets, and cards and collected locally in 35 markets. Nium's growing card issuance business is already available in 34 countries. Nium holds regulatory licenses and authorizations in more than…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-okx-7806737003",
-    "title": "Senior Engineer - Fiat Payment，Card",
-    "company": "OKX",
-    "locations": [
-      "Hong Kong, Hong Kong SAR"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-05",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7806737003",
-    "site": "okx.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Платежи",
-    "stack": [
-      "Java",
-      "SQL",
-      "AWS",
-      "Docker",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "About the OKX Card Team The OKX Card Team builds the payment infrastructure connecting digital assets to global commerce. Partnering with major card networks like Visa and Mastercard, we power the OKX crypto card platform. Our team handles the full card lifecycle and payment stack—from instant issuance and real-time transaction authorization (Auth) to settlement, ledger management, and card growth engines. We also actively embrace AI-assisted development to build fast, scale cleanly, and maximize engineering velocity. Key Responsibilities - Core Card Services: Develop and maintain reliable backend microservices in Java for card issuing, authorization pipelines, and settlement clearing. -…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-okx-7673564003",
-    "title": "Senior/Staff Engineer, Liquidity Platform, Trading Service",
-    "company": "OKX",
-    "locations": [
-      "Hong Kong, Hong Kong SAR"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-05",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7673564003",
-    "site": "okx.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Python",
-      "Java"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-okx-7678342003",
-    "title": "Senior/Staff Java Engineer, Fraud Risk",
-    "company": "OKX",
-    "locations": [
-      "Singapore"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-05",
-    "url": "https://job-boards.greenhouse.io/okx/jobs/7678342003",
-    "site": "okx.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Антифрод",
-    "stack": [
-      "Java",
-      "SQL",
-      "AWS"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves. Across our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every…",
     "hasDesc": true
   },
   {
@@ -53344,12 +53518,36 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
+    "id": "gh-robinhood-8160668",
+    "title": "Senior Product Designer, Trading",
+    "company": "Robinhood",
+    "locations": [
+      "Menlo Park, United States",
+      "New York, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-11-05",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8160668?t=gh_src=&gh_jid=8160668",
+    "site": "robinhood.com",
+    "source": "greenhouse",
+    "industry": "fintech",
+    "kind": "Банки",
+    "role": "Трейдинг",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading. About the team + role We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing…",
+    "hasDesc": true
+  },
+  {
     "id": "ab-middesk-ac623b9f-19d8-4f59-b4a7-84c903782388",
     "title": "Growth Lead, Paid",
     "company": "Middesk",
     "locations": [
-      "New York",
-      "San Francisco"
+      "New York"
     ],
     "remote": true,
     "rkind": null,
@@ -53581,32 +53779,6 @@ window.JOBS_FINTECH = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "About the Run & Grow: Run & Grow is where SumUp builds the platforms and capabilities that help merchants discover, join, use, and continue growing with our products. The tribe brings together engineering, product, design, and revenue operations teams around two connected goals: helping SumUp serve and retain merchants, and accelerating acquisition, activation, and engagement. Our work sits at the heart of SumUp’s growth engine. We turn complex challenges across merchant acquisition, identity, marketing technology, commercial systems, operations, risk, and compliance into reliable products and services that other teams can build on. The systems we create help SumUp move faster, make better…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-sumup-8907454002",
-    "title": "Senior Risk & Fraud Prevention Analyst",
-    "company": "SumUp",
-    "locations": [
-      "Berlin, Germany"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-04",
-    "url": "https://sumup.com/careers/positions/8907454002?gh_jid=8907454002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Антифрод",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Senior Risk & Fraud Prevention Analyst Berlin, Germany · Office-first · Permanent, full-time Team description Global Fraud Prevention protects SumUp's banking products, from issued cards to cash in and cash out flows, keeping millions of merchants and consumers safe from financial crime. This role plays a key part in building stronger fraud observability and smarter decisioning for fast growing card issuing and banking volumes across the globe. Complex fraud data gets turned into practical controls here, working closely with fraud operations, data science, product, and engineering teams, as well as card payment networks, to stay ahead of evolving fraud patterns and comply with regulatory…",
     "hasDesc": true
   },
   {
@@ -54361,7 +54533,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -54391,7 +54563,7 @@ window.JOBS_FINTECH = [
       "SQL"
     ],
     "seen": "2026-12-16",
-    "descShort": "Senior Data Analyst - Product About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who…",
+    "descShort": "Senior Data Analyst - Product About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who…",
     "hasDesc": true
   },
   {
@@ -54813,7 +54985,7 @@ window.JOBS_FINTECH = [
       "SQL"
     ],
     "seen": "2026-12-16",
-    "descShort": "Fraud Prevention Specialist About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who…",
+    "descShort": "Fraud Prevention Specialist About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work…",
     "hasDesc": true
   },
   {
@@ -55257,30 +55429,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardine’s platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled devices, 800 million consumers, and 3 million businesses worldwide. Leading companies including FIS, GoDaddy, Intuit, Edward Jones, ZoomInfo, and Checkout.com rely on Sardine to secure and grow trust in their products. Our culture: - We hire talented, self-motivated individuals with extreme ownership and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-veriff-8923220002",
-    "title": "Lead Product Manager, Veriff Network",
-    "company": "Veriff",
-    "locations": [
-      "US, Spain"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": null,
-    "posted": "2026-10-29",
-    "url": "https://www.veriff.com/careers/position/8923220002?gh_jid=8923220002",
-    "site": "veriff.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Продакт",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "About Veriff Veriff is building trust infrastructure for the internet. Our AI-powered identity verification and fraud prevention platform helps businesses across fintech, crypto, gaming, mobility and marketplaces know who their users are, and whether they can be trusted, in 230+ countries and territories. We build our own technology end to end, and every verification we run teaches us something about how fraud really works. The role Veriff sees fraud at a scale and breadth that no single platform can see on its own. Our job now is to turn that advantage into products customers can see, measure and act on, and to build the network that makes it compound. As Lead Product Manager for Fraud on…",
     "hasDesc": true
   },
   {
@@ -56298,8 +56446,7 @@ window.JOBS_FINTECH = [
     "title": "Solutions Engineer, Enterprise",
     "company": "Middesk",
     "locations": [
-      "New York",
-      "San Francisco"
+      "New York"
     ],
     "remote": true,
     "rkind": null,
@@ -56327,7 +56474,6 @@ window.JOBS_FINTECH = [
     "title": "Growth Engineer",
     "company": "Middesk",
     "locations": [
-      "San Francisco",
       "New York"
     ],
     "remote": true,
@@ -57152,31 +57298,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-sumup-8690946002",
-    "title": "Senior Software Engineer",
-    "company": "SumUp",
-    "locations": [
-      "Florianópolis, Brazil",
-      "São Paulo, Brazil"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-10-21",
-    "url": "https://sumup.com/careers/positions/8690946002?gh_jid=8690946002",
-    "site": "sumup.com",
-    "source": "greenhouse",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "At SumUp, we believe small merchants are the heartbeat of our communities. By joining the Lending team, you'll help keep a core credit product running for businesses across Europe and Brazil, one that's already proven, already trusted, and still has plenty of room to get better. As a Senior Backend Engineer, you'll be a technical anchor on the Servicing squad, operating with real autonomy to challenge existing patterns rather than just maintain them. This is a role for someone who's energised by complex, live systems, comfortable owning hard trade offs between speed and stability, and excited to help scale a regulated, high stakes platform without breaking what already works. What you'll do…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-raisin-4929079101",
     "title": "Head of Payment Operations US",
     "company": "Raisin",
@@ -57582,7 +57703,7 @@ window.JOBS_FINTECH = [
   },
   {
     "id": "ab-elliptic-51f1c7d2-dff9-46dc-8141-c25031b5fcdb",
-    "title": "Head of Compliance Product",
+    "title": "Principal Product Manager - Compliance",
     "company": "Elliptic",
     "locations": [
       "New York, United States",
@@ -57603,7 +57724,7 @@ window.JOBS_FINTECH = [
     "spec": null,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "We're hiring a Head of Compliance Product to lead the products at the heart of Elliptic and define what they become in the age of AI. Compliance is where Elliptic began and where our commercial core sits today. Some of the world's largest exchanges, banks and government agencies rely on our screening, monitoring and investigation products, and the industry they serve is at an inflection point. Compliance teams everywhere are looking to AI to make their work dramatically more efficient, freeing their people to focus on the judgement calls that genuinely need a human, with every automated decision auditable and explainable. Elliptic is building that future with our customers, not just for…",
+    "descShort": "We're hiring the Principal Product Manager - Compliance, to lead the products at the heart of Elliptic and define what they become in the age of AI. Compliance is where Elliptic began and where our commercial core sits today. Some of the world's largest exchanges, banks and government agencies rely on our screening, monitoring and investigation products, and the industry they serve is at an inflection point. Compliance teams everywhere are looking to AI to make their work dramatically more efficient, freeing their people to focus on the judgement calls that genuinely need a human, with every automated decision auditable and explainable. Elliptic is building that future with our customers…",
     "hasDesc": true
   },
   {
@@ -59292,7 +59413,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -59849,7 +59970,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -60535,54 +60656,6 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "ab-bitvavo-9ab951bc-7535-446d-9955-23fe97e2abd6",
-    "title": "Senior Product Marketing Manager - Customer Growth",
-    "company": "Bitvavo",
-    "locations": [
-      "Headquarters"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-09-28",
-    "url": "https://jobs.ashbyhq.com/bitvavo/9ab951bc-7535-446d-9955-23fe97e2abd6",
-    "source": "ashby",
-    "site": "bitvavo.com",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Маркетинг",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "In 2018, Bitvavo launched the first version of its digital assets trading platform, to bridge the gap between traditional currencies and digital assets. By offering transparent fees, a wide range of assets and an easy to use platform, Bitvavo is making the currency of the future accessible for everyone. In eight years time, Bitvavo has established itself as the market leader in the Netherlands and one of the largest in Europe, with over two million users exchanging tens of billions of digital assets a year. ABOUT THE OPPORTUNITY We are hiring a Senior Product Marketing Manager to own growth and go to market strategy for our retail product, growing usage through cross-sell, upsell and…",
-    "hasDesc": true
-  },
-  {
-    "id": "ab-bitvavo-f43ce6fc-4025-43ef-b51c-ca1234bc1431",
-    "title": "Senior Product Marketing Manager - Advanced Trading",
-    "company": "Bitvavo",
-    "locations": [
-      "Headquarters"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-09-28",
-    "url": "https://jobs.ashbyhq.com/bitvavo/f43ce6fc-4025-43ef-b51c-ca1234bc1431",
-    "source": "ashby",
-    "site": "bitvavo.com",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Трейдинг",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "In 2018, Bitvavo launched the first version of its digital assets trading platform, to bridge the gap between traditional currencies and digital assets. By offering transparent fees, a wide range of assets and an easy to use platform, Bitvavo is making the currency of the future accessible for everyone. In eight years time, Bitvavo has established itself as the market leader in the Netherlands and one of the largest in Europe, with over two million users exchanging tens of billions of digital assets a year. ABOUT THE OPPORTUNITY We're hiring a Senior Product Marketing Manager to own go-to-market and engagement for our most active, most sophisticated traders on our retail products, like…",
-    "hasDesc": true
-  },
-  {
     "id": "ab-mollie-be77df1f-e692-43b0-bbad-9e261ccc17ab",
     "title": "Presales Engineer - Poland & CEE",
     "company": "Mollie",
@@ -60912,34 +60985,6 @@ window.JOBS_FINTECH = [
     "payMax": 150000,
     "stack": [
       "Kotlin"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome. The median Ramp customer saves 7.5% and grows revenue 16% in…",
-    "hasDesc": true
-  },
-  {
-    "id": "ab-ramp-b66be397-240b-41a6-9b05-493299b270a9",
-    "title": "Software Engineering Intern, iOS",
-    "company": "Ramp",
-    "locations": [
-      "New York, United States"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": "$12.5K per month",
-    "posted": "2026-09-24",
-    "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9",
-    "source": "ashby",
-    "site": "ramp.com",
-    "industry": "fintech",
-    "kind": "Платежи",
-    "role": "Программирование",
-    "grade": "Junior",
-    "spec": "Мобильная",
-    "payMin": 150000,
-    "payMax": 150000,
-    "stack": [
-      "Swift"
     ],
     "seen": "2026-12-16",
     "descShort": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome. The median Ramp customer saves 7.5% and grows revenue 16% in…",
@@ -61682,8 +61727,7 @@ window.JOBS_FINTECH = [
     "title": "Growth Lead, Demand Generation",
     "company": "Middesk",
     "locations": [
-      "New York",
-      "San Francisco"
+      "New York"
     ],
     "remote": true,
     "rkind": null,
@@ -62315,7 +62359,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -62444,7 +62488,7 @@ window.JOBS_FINTECH = [
     "payMax": 75600,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -62471,7 +62515,7 @@ window.JOBS_FINTECH = [
     "payMax": 93960,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -62633,7 +62677,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -62658,7 +62702,7 @@ window.JOBS_FINTECH = [
     "reloc": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -62821,29 +62865,6 @@ window.JOBS_FINTECH = [
     ],
     "seen": "2026-12-16",
     "descShort": "HEALTH CAN’T WAIT. Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new standard in prevention insurance. Alan is the first company that integrates insurance, prevention, and…",
-    "hasDesc": true
-  },
-  {
-    "id": "ab-trust-wallet-362af2bc-a01c-4399-acaf-c9e1eac80c01",
-    "title": "Senior Product Marketing Manager",
-    "company": "Trust Wallet",
-    "locations": [],
-    "remote": true,
-    "rkind": "zone",
-    "salary": null,
-    "posted": "2026-08-27",
-    "url": "https://jobs.ashbyhq.com/trust-wallet/362af2bc-a01c-4399-acaf-c9e1eac80c01",
-    "source": "ashby",
-    "site": "trustwallet.com",
-    "industry": "fintech",
-    "kind": "Крипта",
-    "role": "Маркетинг",
-    "grade": "Senior",
-    "spec": null,
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "About the company Trust Wallet is the secure, self-custody Web3 wallet that empowers people to own and control their digital assets. Whether you're new to crypto or an experienced user, Trust Wallet makes it easier, safer, and more convenient to explore Web3, securely access dApps, manage your crypto, and buy and sell digital assets, all in one place. Role Summary We're looking for a Senior Product Marketing Manager who is equal parts strategist, executor, and Web3 native — someone who proudly calls themselves a degen and is deep in the trenches of the ecosystem they're marketing to. This is a high-impact, generalist role that sits at the intersection of brand, growth, product marketing…",
     "hasDesc": true
   },
   {
@@ -63365,18 +63386,18 @@ window.JOBS_FINTECH = [
     "hasDesc": true
   },
   {
-    "id": "gh-clearbank-8043856",
+    "id": "gh-clearbank-8067982",
     "title": "Senior Software Engineer, Java",
     "company": "ClearBank",
     "locations": [
-      "Austin, United States",
-      "New York, United States"
+      "New York, United States",
+      "Austin, United States"
     ],
     "remote": false,
     "rkind": null,
-    "salary": "$ 210 000 – 280 000",
+    "salary": "$ 225 000 – 300 000",
     "posted": "2026-08-17",
-    "url": "https://job-boards.greenhouse.io/clear/jobs/8043856",
+    "url": "https://job-boards.greenhouse.io/clear/jobs/8067982",
     "site": "clear.bank",
     "source": "greenhouse",
     "industry": "fintech",
@@ -63384,8 +63405,8 @@ window.JOBS_FINTECH = [
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Бэкенд",
-    "payMin": 210000,
-    "payMax": 280000,
+    "payMin": 225000,
+    "payMax": 300000,
     "stack": [
       "Java",
       "Swift",
@@ -64032,7 +64053,7 @@ window.JOBS_FINTECH = [
       "SQL"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -64366,7 +64387,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -64396,7 +64417,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -64534,7 +64555,7 @@ window.JOBS_FINTECH = [
       "SQL"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -65007,7 +65028,7 @@ window.JOBS_FINTECH = [
     "payMax": 93960,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "About us Satispay began by rethinking the simple act of a payment to remove the friction from our daily routines. But we didn’t stop there. Today, we are building a complete financial platform designed to empower people and concretely improve their lives. By giving our 6 million users a clear, open path to pay, save, and invest, we are evolving into the definitive destination for every financial need. What you'll be doing As our Product Lead – Business Domain, you’ll drive the evolution of our Business ecosystem and the products supporting the financial needs of companies. In this role, you will lead a team of business domain PMs while remaining directly hands-on with execution. This…",
+    "descShort": "About us Satispay began by rethinking the simple act of a payment to remove the friction from our daily routines. But we didn’t stop there. Today, we are building a complete financial platform designed to empower people and concretely improve their lives. By giving our 7 million users a clear, open path to pay, save, and invest, we are evolving into the definitive destination for every financial need. What you'll be doing As our Product Lead – Business Domain, you’ll drive the evolution of our Business ecosystem and the products supporting the financial needs of companies. In this role, you will lead a team of business domain PMs while remaining directly hands-on with execution. This…",
     "hasDesc": true
   },
   {
@@ -65115,7 +65136,7 @@ window.JOBS_FINTECH = [
     "lang": "it",
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "Chi siamo Le banche tradizionali non ti hanno mai dato pieno controllo della tua vita finanziaria. Satispay esiste per cambiare le cose: per mettere il potere della finanza nelle mani delle persone. Questo significa rendere i servizi finanziari semplici e accessibili per oltre 6,5M di utenti. Abbiamo iniziato dai pagamenti, poi i benefit, gli investimenti, le carte… e non abbiamo finito. Anzi, siamo solo all’inizio. Ogni volta seguiamo la stessa logica: trovare un problema reale, risolverlo come si deve, e passare al successivo. La destinazione? Costruire la piattaforma finanziaria più amata al mondo. Se ti prendi la responsabilità dei risultati e non solo dei compiti, se resti vicino a ciò…",
+    "descShort": "Chi siamo Le banche tradizionali non ti hanno mai dato pieno controllo della tua vita finanziaria. Satispay esiste per cambiare le cose: per mettere il potere della finanza nelle mani delle persone. Questo significa rendere i servizi finanziari semplici e accessibili per oltre 7M di utenti. Abbiamo iniziato dai pagamenti, poi i benefit, gli investimenti, le carte… e non abbiamo finito. Anzi, siamo solo all’inizio. Ogni volta seguiamo la stessa logica: trovare un problema reale, risolverlo come si deve, e passare al successivo. La destinazione? Costruire la piattaforma finanziaria più amata al mondo. Se ti prendi la responsabilità dei risultati e non solo dei compiti, se resti vicino a ciò…",
     "hasDesc": true
   },
   {
@@ -65145,7 +65166,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -65405,7 +65426,6 @@ window.JOBS_FINTECH = [
     "title": "Lead Data Scientist",
     "company": "Middesk",
     "locations": [
-      "San Francisco",
       "New York"
     ],
     "remote": true,
@@ -65735,7 +65755,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -65743,7 +65763,6 @@ window.JOBS_FINTECH = [
     "title": "Forward Deployed Engineer",
     "company": "Middesk",
     "locations": [
-      "San Francisco",
       "New York"
     ],
     "remote": true,
@@ -65915,7 +65934,6 @@ window.JOBS_FINTECH = [
     "title": "Data Scientist",
     "company": "Middesk",
     "locations": [
-      "San Francisco",
       "New York"
     ],
     "remote": true,
@@ -66154,7 +66172,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -66184,7 +66202,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -67116,7 +67134,7 @@ window.JOBS_FINTECH = [
       "AWS"
     ],
     "seen": "2026-12-16",
-    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 6.5M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way.…",
+    "descShort": "About us Traditional banking has never really given you control over your financial life. Satispay exists to change that: to empower people through finance. That means making financial services easy and accessible for over 7M users. We started with payments, then benefits, investing, cards... and we’re not done. Not even close. We follow the same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. If you own outcomes rather than tasks, stay close to what users need, and refuse to wait for someone else to fix what's broken — you'll find people here who work exactly in the same way. And…",
     "hasDesc": true
   },
   {
@@ -67525,7 +67543,6 @@ window.JOBS_FINTECH = [
     "title": "Software Engineer",
     "company": "Middesk",
     "locations": [
-      "San Francisco",
       "New York"
     ],
     "remote": true,

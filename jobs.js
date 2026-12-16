@@ -1,11 +1,524 @@
 // jobs.js — сгенерировано collect.py, руками не править.
-// Отрасль: gamedev. Обновлено: 2026-12-16. Вакансий: 920.
+// Отрасль: gamedev. Обновлено: 2026-12-16. Вакансий: 914.
 
 window.JOBS_DEMO = false;
 window.JOBS_UPDATED = "2026-12-16";
 window.JOBS_STUDIOS = 58;
 
 window.JOBS = [
+  {
+    "id": "gh-wargaming-8413564",
+    "title": "Lead VFX Artist (World of Tanks, PC)",
+    "company": "Wargaming",
+    "locations": [
+      "Kyiv"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8413564",
+    "site": "wargaming.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "VFX",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [
+      "Unity",
+      "Unreal",
+      "Maya",
+      "Blender",
+      "Houdini",
+      "Substance"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Job Overview Wargaming Kyiv is looking for an experienced VFX Artist to work on the legendary project World of Tanks. Our team is focused on becoming a reference point for art and technology in game real-time visual effects creation. This position provides a wide range of opportunities for skill development, artistic and career growth. What will you do? • Design and implement high-quality visual effects (e.g., snow, rain, fire, smoke, explosions, and other environmental effects) to support story, art direction, and gameplay. • Handle technical setup, integration, optimization, and troubleshooting of effects in our internal real-time engine. • Manage VFX performance (particle and overdraw…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-outfit7-8235629003",
+    "title": "Senior Product Manager",
+    "company": "Outfit7",
+    "locations": [
+      "Ljubljana, Slovenia",
+      "Limassol, Cyprus",
+      "Barcelona, Spain"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://outfit7.com/careers/jobs?gh_jid=8235629003",
+    "site": "outfit7.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Продакт",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "/",
+    "hasDesc": true
+  },
+  {
+    "id": "rc-huuuge-games-2873762",
+    "title": "Product Director",
+    "company": "Huuuge Games",
+    "locations": [
+      "Warszawa"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://huuuge.recruitee.com/o/product-director-2",
+    "source": "recruitee",
+    "site": "huuugegames.com",
+    "industry": "gamedev",
+    "role": "Продакт",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Introduction: At Huuuge Games we make top grossing mobile games that bring people together through fun and social mobile gaming. Join our Product team as Product Director and own what we build and why. Reporting to the VP of Product, you will lead 4 Senior Product Managers and a Senior Product Designer across feature development, player onboarding and retention, and DTC, turning strategic priorities into a roadmap that keeps millions of players coming back every day. This is a hands-on leadership role: you will stay close to your squads, coach through the work and help the team make sound decisions as they happen. Become a part of an exciting adventure bringing fun & truly social experience…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-2k-games-8197183003",
+    "title": "Senior UI Artist",
+    "company": "2K Games",
+    "locations": [
+      "San Mateo, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/2k/jobs/8197183003",
+    "site": "2k.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Арт",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Unreal"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "WHO WE ARE At 31st Union, we’re building the next standout AAA 3rd-person PvP shooter. A bold and original new game with a renewed direction and vision – a skill-based competitive multiplayer experience crafted from the ground up that will challenge and thrill players. At this time in the industry the opportunity to make an original game at a major publisher is scarce. As a team, we continue to see strong commitment and investment from Take-Two and 2K towards making an incredible game for our players. We have studios in the San Francisco Bay Area (San Mateo) and Valencia, Spain, with some remote opportunities available for the right person and right role. We are driven by our mission to…",
+    "hasDesc": true
+  },
+  {
+    "id": "ab-supercell-22d9c862-90e5-4023-8182-23df247a5f4c",
+    "title": "Tech Lead, Clash Royale",
+    "company": "Supercell",
+    "locations": [
+      "Helsinki"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.ashbyhq.com/supercell/22d9c862-90e5-4023-8182-23df247a5f4c",
+    "source": "ashby",
+    "site": "supercell.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "CLASH ROYALE IS RETHINKING HOW IT BUILDS. A DECADE IN, WE STILL WANT TO SURPRISE PLAYERS WITH NEW CARDS, MECHANICS AND WAYS TO PLAY. THE LESS TIME WE SPEND WAITING FOR A BUILD, THE MORE TIME WE HAVE TO FIND THE FUN. JOIN US TO HELP BUILDING THE TOOLS AND FOUNDATIONS THAT LET THE ROYALE TEAM TRY MORE IDEAS AND GET THE GOOD ONES INTO PLAYERS’ HANDS SAFELY. We’re looking for someone to lead our tech team across Helsinki and Shanghai. You would help decide which technical bets are worth making for Clash Royale and why they matter to players and the business. You’ll bring engineers, designers and QA together to set that direction, including figuring out where AI makes the work better and where…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-riot-games-8464630",
+    "title": "Esports Product Manager III - VCT Americas",
+    "company": "Riot Games",
+    "locations": [
+      "Los Angeles, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://www.riotgames.com/en/work-with-us/job/8464630?gh_jid=8464630",
+    "site": "riotgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Продакт",
+    "grade": null,
+    "spec": null,
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "The Esports team is focused on creating meaningful competitive experiences that inspire players and build lasting fandom. VALORANT Champions Tour brings together professional teams, players, and fans through regional competition and global events around the world. As the VCT Americas Product Manager, you will lead product planning and experience development for our highest-profile VCT Americas competitions, including Kickoff, Cups, studio competition, and live roadshow events across North America, Latin America, and Brazil. You will help shape what these products should be for fans and teams in the Region, translate product strategy into clear priorities and plans, and collaborate with…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-epic-games-6206041004",
+    "title": "Lead Gameplay Programmer",
+    "company": "Epic Games",
+    "locations": [
+      "Porto Alegre, Brazil",
+      "Cary, United States",
+      "Montreal, Canada"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 190 010 – 278 682",
+    "posted": "2026-12-16",
+    "url": "https://epicgames.com/careers/jobs/6206041004?gh_jid=6206041004",
+    "site": "epicgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Lead",
+    "spec": "Геймплей",
+    "payMin": 190010,
+    "payMax": 278682,
+    "stack": [
+      "Unreal",
+      "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - GAMES What We Do Unreal Engine projects have been leading the pack of real-time entertainment with our constantly growing team of programming experts. We’re always…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-epic-games-6141143004",
+    "title": "Machine Learning Engineer, Memory",
+    "company": "Epic Games",
+    "locations": [
+      "London, United Kingdom",
+      "Cary, United States",
+      "Porto Alegre, Brazil"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://epicgames.com/careers/jobs/6141143004?gh_jid=6141143004",
+    "site": "epicgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": null,
+    "spec": "Данные и ML",
+    "stack": [
+      "Unreal",
+      "Python"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - GAMES What We Do Unreal Engine projects have been leading the pack of real-time entertainment with our constantly growing team of engineering experts. We’re always…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-epic-games-6284154004",
+    "title": "Senior Gameplay Systems Programmer",
+    "company": "Epic Games",
+    "locations": [
+      "Vancouver, Canada",
+      "Cary, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 182 815 – 268 128",
+    "posted": "2026-12-16",
+    "url": "https://epicgames.com/careers/jobs/6284154004?gh_jid=6284154004",
+    "site": "epicgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Геймплей",
+    "payMin": 182815,
+    "payMax": 268128,
+    "stack": [
+      "Unreal",
+      "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - GAMES What We Do Unreal Engine projects have been leading the pack of real-time entertainment with our constantly growing team of programming experts. We’re always…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-epic-games-6208114004",
+    "title": "Senior Graphics Engineer",
+    "company": "Epic Games",
+    "locations": [
+      "Cary, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 209 399 – 307 119",
+    "posted": "2026-12-16",
+    "url": "https://epicgames.com/careers/jobs/6208114004?gh_jid=6208114004",
+    "site": "epicgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Движок",
+    "stack": [
+      "Unreal",
+      "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - UNREAL ENGINE What We Do Unreal Engine-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of engineering experts…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-epic-games-6296041004",
+    "title": "Senior Research Engineer, Epic Developer Assistant",
+    "company": "Epic Games",
+    "locations": [
+      "Cary, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 190 363 – 279 199",
+    "posted": "2026-12-16",
+    "url": "https://epicgames.com/careers/jobs/6296041004?gh_jid=6296041004",
+    "site": "epicgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 190363,
+    "payMax": 279199,
+    "stack": [
+      "Unreal",
+      "C++",
+      "Python"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts are…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-epic-games-6296056004",
+    "title": "Senior Research Programmer, Epic Developer Assistant",
+    "company": "Epic Games",
+    "locations": [
+      "Vancouver, Canada",
+      "Montreal, Canada"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 197 622 – 289 846",
+    "posted": "2026-12-16",
+    "url": "https://epicgames.com/careers/jobs/6296056004?gh_jid=6296056004",
+    "site": "epicgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 197622,
+    "payMax": 289846,
+    "stack": [
+      "Unreal",
+      "C++",
+      "Python"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts are…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-epic-games-5723660004",
+    "title": "UI Artist",
+    "company": "Epic Games",
+    "locations": [
+      "Porto Alegre, Brazil"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://epicgames.com/careers/jobs/5723660004?gh_jid=5723660004",
+    "site": "epicgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Арт",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Unreal",
+      "Photoshop",
+      "Figma"
+    ],
+    "seen": "2026-12-16",
+    "hasRu": true,
+    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do As a UI…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-scopely-5495176008",
+    "title": "Intern  Art - Royal Lounge Casino",
+    "company": "Scopely",
+    "locations": [
+      "Bangalore, India"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/scopely/jobs/5495176008?gh_jid=5495176008",
+    "site": "scopely.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Арт",
+    "grade": "Junior",
+    "spec": null,
+    "stack": [
+      "Unity",
+      "Blender",
+      "ZBrush",
+      "Photoshop"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Scopely is looking for a creative and enthusiastic AI Art (2D) - Intern to join our Royal Lounge Casino team in Bangalore on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. The Royal Lounge Casino team is home to slots, bingo, cards, and more! Work on incredible games, including a top-10 grossing app, alongside the best in the business. What You'll Be…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-scopely-5455004008",
+    "title": "Senior Engineer - Quality - MONOPOLY GO!",
+    "company": "Scopely",
+    "locations": [
+      "Barcelona, Spain",
+      "Seville, Spain",
+      "United Kingdom",
+      "United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/scopely/jobs/5455004008?gh_jid=5455004008",
+    "site": "scopely.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Unity"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Scopely is looking for a Senior Engineer - Quality to join our MONOPOLY GO! game team. This role can be based remotely on the US East Coast. This role requires occasional business travel to our studios in Spain, typically around twice per quarter. MONOPOLY GO! is a global phenomenon and the biggest mobile game launch in history, captivating millions of players worldwide. At Scopely, we care deeply about what we do and want to inspire play every day—whether in our work environments alongside our talented colleagues or through our deep connections with our communities. We are a global team of game lovers developing, publishing, and innovating across the games industry, connecting millions of…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-scopely-5511246008",
+    "title": "Senior Producer - Unannounced Project",
+    "company": "Scopely",
+    "locations": [
+      "Barcelona, Spain",
+      "United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 123 600 – 187 000",
+    "posted": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/scopely/jobs/5511246008?gh_jid=5511246008",
+    "site": "scopely.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Продюсирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Scopely is looking for a Senior Content Producer to join our unannounced cross-platform Strategy/MMO project in Barcelona in a hybrid basis. At Scopely, we care deeply about inspiring play, every day, both in how we work and in the experiences we create. We are a global team of game makers developing, publishing, and operating some of the most successful mobile-first and cross-platform games in the industry, connecting millions of players worldwide. We are building an ambitious new Strategy/MMO title and assembling a team of exceptional developers to help shape a long-lasting, content-rich live game. You will partner closely with Design, Narrative, Art, Tech, Product, and Live Ops to ensure…",
+    "hasDesc": true
+  },
+  {
+    "id": "sr-cd-projekt-red-744000167445661",
+    "title": "Senior Gameplay Engineer",
+    "company": "CD Projekt Red",
+    "locations": [
+      "Warsaw, Poland"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167445661",
+    "source": "smartrecruiters",
+    "site": "cdprojektred.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Геймплей",
+    "reloc": true,
+    "stack": [
+      "Unreal",
+      "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description At CD PROJEKT RED, we’ve built our legacy on the rich world and storytelling present in The Witcher to the dystopian future of Cyberpunk 2077. Now, we’re setting out on the next journey: to create a completely new IP which is Project Hadar. It is shaped by the same passion, quality, and vision that define everything we do. Project Hadar…",
+    "hasDesc": true
+  },
+  {
+    "id": "sr-cd-projekt-red-744000167411890",
+    "title": "Senior Engineer, NPC Life",
+    "company": "CD Projekt Red",
+    "locations": [
+      "Warsaw, Poland"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": "23 700 – 37 000 PLN",
+    "posted": "2026-12-16",
+    "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167411890",
+    "source": "smartrecruiters",
+    "site": "cdprojektred.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "reloc": true,
+    "payMin": 71100,
+    "payMax": 111000,
+    "stack": [
+      "Unreal",
+      "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description As a Senior Engineer in CD PROJEKT RED you will be responsible for the design, implementation, optimization and maintenance of our technology for Smart Objects related systems used in our games. In this position you will cooperate with designers, programmers and other specialists to build the tech that will drive our project and you’ll have the chance to try out…",
+    "hasDesc": true
+  },
+  {
+    "id": "sr-cd-projekt-red-744000167411963",
+    "title": "Senior Engineer, Open World",
+    "company": "CD Projekt Red",
+    "locations": [
+      "Warsaw, Poland"
+    ],
+    "remote": true,
+    "rkind": "zone",
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167411963",
+    "source": "smartrecruiters",
+    "site": "cdprojektred.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "reloc": true,
+    "stack": [
+      "Unreal",
+      "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description We are looking for an experienced and versatile Senior Engineer to join our Open World Engineering team working on The Witcher 4. Our team builds the technology that brings a large, immersive open world to life: the gameplay, AI and world systems that make it feel alive, the backend that supports them, and the tools and pipelines designers use to fill it with…",
+    "hasDesc": true
+  },
   {
     "id": "lv-animoca-brands-c3d9db47-ba20-4526-8221-52396aebcaf5",
     "title": "AI Product Manager",
@@ -309,6 +822,54 @@ window.JOBS = [
     "hasDesc": true
   },
   {
+    "id": "gh-riot-games-8304778",
+    "title": "Senior Game Designer, Characters - VALORANT",
+    "company": "Riot Games",
+    "locations": [
+      "Los Angeles, United States",
+      "Mercer Island, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-15",
+    "url": "https://www.riotgames.com/en/work-with-us/job/8304778?gh_jid=8304778",
+    "site": "riotgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Геймдизайн",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "As a Game Designer, you will design, tweak, and optimize the player experience. Your analytical skills, player insight, and creativity aid in crafting in- and out-of-game experiences that engage and surprise players. You will collaborate with interdisciplinary teams and work with every tool at hand to innovate and iterate player-focused designs that'll delight millions around the world. VALORANT is Riot’s take on a character-based tactical shooter (for more info on VALORANT click here!). As a Senior Game Designer working on the VALORANT Agents team you will design and deliver world-class agents that continue to surprise and delight players. You will deeply understand the tactical loop and…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-riot-games-8460955",
+    "title": "Senior Game Designer, Competitive Systems - VALORANT",
+    "company": "Riot Games",
+    "locations": [
+      "Los Angeles, United States",
+      "Mercer Island, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-15",
+    "url": "https://www.riotgames.com/en/work-with-us/job/8460955?gh_jid=8460955",
+    "site": "riotgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Геймдизайн",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "As a Senior Game Designer, you will design, tweak, and optimize the player experience. Your analytical skills, player insight, and creativity aid in crafting in- and out-of-game experiences that engage and surprise players. You will collaborate with interdisciplinary teams and work with every tool at hand to innovate and iterate player-focused designs that'll delight millions around the world. VALORANT is Riot’s take on a character-based tactical shooter (for more info on VALORANT click here!). As a Senior Game Designer on the Competitive Systems team, you’ll design and deliver world-class competitive and ranked systems that celebrate mastery, fairness, and player growth. You’ll develop a…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-riot-games-8351150",
     "title": "Senior Game Product Manager - Riftbound",
     "company": "Riot Games",
@@ -359,6 +920,36 @@ window.JOBS = [
     ],
     "seen": "2026-12-16",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in many broader domains. As a Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team goals. You’ll lead without authority and provide other engineers with a clear illustration of extraordinary engineering. VALORANT is Riot's take on a character-based tactical shooter (learn more about VALORANT here). As a Senior Software Engineer on the VALORANT Build Platforms team, you will develop and improve the technologies that enable us to deliver VALORANT into our players’ hands. You will improve the iteration flow for hundreds of developers, including…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-riot-games-8477899",
+    "title": "Senior Software Engineer, Core Services - VALORANT",
+    "company": "Riot Games",
+    "locations": [
+      "Los Angeles, United States",
+      "Mercer Island, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-15",
+    "url": "https://www.riotgames.com/en/work-with-us/job/8477899?gh_jid=8477899",
+    "site": "riotgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Unreal",
+      "C++",
+      "C#",
+      "Go",
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. As a Senior Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team objectives. You’ll lead without authority and provide other engineers with a clear illustration of extraordinary engineering. VALORANT is Riot's take on a character-based tactical shooter (for more info on VALORANT click here!). As a Senior Software Engineer in VALORANT’s Core Services team, you will join a team of engineers responsible for the core game services that power VALORANT, a global live-service game with millions of daily active Players. You will…",
     "hasDesc": true
   },
   {
@@ -432,6 +1023,36 @@ window.JOBS = [
     "hasDesc": true
   },
   {
+    "id": "gh-riot-games-8477901",
+    "title": "Staff Software Engineer, Core Services - VALORANT",
+    "company": "Riot Games",
+    "locations": [
+      "Los Angeles, United States",
+      "Mercer Island, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-15",
+    "url": "https://www.riotgames.com/en/work-with-us/job/8477901?gh_jid=8477901",
+    "site": "riotgames.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "Unreal",
+      "C++",
+      "C#",
+      "Go",
+      "Java"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. As a Staff Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team objectives. You’ll lead without authority and provide other engineers with a clear illustration of extraordinary engineering. VALORANT is Riot's take on a character-based tactical shooter (for more info on VALORANT click here!). As a Staff Software Engineer on VALORANT’s Core Services team, you will join a team of engineers responsible for the core game services that power VALORANT, a global live-service game with millions of daily active Players. You will lead…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-epic-games-6238833004",
     "title": "Gaming Threat Intelligence Analyst",
     "company": "Epic Games",
@@ -460,34 +1081,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-6142418004",
-    "title": "Machine Learning Engineer, Memory",
-    "company": "Epic Games",
-    "locations": [
-      "Porto Alegre, Brazil",
-      "Cary, United States",
-      "London, United Kingdom"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://epicgames.com/careers/jobs/6142418004?gh_jid=6142418004",
-    "site": "epicgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Данные и ML",
-    "stack": [
-      "Unreal",
-      "Python"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - GAMES What We Do Unreal projects have been leading the pack of real-time entertainment with our constantly growing team of engineering experts. We’re always improving…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-scopely-5511720008",
     "title": "Senior Analytics Manager",
     "company": "Scopely",
@@ -512,34 +1105,6 @@ window.JOBS = [
     ],
     "seen": "2026-12-16",
     "descShort": "Employer Website Senior Analytics Manager (Scopely, Inc.; Culver City, CA): Work closely with Product stakeholders to build the data and analytics strategy of the business. Foster a high-performance culture, leading analysts and delivering multiple projects and priorities in a fast-paced environment. Mentor and coach both new and experienced analytics colleagues in the development of skills and sophisticated business problem resolution. Demonstrate creative ability to recommend narratives and visualizations of data that empower key stakeholders to easily interpret complex information and quickly identify key insights. Partner with Data Science, Marketing Analytics, and Player Research teams…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-scopely-5455004008",
-    "title": "Senior Engineer - Quality - MONOPOLY GO!",
-    "company": "Scopely",
-    "locations": [
-      "Barcelona, Spain",
-      "Seville, Spain",
-      "United Kingdom",
-      "United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-15",
-    "url": "https://job-boards.greenhouse.io/scopely/jobs/5455004008?gh_jid=5455004008",
-    "site": "scopely.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Unity"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Scopely is looking for a Senior Engineer - Quality to join our MONOPOLY GO! game team. This role can be based remotely on the US East Coast. This role requires occasional business travel to our studios in Spain, typically around twice per quarter. MONOPOLY GO! is a global phenomenon and the biggest mobile game launch in history, captivating millions of players worldwide. At Scopely, we care deeply about what we do and want to inspire play every day—whether in our work environments alongside our talented colleagues or through our deep connections with our communities. We are a global team of game lovers developing, publishing, and innovating across the games industry, connecting millions of…",
     "hasDesc": true
   },
   {
@@ -2087,35 +2652,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-roblox-8487851",
-    "title": "Senior Network Engineer, Backbone/ Edge Network",
-    "company": "Roblox",
-    "locations": [
-      "Ashburn, United States",
-      "San Mateo, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 223 340 – 271 040",
-    "posted": "2026-12-15",
-    "url": "https://careers.roblox.com/jobs/8487851?gh_jid=8487851",
-    "site": "roblox.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 223340,
-    "payMax": 271040,
-    "permit": true,
-    "stack": [
-      "Python"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-roblox-8260128",
     "title": "Senior Security Operations Engineer, Incident Response",
     "company": "Roblox",
@@ -2259,36 +2795,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-roblox-8148679",
-    "title": "Senior Site Reliability Engineer, Compute",
-    "company": "Roblox",
-    "locations": [
-      "San Mateo, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 200 690 – 248 160",
-    "posted": "2026-12-15",
-    "url": "https://careers.roblox.com/jobs/8148679?gh_jid=8148679",
-    "site": "roblox.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "DevOps",
-    "payMin": 200690,
-    "payMax": 248160,
-    "permit": true,
-    "stack": [
-      "C#",
-      "Java",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-roblox-8131354",
     "title": "Senior Software Engineer, 3D Engine Scalability",
     "company": "Roblox",
@@ -2390,6 +2896,36 @@ window.JOBS = [
     "permit": true,
     "stack": [
       "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-roblox-7540219",
+    "title": "Senior Software Engineer, Avatar Animation",
+    "company": "Roblox",
+    "locations": [
+      "San Mateo, United States",
+      "Vancouver, Canada"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 248 160 – 301 160",
+    "posted": "2026-12-15",
+    "url": "https://careers.roblox.com/jobs/7540219?gh_jid=7540219",
+    "site": "roblox.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Анимация",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 248160,
+    "payMax": 301160,
+    "permit": true,
+    "stack": [
+      "C++",
+      "Lua"
     ],
     "seen": "2026-12-16",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
@@ -2689,6 +3225,34 @@ window.JOBS = [
     "hasDesc": true
   },
   {
+    "id": "gh-roblox-8381855",
+    "title": "Senior Software Engineer, Engine Build Systems",
+    "company": "Roblox",
+    "locations": [
+      "San Mateo, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 248 160 – 301 160",
+    "posted": "2026-12-15",
+    "url": "https://careers.roblox.com/jobs/8381855?gh_jid=8381855",
+    "site": "roblox.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 248160,
+    "payMax": 301160,
+    "permit": true,
+    "stack": [
+      "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
+    "hasDesc": true
+  },
+  {
     "id": "gh-roblox-8047829",
     "title": "Senior Software Engineer, Engineering Acceleration",
     "company": "Roblox",
@@ -2743,6 +3307,34 @@ window.JOBS = [
     "permit": true,
     "stack": [
       "C++"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-roblox-8470079",
+    "title": "Senior Software Engineer, Engine Orchestration",
+    "company": "Roblox",
+    "locations": [
+      "San Mateo, United States"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 248 160 – 301 160",
+    "posted": "2026-12-15",
+    "url": "https://careers.roblox.com/jobs/8470079?gh_jid=8470079",
+    "site": "roblox.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 248160,
+    "payMax": 301160,
+    "permit": true,
+    "stack": [
+      "Python"
     ],
     "seen": "2026-12-16",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
@@ -3756,7 +4348,7 @@ window.JOBS = [
   },
   {
     "id": "ab-voodoo-ec35f065-70a7-4205-83f7-98368adb9388",
-    "title": "Growth Associate - User Acquisition Gaming/BeReal (End-of-study internship)",
+    "title": "Growth Associate - User Acquisition Gaming (End-of-study internship)",
     "company": "Voodoo",
     "locations": [
       "Paris"
@@ -3885,7 +4477,7 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-6203698004",
+    "id": "gh-epic-games-6203696004",
     "title": "Lead Technical Animator",
     "company": "Epic Games",
     "locations": [
@@ -3895,15 +4487,13 @@ window.JOBS = [
     "rkind": null,
     "salary": "$ 189 482 – 277 906",
     "posted": "2026-12-14",
-    "url": "https://epicgames.com/careers/jobs/6203698004?gh_jid=6203698004",
+    "url": "https://epicgames.com/careers/jobs/6203696004?gh_jid=6203696004",
     "site": "epicgames.com",
     "source": "greenhouse",
     "industry": "gamedev",
     "role": "Анимация",
     "grade": "Lead",
     "spec": null,
-    "payMin": 189482,
-    "payMax": 277906,
     "stack": [
       "Unreal",
       "Python",
@@ -4150,30 +4740,6 @@ window.JOBS = [
     ],
     "seen": "2026-12-16",
     "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! At Socialpoint, we are…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-socialpoint-6222941004",
-    "title": "ASO Specialist",
-    "company": "Socialpoint",
-    "locations": [
-      "Barcelona, Spain"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-14",
-    "url": "https://job-boards.greenhouse.io/spcareers/jobs/6222941004",
-    "site": "socialpoint.es",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Маркетинг",
-    "grade": null,
-    "spec": null,
-    "permit": true,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! As an ASO Specialist at…",
     "hasDesc": true
   },
   {
@@ -4551,32 +5117,6 @@ window.JOBS = [
     "spec": "Фронтенд",
     "payMin": 390780,
     "payMax": 448070,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-roblox-8204659",
-    "title": "Engineering Director, Storage",
-    "company": "Roblox",
-    "locations": [
-      "San Mateo, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 407 410 – 467 130",
-    "posted": "2026-12-14",
-    "url": "https://careers.roblox.com/jobs/8204659?gh_jid=8204659",
-    "site": "roblox.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": null,
-    "payMin": 407410,
-    "payMax": 467130,
-    "permit": true,
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
@@ -5325,18 +5865,18 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-2k-games-8001591003",
+    "id": "gh-2k-games-8004977003",
     "title": "Principal Product Manager, Infrastructure",
     "company": "2K Games",
     "locations": [
-      "Los Angeles, United States",
-      "Austin, United States"
+      "Austin, United States",
+      "Los Angeles, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-11",
-    "url": "https://job-boards.greenhouse.io/2k/jobs/8001591003",
+    "url": "https://job-boards.greenhouse.io/2k/jobs/8004977003",
     "site": "2k.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -6504,35 +7044,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-4988626101",
-    "title": "Fraud Analyst",
-    "company": "Tripledot / Belka",
-    "locations": [
-      "Tbilisi",
-      "Warsaw",
-      "Barcelona",
-      "London",
-      "Berlin",
-      "Limassol",
-      "Minsk"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988626101",
-    "site": "tripledotstudios.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Аналитика",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-tripledot-belka-5074033101",
     "title": "Junior Level Designer",
     "company": "Tripledot / Belka",
@@ -6757,34 +7268,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-scopely-5495176008",
-    "title": "Intern - Art",
-    "company": "Scopely",
-    "locations": [
-      "Bangalore, India"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://job-boards.greenhouse.io/scopely/jobs/5495176008?gh_jid=5495176008",
-    "site": "scopely.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Арт",
-    "grade": "Junior",
-    "spec": null,
-    "stack": [
-      "Unity",
-      "Blender",
-      "ZBrush",
-      "Photoshop"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Scopely is looking for a creative and enthusiastic AI Art (2D) - Intern to join our Royal Lounge Casino team in Bangalore on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. The Royal Lounge Casino team is home to slots, bingo, cards, and more! Work on incredible games, including a top-10 grossing app, alongside the best in the business. What You'll Be…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-scopely-5464502008",
     "title": "Product Marketing Manager, Live Events - Pokémon GO",
     "company": "Scopely",
@@ -6967,29 +7450,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "sr-gameloft-744000166548929",
-    "title": "Game Producer",
-    "company": "Gameloft",
-    "locations": [
-      "Brisbane, Australia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-10",
-    "url": "https://jobs.smartrecruiters.com/Gameloft/744000166548929",
-    "source": "smartrecruiters",
-    "site": "gameloft.com",
-    "industry": "gamedev",
-    "role": "Продюсирование",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Job Description What you'll focus on As a Producer at Gameloft Brisbane, you will play a pivotal role in the development and delivery of our game. You will support milestone execution from Vertical Slice through to launch and live operations, ensuring delivery against scope, quality, schedule and team goals. Working closely with cross-discipline teams including Design, Art, Audio, Programming, QA and Production, you will help drive alignment, communication, and momentum across multiple agile teams. You will work closely with the Lead Producer and the rest of Production team to support day-to-day production operations, facilitate collaboration, and ensure teams are set up for success. Your…",
-    "hasDesc": true
-  },
-  {
     "id": "sr-gameloft-744000166548399",
     "title": "Artiste de Capture - Capture Artist",
     "company": "Gameloft",
@@ -7124,36 +7584,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-riot-games-7915314",
-    "title": "Senior Concept Artist, Environment - Unpublished R&D Product",
-    "company": "Riot Games",
-    "locations": [
-      "Guangzhou, China"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-09",
-    "url": "https://www.riotgames.com/en/work-with-us/job/7915314?gh_jid=7915314",
-    "site": "riotgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Арт",
-    "grade": "Senior",
-    "spec": null,
-    "lang": "zh",
-    "stack": [
-      "Unreal",
-      "Blender",
-      "Houdini",
-      "Photoshop"
-    ],
-    "seen": "2026-12-16",
-    "hasRu": true,
-    "descShort": "我们以玩家体验为核心，致力于用创新技术为全球玩家带来卓越的游戏体验。作为 Unpublished R&D Product 团队的一员，你将与客户端、引擎、美术、设计及跨职能团队紧密合作，围绕 UE5 前沿能力开展研究与工程化实践，持续完善高品质、稳定高效的视觉设计流程。 我们正在寻找能够\"构建设计体验，而不仅是绘制场景\"的设计师。 作为一名优秀的场景设计师，你将从空间体验与视觉表达出发，定义环境设计的视觉语言，与美术、设计、叙事及技术团队紧密合作，打造兼具沉浸感、可读性与制作可行性的高品质环境内容。 我们希望你不仅具备出色的视觉表达能力，更具备系统化的空间设计思维，能够在艺术表现、设计需求与技术约束之间建立平衡。 You will report into the Creative Director of the team. Responsibilities Environment Design • 负责核心场景内容的概念设计，从草图探索到高完成度场景设定。 • 探索并定义符合设计方向的环境视觉语言，包括地形结构、建筑风格、材质表现、色彩氛围等。 • 构建具有高度辨识度和沉浸感的环境设计，支撑整体体验与视觉表达。 Design Systems & Methodology • 构建场景设计逻辑，包括空间布局、视觉语言、设计原则及叙事关联。 • 建立并持续完善场景设计规范，包括尺度体系、模块化原则、细节密度及视觉引导等。 • 在设计中平衡视觉表现、空间可读性及长期内容扩展需求。 Spatial Design & Collaboration •…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-riot-games-8348367",
     "title": "Software Engineer - League of Legends",
     "company": "Riot Games",
@@ -7265,7 +7695,7 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-6224464004",
+    "id": "gh-epic-games-6224462004",
     "title": "Senior Character Artist",
     "company": "Epic Games",
     "locations": [
@@ -7275,15 +7705,13 @@ window.JOBS = [
     "rkind": null,
     "salary": "$ 176 262 – 285 518",
     "posted": "2026-12-09",
-    "url": "https://epicgames.com/careers/jobs/6224464004?gh_jid=6224464004",
+    "url": "https://epicgames.com/careers/jobs/6224462004?gh_jid=6224462004",
     "site": "epicgames.com",
     "source": "greenhouse",
     "industry": "gamedev",
     "role": "Арт",
     "grade": "Senior",
     "spec": null,
-    "payMin": 176262,
-    "payMax": 285518,
     "stack": [
       "Unreal"
     ],
@@ -7448,33 +7876,6 @@ window.JOBS = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is seeking a highly skilled and visionary Expert Writer to work out of our Boston hub. In this role, you will be responsible for crafting captivating narratives, compelling dialogues and innovative quests for Cyberpunk 2 - the follow-up to Cyberpunk 2077 and the next major video game in the Cyberpunk franchise. You will…",
-    "hasDesc": true
-  },
-  {
-    "id": "sr-gameloft-744000166117894",
-    "title": "3D Animator (Middle/Senior)",
-    "company": "Gameloft",
-    "locations": [
-      "Ho Chi Minh City, Vietnam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-09",
-    "url": "https://jobs.smartrecruiters.com/Gameloft/744000166117894",
-    "source": "smartrecruiters",
-    "site": "gameloft.com",
-    "industry": "gamedev",
-    "role": "Анимация",
-    "grade": "Senior",
-    "spec": null,
-    "reloc": true,
-    "permit": true,
-    "stack": [
-      "Maya"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Job Description WHAT YOU WILL BE WORKING ON What you will focus on Do you bring characters and game objects to life through animation? Join Gameloft Saigon's Animation team. You'll create believable, high-quality animations for ongoing projects. You'll work with Lead Animators, Lead Artists, designers and programmers to get the best result on every platform. Middle-level animators will grow their craft in a strong art team. Senior animators will also help shape our guidelines and coach junior talent. What it means on a daily basis • Create believable, high-quality key-framed animations for real-time and pre-rendered sequences. • Animate characters and game objects, in either a cartoony…",
     "hasDesc": true
   },
   {
@@ -7974,92 +8375,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-6251884004",
-    "title": "Senior Gameplay Systems Programmer",
-    "company": "Epic Games",
-    "locations": [
-      "Vancouver, Canada",
-      "Cary, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 215 921 – 316 683",
-    "posted": "2026-12-08",
-    "url": "https://epicgames.com/careers/jobs/6251884004?gh_jid=6251884004",
-    "site": "epicgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Геймплей",
-    "payMin": 215921,
-    "payMax": 316683,
-    "stack": [
-      "Unreal",
-      "C++"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - GAMES What We Do Unreal projects have been leading the pack of real-time entertainment with our constantly growing team of programming experts. We’re always improving…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-epic-games-6200782004",
-    "title": "Senior Research Engineer, Epic Developer Assistant",
-    "company": "Epic Games",
-    "locations": [
-      "Cary, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 190 363 – 279 199",
-    "posted": "2026-12-08",
-    "url": "https://epicgames.com/careers/jobs/6200782004?gh_jid=6200782004",
-    "site": "epicgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 190363,
-    "payMax": 279199,
-    "stack": [
-      "Unreal",
-      "C++",
-      "Python"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts are…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-epic-games-6209681004",
-    "title": "Senior Research Programmer, Epic Developer Assistant",
-    "company": "Epic Games",
-    "locations": [
-      "Montreal, Canada",
-      "Vancouver, Canada"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 197 622 – 289 846",
-    "posted": "2026-12-08",
-    "url": "https://epicgames.com/careers/jobs/6209681004?gh_jid=6209681004",
-    "site": "epicgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Unreal",
-      "C++",
-      "Python"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts are…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-cloud-chamber-7812708003",
     "title": "Lead Level Artist",
     "company": "Cloud Chamber",
@@ -8143,7 +8458,7 @@ window.JOBS = [
   },
   {
     "id": "wk-jagex-0ACB3C2981",
-    "title": "Senior Release Producer - RuneScape Dragonwilds",
+    "title": "Senior Live Producer - RuneScape Dragonwilds",
     "company": "Jagex",
     "locations": [
       "Cambridge, United Kingdom"
@@ -8162,7 +8477,7 @@ window.JOBS = [
     "permit": true,
     "stack": [],
     "seen": "2026-12-16",
-    "descShort": "Location: Cambridgeshire, UK - This position offers flexible working options, including predominantly remote work. Applicants should be based (or willing to relocate) within a comfortable commuting distance of our office to attend onsite as required. Have you ever been the one getting a game update through certification, past QA and out to players on time, every month? We're looking for a Senior Release Producer to take charge of how RuneScape: Dragonwilds, our co-op openworld survival crafting game set in the forgotten continent of Ashenfall, gets its updates to players. You'll plan and run each monthly release, guide us through platform certification and submissions, and keep development…",
+    "descShort": "Location: Cambridgeshire, UK - This position offers flexible working options, including predominantly remote work. Applicants should be based (or willing to relocate) within a comfortable commuting distance of our office to attend onsite as required. Have you ever been the one getting a game update through certification, past QA and out to players on time, every month? We're looking for a Senior Live Producer to take charge of how RuneScape: Dragonwilds, our co-op openworld survival crafting game set in the forgotten continent of Ashenfall, gets its updates to players. You'll plan and run each monthly release, guide us through platform certification and submissions, and keep development…",
     "hasDesc": true
   },
   {
@@ -8730,8 +9045,8 @@ window.JOBS = [
     "title": "Principal Backend Programmer (Developer Platform)",
     "company": "Epic Games",
     "locations": [
-      "Cary, United States",
-      "Montreal, Canada"
+      "Montreal, Canada",
+      "Cary, United States"
     ],
     "remote": false,
     "rkind": null,
@@ -8811,34 +9126,6 @@ window.JOBS = [
     ],
     "seen": "2026-12-16",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ONLINE INFRASTRUCTURE What We Do We enable Epic’s online services teams to build, deploy, and manage services that are used by more than half a billion players around the world. Our…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-epic-games-6208115004",
-    "title": "Senior Graphics Engineer",
-    "company": "Epic Games",
-    "locations": [
-      "Cary, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 209 399 – 307 119",
-    "posted": "2026-12-04",
-    "url": "https://epicgames.com/careers/jobs/6208115004?gh_jid=6208115004",
-    "site": "epicgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Движок",
-    "payMin": 209399,
-    "payMax": 307119,
-    "stack": [
-      "Unreal",
-      "C++"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of engineering experts are…",
     "hasDesc": true
   },
   {
@@ -9474,49 +9761,52 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-4981131101",
-    "title": "3D Artist",
-    "company": "Tripledot / Belka",
-    "locations": [
-      "Warsaw",
-      "Minsk"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-12-02",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4981131101",
-    "site": "tripledotstudios.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Арт",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Unity"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-tripledot-belka-4988619101",
     "title": "Data Analyst",
     "company": "Tripledot / Belka",
     "locations": [
       "London",
-      "Tbilisi",
-      "Minsk",
+      "Limassol",
       "Warsaw",
       "Barcelona",
+      "Minsk",
       "Berlin",
-      "Limassol"
+      "Tbilisi"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-02",
     "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988619101",
+    "site": "tripledotstudios.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Аналитика",
+    "grade": null,
+    "spec": null,
+    "stack": [],
+    "seen": "2026-12-16",
+    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-tripledot-belka-4988631101",
+    "title": "Fraud Analyst",
+    "company": "Tripledot / Belka",
+    "locations": [
+      "Berlin",
+      "Warsaw",
+      "Barcelona",
+      "London",
+      "Limassol",
+      "Tbilisi",
+      "Minsk"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-02",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4988631101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -10014,20 +10304,20 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5043845101",
+    "id": "gh-tripledot-belka-5043846101",
     "title": "Game Designer / AI Game Prototyper",
     "company": "Tripledot / Belka",
     "locations": [
-      "Minsk",
-      "Warsaw",
       "Tbilisi",
-      "Barcelona"
+      "Warsaw",
+      "Barcelona",
+      "Minsk"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-01",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043845101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043846101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -10043,20 +10333,20 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5055982101",
+    "id": "gh-tripledot-belka-5049731101",
     "title": "Product Artist",
     "company": "Tripledot / Belka",
     "locations": [
-      "Warsaw",
       "Minsk",
-      "Turkey",
-      "Serbia"
+      "Serbia",
+      "Warsaw",
+      "Turkey"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-12-01",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5055982101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5049731101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -10066,6 +10356,31 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
+    "seen": "2026-12-16",
+    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-tripledot-belka-5056386101",
+    "title": "Senior Technical Product Manager",
+    "company": "Tripledot / Belka",
+    "locations": [
+      "Warsaw",
+      "Barcelona",
+      "London"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-01",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5056386101",
+    "site": "tripledotstudios.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Продакт",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [],
     "seen": "2026-12-16",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
@@ -10304,29 +10619,6 @@ window.JOBS = [
     ],
     "seen": "2026-12-16",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-outfit7-8047053003",
-    "title": "Senior Game Artist",
-    "company": "Outfit7",
-    "locations": [
-      "Ljubljana, Slovenia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-30",
-    "url": "https://outfit7.com/careers/jobs?gh_jid=8047053003",
-    "site": "outfit7.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Арт",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "/",
     "hasDesc": true
   },
   {
@@ -10835,18 +11127,18 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-scopely-5475452008",
+    "id": "gh-scopely-5467931008",
     "title": "Senior Client Engineer - Stumble Guys!",
     "company": "Scopely",
     "locations": [
-      "Barcelona, Spain",
-      "Dundee, United Kingdom"
+      "Dundee, United Kingdom",
+      "Barcelona, Spain"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-27",
-    "url": "https://job-boards.greenhouse.io/scopely/jobs/5475452008?gh_jid=5475452008",
+    "url": "https://job-boards.greenhouse.io/scopely/jobs/5467931008?gh_jid=5467931008",
     "site": "scopely.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -11137,42 +11429,12 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-wargaming-8413564",
-    "title": "Lead VFX Artist (World of Tanks, PC)",
-    "company": "Wargaming",
-    "locations": [
-      "Kyiv"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-25",
-    "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8413564",
-    "site": "wargaming.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "VFX",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [
-      "Unity",
-      "Unreal",
-      "Maya",
-      "Blender",
-      "Houdini",
-      "Substance"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Job Overview Wargaming Kyiv is looking for an experienced VFX Artist to work on the legendary project World of Tanks. Our team is focused on becoming a reference point for art and technology in game real-time visual effects creation. This position provides a wide range of opportunities for skill development, artistic and career growth. What will you do? • Design and implement high-quality visual effects (e.g., snow, rain, fire, smoke, explosions, and other environmental effects) to support story, art direction, and gameplay. • Handle technical setup, integration, optimization, and troubleshooting of effects in our internal real-time engine. • Manage VFX performance (particle and overdraw…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-tripledot-belka-5019451101",
     "title": "Ad Monetisation Analyst",
     "company": "Tripledot / Belka",
     "locations": [
-      "Berlin",
-      "United States"
+      "United States",
+      "Berlin"
     ],
     "remote": true,
     "rkind": "zone",
@@ -11250,7 +11512,7 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-5995635004",
+    "id": "gh-epic-games-5998666004",
     "title": "Influencer Marketing Director",
     "company": "Epic Games",
     "locations": [
@@ -11260,47 +11522,18 @@ window.JOBS = [
     "rkind": null,
     "salary": "$ 178 214 – 261 381",
     "posted": "2026-11-25",
-    "url": "https://epicgames.com/careers/jobs/5995635004?gh_jid=5995635004",
+    "url": "https://epicgames.com/careers/jobs/5998666004?gh_jid=5998666004",
     "site": "epicgames.com",
     "source": "greenhouse",
     "industry": "gamedev",
     "role": "Маркетинг",
     "grade": "Lead",
     "spec": null,
-    "stack": [
-      "Unreal"
-    ],
+    "payMin": 178214,
+    "payMax": 261381,
+    "stack": [],
     "seen": "2026-12-16",
-    "hasRu": true,
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. MARKETING What We Do We deliver the most innovative gaming experiences possible to players around the world. Whether through community outreach, world-class events, or partnership…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-epic-games-6206043004",
-    "title": "Lead Gameplay Programmer",
-    "company": "Epic Games",
-    "locations": [
-      "Porto Alegre, Brazil",
-      "Cary, United States",
-      "Montreal, Canada"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 190 010 – 278 682",
-    "posted": "2026-11-25",
-    "url": "https://epicgames.com/careers/jobs/6206043004?gh_jid=6206043004",
-    "site": "epicgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "Геймплей",
-    "stack": [
-      "Unreal",
-      "C++"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - GAMES What We Do Unreal projects have been leading the pack of real-time entertainment with our constantly growing team of programming experts. We’re always improving…",
     "hasDesc": true
   },
   {
@@ -11355,7 +11588,7 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-6230436004",
+    "id": "gh-epic-games-6231468004",
     "title": "Senior Data Scientist, Transparency & Regulatory",
     "company": "Epic Games",
     "locations": [
@@ -11365,13 +11598,15 @@ window.JOBS = [
     "rkind": null,
     "salary": "$ 181 477 – 266 166",
     "posted": "2026-11-25",
-    "url": "https://epicgames.com/careers/jobs/6230436004?gh_jid=6230436004",
+    "url": "https://epicgames.com/careers/jobs/6231468004?gh_jid=6231468004",
     "site": "epicgames.com",
     "source": "greenhouse",
     "industry": "gamedev",
     "role": "Аналитика",
     "grade": "Senior",
     "spec": null,
+    "payMin": 181477,
+    "payMax": 266166,
     "stack": [
       "Unreal",
       "Python",
@@ -11382,7 +11617,7 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-6006489004",
+    "id": "gh-epic-games-6020030004",
     "title": "Senior Game Designer",
     "company": "Epic Games",
     "locations": [
@@ -11391,17 +11626,17 @@ window.JOBS = [
     ],
     "remote": false,
     "rkind": null,
-    "salary": "$ 139 061 – 203 957",
+    "salary": "$ 144 535 – 192 713",
     "posted": "2026-11-25",
-    "url": "https://epicgames.com/careers/jobs/6006489004?gh_jid=6006489004",
+    "url": "https://epicgames.com/careers/jobs/6020030004?gh_jid=6020030004",
     "site": "epicgames.com",
     "source": "greenhouse",
     "industry": "gamedev",
     "role": "Геймдизайн",
     "grade": "Senior",
     "spec": null,
-    "payMin": 139061,
-    "payMax": 203957,
+    "payMin": 144535,
+    "payMax": 192713,
     "stack": [
       "Unreal"
     ],
@@ -11410,7 +11645,7 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-6180210004",
+    "id": "gh-epic-games-6231410004",
     "title": "Senior Machine Learning Engineer, Discovery Recommendations",
     "company": "Epic Games",
     "locations": [
@@ -11420,13 +11655,15 @@ window.JOBS = [
     "rkind": null,
     "salary": "$ 232 666 – 341 243",
     "posted": "2026-11-25",
-    "url": "https://epicgames.com/careers/jobs/6180210004?gh_jid=6180210004",
+    "url": "https://epicgames.com/careers/jobs/6231410004?gh_jid=6231410004",
     "site": "epicgames.com",
     "source": "greenhouse",
     "industry": "gamedev",
     "role": "Программирование",
     "grade": "Senior",
     "spec": "Данные и ML",
+    "payMin": 232666,
+    "payMax": 341243,
     "stack": [
       "Unreal",
       "Python",
@@ -11465,34 +11702,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-epic-games-5723660004",
-    "title": "UI Artist",
-    "company": "Epic Games",
-    "locations": [
-      "Porto Alegre, Brazil"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-25",
-    "url": "https://epicgames.com/careers/jobs/5723660004?gh_jid=5723660004",
-    "site": "epicgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Арт",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Unreal",
-      "Photoshop",
-      "Figma"
-    ],
-    "seen": "2026-12-16",
-    "hasRu": true,
-    "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do As a UI…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-ghost-story-games-8328592",
     "title": "Principal Lighting Artist",
     "company": "Ghost Story Games",
@@ -11515,31 +11724,6 @@ window.JOBS = [
     ],
     "seen": "2026-12-16",
     "descShort": "Who We Are: Ghost Story Games is a self-publishing game development studio founded by Ken Levine (Creative Director of System Shock 2, Bioshock, and Bioshock Infinite) and former Irrational Games developers. The studio’s mission is to create narrative-driven experiences rooted in immersive world building and gameplay. The Challenge For the remote Principal Lighting Artist role, you should have extensive experience in real-time lighting in Unreal Engine 4, including particular emphasis on in-game environmental and character lighting and a deep experience set in post-process tuning, color grading, and balancing an end-to-end HDR pipeline across a broader lighting team. As a Principal Lighting…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-scopely-5222025008",
-    "title": "Analytics Engineer",
-    "company": "Scopely",
-    "locations": [
-      "Barcelona, Spain"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-25",
-    "url": "https://job-boards.greenhouse.io/scopely/jobs/5222025008?gh_jid=5222025008",
-    "site": "scopely.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Аналитика",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "SQL"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Scopely is seeking a mid-level Analytics Engineer to join our Marketing Analytics team in Barcelona, Spain, on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Scopely is building the best SaaS gaming platform ever! The Marketing data team strives to create the world’s best products for UA, Ads, ASO, and Player Experience verticals. Powering many…",
     "hasDesc": true
   },
   {
@@ -12019,19 +12203,19 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5035791101",
+    "id": "gh-tripledot-belka-5035790101",
     "title": "Lead Animator",
     "company": "Tripledot / Belka",
     "locations": [
+      "Toronto",
       "Montreal",
-      "Canada",
-      "Toronto"
+      "Canada"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-23",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5035791101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5035790101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -12048,12 +12232,12 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5041467101",
+    "id": "gh-tripledot-belka-5041468101",
     "title": "Lead Game Designer",
     "company": "Tripledot / Belka",
     "locations": [
-      "Montreal",
       "Canada",
+      "Montreal",
       "Toronto",
       "London"
     ],
@@ -12061,7 +12245,7 @@ window.JOBS = [
     "rkind": null,
     "salary": null,
     "posted": "2026-11-23",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041467101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041468101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -12100,18 +12284,18 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-4939366101",
+    "id": "gh-tripledot-belka-5045066101",
     "title": "Product Director (Hybrid Casual)",
     "company": "Tripledot / Belka",
     "locations": [
       "Barcelona",
       "Warsaw"
     ],
-    "remote": false,
+    "remote": true,
     "rkind": "hybrid",
     "salary": null,
     "posted": "2026-11-23",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939366101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045066101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -12124,43 +12308,19 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5045065101",
-    "title": "Product Director (Midcore Direction)",
-    "company": "Tripledot / Belka",
-    "locations": [
-      "Barcelona",
-      "Warsaw"
-    ],
-    "remote": true,
-    "rkind": "zone",
-    "salary": null,
-    "posted": "2026-11-23",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5045065101",
-    "site": "tripledotstudios.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Продакт",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-tripledot-belka-5040702101",
+    "id": "gh-tripledot-belka-5027846101",
     "title": "Senior Game Designer - Wordscapes - Peoplefun",
     "company": "Tripledot / Belka",
     "locations": [
+      "Dallas",
       "United States",
-      "Canada",
-      "Dallas"
+      "Canada"
     ],
-    "remote": true,
-    "rkind": "zone",
+    "remote": false,
+    "rkind": null,
     "salary": null,
     "posted": "2026-11-23",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5040702101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5027846101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -12175,19 +12335,19 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5041465101",
+    "id": "gh-tripledot-belka-5041463101",
     "title": "Sr. Game Economy Designer",
     "company": "Tripledot / Belka",
     "locations": [
-      "Canada",
+      "Toronto",
       "Montreal",
-      "Toronto"
+      "Canada"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-23",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041465101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041463101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -12917,113 +13077,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-riot-games-8274571",
-    "title": "Principal Software Engineer, Engine & Tools - League of Legends",
-    "company": "Riot Games",
-    "locations": [
-      "Los Angeles, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-23",
-    "url": "https://www.riotgames.com/en/work-with-us/job/8274571?gh_jid=8274571",
-    "site": "riotgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "Инструменты",
-    "stack": [
-      "C++"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Riot’s mission is to put players at the center of everything we do. We do this by continuing to evolve and deliver new experiences to players with games like Teamfight Tactics, Legends of Runeterra, VALORANT, and League of Legends: Wild Rift. Riot is also expanding into the world of music/multimedia with the release of our animated series Arcane and music from KDA and True Damage. In short - it’s an exciting time to be a Rioter. As a Principal Software Engineer in League of Legends, you’ll report to your team’s Engineering Manager in our office in Los Angeles. You will drive the architecture and evolution of League’s core game engine, improving the foundational systems and tools used to…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-riot-games-8049865",
-    "title": "Principal Software Engineer, Gameplay - Teamfight Tactics",
-    "company": "Riot Games",
-    "locations": [
-      "Los Angeles, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-23",
-    "url": "https://www.riotgames.com/en/work-with-us/job/8049865?gh_jid=8049865",
-    "site": "riotgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "Геймплей",
-    "stack": [
-      "Unreal",
-      "C++"
-    ],
-    "seen": "2026-12-16",
-    "hasRu": true,
-    "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As a software engineer, you’ll work with both new and current technologies, creating innovative solutions to overcome high-volume obstacles and to deliver player value. As a Principal Software Engineer on the Live Experiences teams within Teamfight Tactics, you will collaborate with multidisciplinary teams to enable the creation of new game features, systems, and experiences for our players. You will discuss and define the needs of art, design, and audio in a highly collaborative environment. You will build new technology in a wide variety of game systems…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-riot-games-8104538",
-    "title": "Principal Software Engineer, Services/DevOps - Wild Rift",
-    "company": "Riot Games",
-    "locations": [
-      "Los Angeles, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-23",
-    "url": "https://www.riotgames.com/en/work-with-us/job/8104538?gh_jid=8104538",
-    "site": "riotgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": "DevOps",
-    "stack": [],
-    "seen": "2026-12-16",
-    "hasRu": true,
-    "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. We work with both new and current technology, creating innovative solutions to solve complex, large-scale challenges and deliver player value. As a Principal Software Engineer on Wild Rift, you’ll lead the development of key features and model high standards of engineering excellence. You will leverage your deep technical expertise, technical vision to enhance the player experience across the game. You'll work closely with the…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-riot-games-8354628",
-    "title": "Principal VFX Artist - Unpublished R&D Product",
-    "company": "Riot Games",
-    "locations": [
-      "Los Angeles, United States",
-      "Mercer Island, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-23",
-    "url": "https://www.riotgames.com/en/work-with-us/job/8354628?gh_jid=8354628",
-    "site": "riotgames.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "VFX",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [
-      "Unreal",
-      "C++",
-      "C#",
-      "Python",
-      "Maya",
-      "Blender"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "As part of the Real-Time VFX team, you’ll design and help implement the sleek, dynamic and dramatic special effects that add atmosphere and depth to gameplay. With your experience, you’ll create aesthetically captivating visual effects that communicate essential game information. You’ll use your artistic and technical skills to breathe life into undead spells, channel primal emotions and capture the essence of hundreds of champions. As a Principal VFX Artist on the unpublished MMO team, you will be responsible for driving the style of our real-time VFX systems and pipelines. This role focuses on artistic problem solving while collaborating with Tech Art to create scalable, modular systems…",
-    "hasDesc": true
-  },
-  {
     "id": "wk-jagex-F26B70AAFA",
     "title": "Full Stack Engineer - Player Platform",
     "company": "Jagex",
@@ -13083,21 +13136,21 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-4998360101",
+    "id": "gh-tripledot-belka-4998366101",
     "title": "Senior Data Engineer",
     "company": "Tripledot / Belka",
     "locations": [
-      "Warsaw",
       "Barcelona",
+      "Warsaw",
+      "Minsk",
       "London",
-      "Berlin",
-      "Minsk"
+      "Berlin"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-20",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4998360101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4998366101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -13108,31 +13161,6 @@ window.JOBS = [
       "SQL",
       "Kubernetes"
     ],
-    "seen": "2026-12-16",
-    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-tripledot-belka-5043171101",
-    "title": "Senior Technical Product Manager",
-    "company": "Tripledot / Belka",
-    "locations": [
-      "London",
-      "Warsaw",
-      "Barcelona"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-20",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043171101",
-    "site": "tripledotstudios.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Продакт",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [],
     "seen": "2026-12-16",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
@@ -13588,36 +13616,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "sr-gameloft-744000162478759",
-    "title": "Sound Designer Intern",
-    "company": "Gameloft",
-    "locations": [
-      "Hanoi, Vietnam",
-      "Ho Chi Minh City, Vietnam",
-      "Yogyakarta, Indonesia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-19",
-    "url": "https://jobs.smartrecruiters.com/Gameloft/744000162478759",
-    "source": "smartrecruiters",
-    "site": "gameloft.com",
-    "industry": "gamedev",
-    "role": "Звук",
-    "grade": "Junior",
-    "spec": null,
-    "stack": [
-      "Unity",
-      "Unreal",
-      "Wwise",
-      "FMOD"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Job Description Bring Game Worlds to Life Through Sound At Gameloft, sound is more than background. Its creates emotion, immersion, and memorable gameplay experiences. We are looking for a Sound Design Intern who is excited to explore the world of game audio and contribute to creating engaging experiences for players around the world. This internship offers hands-on experience in game audio production and the opportunity to work alongside experienced sound designers, composers, game designers, artists, and programmers throughout the development process. If you are passionate about games, interactive audio, and eager to grow your skills in a professional game development environment, this…",
-    "hasDesc": true
-  },
-  {
     "id": "wk-rebellion-449E2573F0",
     "title": "Level Designer",
     "company": "Rebellion",
@@ -13724,27 +13722,25 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5042019101",
-    "title": "Senior Unity Software Engineer",
+    "id": "gh-tripledot-belka-5041082101",
+    "title": "Product Director (Midcore Direction)",
     "company": "Tripledot / Belka",
     "locations": [
-      "Jakarta"
+      "Barcelona",
+      "Warsaw"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-18",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5042019101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5041082101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "Unity",
-    "stack": [
-      "Unity",
-      "C#"
-    ],
+    "role": "Продакт",
+    "grade": "Lead",
+    "spec": null,
+    "stack": [],
     "seen": "2026-12-16",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
@@ -14653,9 +14649,9 @@ window.JOBS = [
     "company": "Scopely",
     "locations": [
       "London, United Kingdom",
+      "Spain",
       "Barcelona, Spain",
-      "Dublin, Ireland",
-      "Spain"
+      "Dublin, Ireland"
     ],
     "remote": false,
     "rkind": null,
@@ -14778,19 +14774,19 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-5028838101",
+    "id": "gh-tripledot-belka-5031308101",
     "title": "Senior Game Economy Designer",
     "company": "Tripledot / Belka",
     "locations": [
-      "Tbilisi",
       "Minsk",
-      "Warsaw"
+      "Warsaw",
+      "Tbilisi"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-11",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5028838101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5031308101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -15748,29 +15744,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "rc-illuvium-2814371",
-    "title": "Growth Marketing Specialist",
-    "company": "Illuvium",
-    "locations": [
-      "London"
-    ],
-    "remote": true,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-11-04",
-    "url": "https://illuvium.recruitee.com/o/growth-marketing-specialist",
-    "source": "recruitee",
-    "site": "illuvium.io",
-    "industry": "gamedev",
-    "role": "Маркетинг",
-    "grade": null,
-    "spec": null,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "About Illuvium Illuvium is building an interconnected universe of blockchain-enabled games, combining high-quality game development, digital ownership and a global player community. We are looking for a hands-on Growth Marketing Specialist to help grow the Illuvium ecosystem across our games, products and community. The Role This is a broad, execution-focused individual contributor role for someone who can develop marketing campaigns and personally deliver the work. You will run paid user-acquisition campaigns, support Illuvium’s social channels, deliver email marketing and coordinate selected influencer relationships. You will help us attract new players, re-engage existing community…",
-    "hasDesc": true
-  },
-  {
     "id": "sr-gameloft-744000159725359",
     "title": "[Disney Dreamlight Valley PC/Console] Analyste de données sénior - Senior Data Analyst",
     "company": "Gameloft",
@@ -16313,58 +16286,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-scopely-5433011008",
-    "title": "Senior Engineer_MONOPOLY GO!",
-    "company": "Scopely",
-    "locations": [
-      "Barcelona, Spain"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-10-30",
-    "url": "https://job-boards.greenhouse.io/scopely/jobs/5433011008?gh_jid=5433011008",
-    "site": "scopely.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "stack": [
-      "Unity",
-      "C#",
-      "Docker"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Scopely is looking for a Senior Engineer to serve on and elevate our new casual game, Monopoly GO! team in Barcelona on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. MONOPOLY GO! is a global phenomenon and the biggest mobile game launch in history, captivating millions of players worldwide. What You Will Do • Contribute to the design, development, and…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-scopely-5441215008",
-    "title": "Senior Producer - Unannounced Project",
-    "company": "Scopely",
-    "locations": [
-      "United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 123 600 – 187 000",
-    "posted": "2026-10-30",
-    "url": "https://job-boards.greenhouse.io/scopely/jobs/5441215008?gh_jid=5441215008",
-    "site": "scopely.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Продюсирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 123600,
-    "payMax": 187000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Scopely is looking for a Sr. Producer to join the development team on an unannounced project based in the U.S. remotely or from our Culver City hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the games industry, connecting millions of people around the world daily. We are in the early stages of development on an ambitious, unannounced, cross-platform Strategy/MMO title, creating a team of talented and passionate game makers to join us on…",
-    "hasDesc": true
-  },
-  {
     "id": "gh-scopely-5428783008",
     "title": "Senior Product Manager (Roadmap) - Star Trek Fleet Command",
     "company": "Scopely",
@@ -16568,31 +16489,6 @@ window.JOBS = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is seeking a Senior Narrative Producer to join our team working on Cyberpunk 2, the next mainline Cyberpunk 2077 game. In this role you will be at the forefront of our creative endeavors, guiding our developers to deliver content and foster an innovative and collaborative production culture. If you are passionate about…",
-    "hasDesc": true
-  },
-  {
-    "id": "sr-cd-projekt-red-744000158750959",
-    "title": "External Development Producer",
-    "company": "CD Projekt Red",
-    "locations": [
-      "Warsaw, Poland"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "10 700 – 19 000 PLN",
-    "posted": "2026-10-30",
-    "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000158750959",
-    "source": "smartrecruiters",
-    "site": "cdprojektred.com",
-    "industry": "gamedev",
-    "role": "Продюсирование",
-    "grade": null,
-    "spec": null,
-    "payMin": 32100,
-    "payMax": 57000,
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for an External Development Producer to ensure high-quality delivery of external and internal projects while forging strong ties with external partners. If you are well-organized and efficient in working across teams and you want to redirect your skills to working with 3rd party partners on some of the greatest games, we have a job for…",
     "hasDesc": true
   },
   {
@@ -17158,34 +17054,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "sr-gameloft-744000158215559",
-    "title": "Game Designer (Middle/Senior)",
-    "company": "Gameloft",
-    "locations": [
-      "Ho Chi Minh City, Vietnam"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-10-28",
-    "url": "https://jobs.smartrecruiters.com/Gameloft/744000158215559",
-    "source": "smartrecruiters",
-    "site": "gameloft.com",
-    "industry": "gamedev",
-    "role": "Геймдизайн",
-    "grade": "Senior",
-    "spec": null,
-    "reloc": true,
-    "permit": true,
-    "stack": [
-      "Unity",
-      "Unreal"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Job Description WHAT YOU WILL BE WORKING ON What you will focus on Great games start with great design. As a Game Designer at Gameloft Saigon, you'll shape the mechanics, systems and levels that keep players coming back. You'll turn ideas into playable features, test them fast and refine them with artists, programmers and producers. What it means on a daily basis • Design gameplay mechanics, levels, combat and systems that are intuitive and fun. • Write and maintain clear design documents covering mechanics, features, flow and UI. • Prototype ideas and iterate using feedback from the team and playtests. • Balance difficulty, pacing and game economy to match the game's vision. • Work with…",
-    "hasDesc": true
-  },
-  {
     "id": "sr-cd-projekt-red-744000158112974",
     "title": "Senior Marketing Partnerships Manager",
     "company": "CD Projekt Red",
@@ -17525,7 +17393,7 @@ window.JOBS = [
     ],
     "remote": false,
     "rkind": null,
-    "salary": "$ 101 000 – 185 100",
+    "salary": null,
     "posted": "2026-10-21",
     "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000156865629",
     "source": "smartrecruiters",
@@ -17534,12 +17402,8 @@ window.JOBS = [
     "role": "Продюсирование",
     "grade": "Senior",
     "spec": null,
-    "payMin": 101000,
-    "payMax": 185100,
     "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is seeking a Senior World Content Producer to join our team working on Cyberpunk 2, the next mainline Cyberpunk 2077 game. In this role you will be at the forefront of our creative endeavors, guiding our developers to deliver content and foster an innovative and collaborative production culture. If you are passionate about…",
-    "hasDesc": true
+    "seen": "2026-12-16"
   },
   {
     "id": "gh-tripledot-belka-5010999101",
@@ -18157,6 +18021,32 @@ window.JOBS = [
     "hasDesc": true
   },
   {
+    "id": "gh-scopely-4626426008",
+    "title": "Analytics Engineer",
+    "company": "Scopely",
+    "locations": [
+      "Barcelona, Spain"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-10-08",
+    "url": "https://job-boards.greenhouse.io/scopely/jobs/4626426008?gh_jid=4626426008",
+    "site": "scopely.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Аналитика",
+    "grade": null,
+    "spec": null,
+    "stack": [
+      "SQL"
+    ],
+    "seen": "2026-12-16",
+    "hasRu": true,
+    "descShort": "Scopely is seeking a mid-level Analytics Engineer to join our Marketing Analytics team in Barcelona, Spain, on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Scopely is building the best SaaS gaming platform ever! The Marketing data team strives to create the world’s best products for UA, Ads, ASO, and Player Experience verticals. Powering many…",
+    "hasDesc": true
+  },
+  {
     "id": "lv-skybox-labs-f661d7e3-d53d-4e0e-8faf-15ef26f1a956",
     "title": "Graphics Engineer",
     "company": "Skybox Labs",
@@ -18235,29 +18125,6 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "rc-11-bit-studios-2774756",
-    "title": "Expert Gameplay Programmer (Unannounced Project)",
-    "company": "11 bit studios",
-    "locations": [
-      "Warszawa"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-10-07",
-    "url": "https://11bitstudios.recruitee.com/o/expert-gameplay-programmer-unannounced-project",
-    "source": "recruitee",
-    "site": "11bitstudios.com",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": null,
-    "spec": "Геймплей",
-    "stack": [],
-    "seen": "2026-12-16",
-    "descShort": "We’re looking for an Expert Gameplay Programmer to join one of our unannounced projects currently in development at 11 bit studios. This position requires working in a hybrid model in our Warsaw office. What will you be doing on a day-to-day basis? • Planning, prototyping, developing and maintaining gameplay features, • Participating in the gameplay feature design process and working closely with designers, • Evaluating new technologies and identifying opportunities to apply them to gameplay code, • Debugging and optimizing gameplay code, • Analyzing technical risks and requirements for gameplay solutions, • Enforcing good programming practices within the programming team, • Sharing…",
-    "hasDesc": true
-  },
-  {
     "id": "sr-cd-projekt-red-744000154074959",
     "title": "Lead Gameplay Engineer",
     "company": "CD Projekt Red",
@@ -18275,14 +18142,8 @@ window.JOBS = [
     "role": "Программирование",
     "grade": "Lead",
     "spec": "Геймплей",
-    "reloc": true,
-    "stack": [
-      "Unreal",
-      "C++"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description At CD PROJEKT RED, we’ve built our legacy on the rich world and storytelling present in The Witcher to the dystopian future of Cyberpunk 2077. Now, we’re setting out on the next journey: to create a completely new IP which is Project Hadar. It is shaped by the same passion, quality, and vision that define everything we do. Project Hadar…",
-    "hasDesc": true
+    "stack": [],
+    "seen": "2026-12-16"
   },
   {
     "id": "lv-xsolla-b2615794-a2c1-4224-9d95-46a890f2a125",
@@ -18384,63 +18245,35 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-rockstar-games-7787477003",
+    "id": "gh-rockstar-games-7787463003",
     "title": "Senior Threat Intelligence Analyst",
     "company": "Rockstar Games",
     "locations": [
-      "Dundee, United Kingdom",
       "Andover, United States",
-      "Manhattan, United States",
+      "Dundee, United Kingdom",
+      "Oakville, Canada",
       "Carlsbad, United States",
-      "Oakville, Canada"
+      "Manhattan, United States"
     ],
     "remote": false,
     "rkind": null,
     "salary": "$ 115 000 – 140 000",
     "posted": "2026-10-06",
-    "url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787477003",
+    "url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787463003",
     "site": "rockstargames.com",
     "source": "greenhouse",
     "industry": "gamedev",
     "role": "Аналитика",
     "grade": "Senior",
     "spec": null,
+    "payMin": 115000,
+    "payMax": 140000,
     "stack": [
       "Python",
       "SQL"
     ],
     "seen": "2026-12-16",
     "descShort": "At Rockstar Games, we create world-class entertainment experiences. Become part of a team working on some of the most rewarding, large-scale creative projects to be found in any entertainment medium - all within an inclusive, highly-motivated environment where you can learn and collaborate with some of the most talented people in the industry. Rockstar is on the lookout for a passionate Senior Threat Intelligence Analyst to join our growing Game Security team. This role will be responsible for identifying and analyzing potential threats to Rockstar’s Live Service titles as well as the organization at large. The successful candidate will have a strong understanding of intelligence and…",
-    "hasDesc": true
-  },
-  {
-    "id": "sr-gameloft-744000153868129",
-    "title": "QA Lead",
-    "company": "Gameloft",
-    "locations": [
-      "Brisbane, Australia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-10-06",
-    "url": "https://jobs.smartrecruiters.com/Gameloft/744000153868129",
-    "source": "smartrecruiters",
-    "site": "gameloft.com",
-    "industry": "gamedev",
-    "role": "QA",
-    "grade": "Lead",
-    "spec": null,
-    "stack": [
-      "Unity",
-      "Unreal",
-      "C++",
-      "C#",
-      "Python",
-      "Perforce"
-    ],
-    "seen": "2026-12-16",
-    "descShort": "Job Description We're looking for a QA Lead to join Gameloft Australia, based in Brisbane. Working closely with the QA Director, you'll help coordinate the day-to-day activities of the QA team across multiple projects. You'll be responsible for managing priorities, delegating tasks, tracking QA deliverables and acting as a key link between QA, Development and other studio teams. This role is ideal for an experienced QA professional looking to take the next step into leadership, combining strong QA knowledge with project coordination, communication and team development. What it means on a daily basis • Coordinate QA activities, priorities and deliverables across multiple projects and…",
     "hasDesc": true
   },
   {
@@ -18905,32 +18738,6 @@ window.JOBS = [
     "stack": [],
     "seen": "2026-12-16",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM The Product, Engineering & Data teams are Voodoo's central tech hub. We build innovative tech products that allow us to stay ahead of the game in the mobile industry. Part of our focus is to provide a state of the art growth-engine to distribute and scale our apps &…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-tripledot-belka-4943845101",
-    "title": "Community Manager",
-    "company": "Tripledot / Belka",
-    "locations": [
-      "Jakarta"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": null,
-    "posted": "2026-09-23",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4943845101",
-    "site": "tripledotstudios.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Поддержка",
-    "grade": null,
-    "spec": null,
-    "stack": [
-      "Photoshop"
-    ],
-    "seen": "2026-12-16",
-    "hasRu": true,
-    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
   {
@@ -19847,18 +19654,18 @@ window.JOBS = [
     "hasDesc": true
   },
   {
-    "id": "gh-tripledot-belka-4939207101",
+    "id": "gh-tripledot-belka-4953254101",
     "title": "Data Scientist",
     "company": "Tripledot / Belka",
     "locations": [
-      "Jakarta",
-      "London"
+      "London",
+      "Jakarta"
     ],
     "remote": false,
     "rkind": null,
     "salary": null,
     "posted": "2026-09-01",
-    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4939207101",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4953254101",
     "site": "tripledotstudios.com",
     "source": "greenhouse",
     "industry": "gamedev",
@@ -19867,6 +19674,32 @@ window.JOBS = [
     "spec": null,
     "stack": [
       "Python"
+    ],
+    "seen": "2026-12-16",
+    "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-tripledot-belka-4820731101",
+    "title": "Senior Unity Software Engineer",
+    "company": "Tripledot / Belka",
+    "locations": [
+      "Jakarta"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-09-01",
+    "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4820731101",
+    "site": "tripledotstudios.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": "Unity",
+    "stack": [
+      "Unity",
+      "C#"
     ],
     "seen": "2026-12-16",
     "hasRu": true,
