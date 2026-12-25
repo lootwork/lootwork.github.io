@@ -1,11 +1,43 @@
 // jobs.js — сгенерировано collect.py, руками не править.
-// Отрасль: gamedev. Обновлено: 2026-12-24. Вакансий: 867.
+// Отрасль: gamedev. Обновлено: 2026-12-25. Вакансий: 870.
 
 window.JOBS_DEMO = false;
-window.JOBS_UPDATED = "2026-12-24";
+window.JOBS_UPDATED = "2026-12-25";
 window.JOBS_STUDIOS = 51;
 
 window.JOBS = [
+  {
+    "id": "lv-skybox-labs-06d36f2d-4f97-4b96-83dc-b6f7afa04534",
+    "title": "Senior Technical Artist (Generalist)",
+    "company": "Skybox Labs",
+    "locations": [
+      "Burnaby, British Columbia"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 102 000 – 142 000",
+    "posted": "2026-12-24",
+    "url": "https://jobs.lever.co/skyboxlabs/06d36f2d-4f97-4b96-83dc-b6f7afa04534",
+    "source": "lever",
+    "site": "skyboxlabs.com",
+    "industry": "gamedev",
+    "role": "Технический художник",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 102000,
+    "payMax": 142000,
+    "permit": true,
+    "stack": [
+      "C++",
+      "Python",
+      "Maya",
+      "Blender",
+      "Houdini"
+    ],
+    "seen": "2026-12-25",
+    "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
+    "hasDesc": true
+  },
   {
     "id": "gh-tripledot-belka-5085500101",
     "title": "Principal QA Engineer - Wordscapes - Peoplefun",
@@ -28,7 +60,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -54,7 +86,7 @@ window.JOBS = [
     "stack": [
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who we are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. Responsibilities: • Create Base materials in Substance Designer and incorporate them into to our shared material and Substance Painter libraries • Experience exporting sbsar files for use in Substance painter • Use…",
     "hasDesc": true
   },
@@ -102,7 +134,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new hit games, whilst our 'Live' games team focuses on delivering higher…",
     "hasDesc": true
   },
@@ -130,7 +162,7 @@ window.JOBS = [
       "Maya",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a highly motivated Art & Animation Supervisor to join Flamed, our in-house creative agency, in Shanghai, China. At Scopely, we care deeply about what we do and want to inspire play, every day—whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers developing, publishing, and innovating in the mobile games industry, connecting millions of people around the world daily. Flamed is Scopely’s international, multidisciplinary in-house creative agency. We create marketing assets for Scopely games around the world. In this role, you will help shape and deliver…",
     "hasDesc": true
   },
@@ -156,7 +188,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a Engineering Integration Lead in Barcelona, Spain, on a hybrid 3 days a week. We can support with visa sponsorship from any location. At Scopely, we create games for everyone - and want to ensure that the people behind our games reflect that! We are committed to creating a diverse, supportive work environment where everyone is treated with respect. We are committed to providing equal employment opportunities and welcome individuals from all backgrounds to join us & embrace the adventure! We are in the early stages of development on an ambitious, unannounced, cross-platform Strategy/MMO title, creating a team of talented and passionate game makers to join us on this…",
     "hasDesc": true
   },
@@ -188,7 +220,7 @@ window.JOBS = [
       "ZBrush",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Principal Environment Artist to join our unannounced project in the US on a remote basis or on a hybrid basis from our Culver City Hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. We are in development stages on an ambitious, unannounced, cross-platform Strategy/MMO title, creating a team of talented and passionate game makers to join us…",
     "hasDesc": true
   },
@@ -213,7 +245,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Manager, Product Marketing to join the Royal Lounge Casino team in Bangalore! At Scopely, we care deeply about what we do and aim to inspire play every day, whether through our work with talented colleagues or through our connection with millions of players around the world. We are a global team of game lovers developing, publishing, and innovating within the mobile games industry. Royal Lounge Casino is a category-leading free-to-play social casino experience, offering slots, bingo, cards, and more to a large, established player community. Our team is distributed across multiple global hubs, including Bengaluru, Herzliya, and Barcelona. What You’ll Do The…",
     "hasDesc": true
   },
@@ -236,7 +268,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Location: Cambridgeshire, UK – This position offers flexible working options, including predominantly remote work. Applicants should be based (or willing to relocate) within a comfortable commuting distance of our office to attend onsite as required. Ready to lead the marketing that takes RuneScape into its next decade of growth? RuneScape – Our ever-evolving MMORPG that has been growing and evolving for over 25 years. As Marketing Director for RuneScape, you’ll own the game’s marketing strategy and budget, turning our revenue, membership and daily active user goals into plans that win back lapsed players and grow our player base. You’ll sit on the RuneScape game leadership team alongside…",
     "hasDesc": true
   },
@@ -265,7 +297,7 @@ window.JOBS = [
       "Blender",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are seeking a passionate and driven Environment Artist to help elevate the visuals of an exciting unannounced game - this is your chance to join a studio famous for the Sniper Elite series, and fresh off the success of Atomfall, our biggest game launch to date. Your role is to create both props and environments in a…",
     "hasDesc": true
   },
@@ -293,7 +325,7 @@ window.JOBS = [
       "Kubernetes",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are seeking a Principal DevOps Engineer to join our code department, playing a key role within our backend technical team! As a Principal DevOps Engineer, you will contribute to designing and maintaining our infrastructure, implementing automation frameworks, establishing robust CI/CD pipelines, and optimizing performance…",
     "hasDesc": true
   },
@@ -322,7 +354,7 @@ window.JOBS = [
       "Unreal",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are looking for an experienced Senior Character Artist to join our passionate Art department to work on an upcoming 3rd person tactical shooter. You will play a key role in the team producing high-quality character models for the project and ensure that the integration of the work is in line with the technical constraints…",
     "hasDesc": true
   },
@@ -350,7 +382,7 @@ window.JOBS = [
       "Kubernetes",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are seeking a Senior DevOps Engineer to join our code department, playing a key role within our backend technical team! As a DevOps Engineer, you will contribute to designing and maintaining our infrastructure, implementing automation frameworks, establishing robust CI/CD pipelines, and optimizing performance and security…",
     "hasDesc": true
   },
@@ -379,7 +411,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -412,7 +444,7 @@ window.JOBS = [
       "TypeScript",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -435,7 +467,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -460,7 +492,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely Explore is seeking a highly motivated AI Data Engineer to join our Tokyo Studio, supporting Monster Hunter Now and Pikmin Bloom. This role will sit at the intersection of data engineering, AI tooling, marketing, live game operations, and product strategy. Scopely Explore’s Tokyo Studio builds games that inspire people to explore the real world together. Monster Hunter Now brings players outside to hunt, craft, and grow stronger together, while Pikmin Bloom helps people find joy in everyday walking and real-world memories. As an AI Data Engineer, you will build the trusted data pipelines, AI-native tools, and automation systems that help our teams operate these games with more speed…",
     "hasDesc": true
   },
@@ -483,7 +515,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely Explore is looking for an Executive Producer for Pikmin Bloom to join its Leadership Team and help shape the future of one of the world’s leading location-based live service games. The Executive Producer owns execution across the game organization, enabling teams to consistently deliver exceptional player experiences through operational excellence, cross-functional leadership, and predictable execution. Working closely with the General Manager and functional leaders, this role establishes production practices, operating rhythms, and organizational processes that allow globally distributed teams to operate as One Team. The Executive Producer owns execution across the game…",
     "hasDesc": true
   },
@@ -506,7 +538,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely Explore (formerly known as Niantic) is looking for a Live Events Marketing Manager to lead all aspects of the physical/experiential event production for location specific events for Pikmin Bloom. Live events are at the core of Scopely Explore products and highlight our real-world social experience at its best. The ideal candidate will have a passion for crafting and producing experiences that fans remember for a lifetime, and is an extraordinarily organized collaborator who knows how to lead multiple partners to align on a common vision and deliver reliably. This role is expected to leverage AI tools and workflows to improve event planning, venue research, logistics coordination…",
     "hasDesc": true
@@ -530,7 +562,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "The Pokémon GO team is looking for a Product Marketing Manager, Live Events to lead product marketing for our global portfolio of real-world Pokémon GO experiences, from major tentpole events to scaled live event programs. This role is expected to focus primarily on Live Events across APAC, including Japan, while also supporting Live Events initiatives at the global level. You will combine strategic thinking, creative marketing, cross-functional leadership, and an AI-forward mindset to shape how Pokémon GO live events are positioned, branded, and brought to market. You will translate product, player, and business priorities into compelling reasons for Trainers to participate both in-game…",
     "hasDesc": true
   },
@@ -557,7 +589,7 @@ window.JOBS = [
       "Blender",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for Senior 2D Marketing Artists to join our team based in Bangalore. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people around the world daily. We are the in-house creative agency, Flamed, an International multidisciplinary team. We build thousands of creatives every year to support all Scopely games' marketing needs worldwide. What You Will Do We are hiring Senior Marketing…",
     "hasDesc": true
   },
@@ -587,7 +619,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "The Security Team of Scopely Explore (formerly known as Niantic) seeks a Cloud Security Engineer to improve the security stance of our infrastructure and production environments. Scopely Explore Engineering leads the development and operation of multiple successful mobile games. We seek creative engineers with excellent technical judgment, strong interpersonal skills, and an eagerness to embrace new technologies. Do you want to be part of our team, and make our internal and user-facing services safer and more robust? Responsibilities • You guide teams making the right security decisions when building out new infrastructure. • You build automation to keep our environment safe for our…",
     "hasDesc": true
@@ -616,7 +648,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is a global gaming company whose mission is to inspire play every day. Scopely Explore (a division of Scopely)’s mission is to inspire people to explore the world together. We build products that inspire exercise, exploration, and social in-person interaction. We are seeking a quantitatively adept and business-minded Senior Data Scientist, Marketing, to support our global marketing organization. You will operate at the intersection of data science, deep marketing domain expertise, and AI proficiency. In this role, you will help develop measurement frameworks, analytical models(e.g Marketing Mix Modeling), and scalable reporting solutions that inform user acquisition, brand…",
     "hasDesc": true
@@ -644,7 +676,7 @@ window.JOBS = [
       "C#",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Engineer to serve on and elevate our new casual game, Monopoly GO! team in Barcelona on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. MONOPOLY GO! is a global phenomenon and the biggest mobile game launch in history, captivating millions of players worldwide. What You Will Do • Contribute to the design, development, and…",
     "hasDesc": true
   },
@@ -669,7 +701,7 @@ window.JOBS = [
     "stack": [
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "The Security Team of Scopely Explore (formerly known as Niantic) seeks a Senior Security Engineer to improve the security posture of our software development lifecycle, applications, and build infrastructure. Scopely Explore, known for global hits like Pokémon GO, Monster Hunter Now, and Pikmin Bloom is now part of Scopely, home to games like Monopoly GO!, Stumble Guys, and Star Trek Fleet Command. Together, we engage billions of players worldwide, and we need your expertise to keep them safe! Do you want to help secure one of the most widely used gaming platforms on the planet? We seek creative and dedicated engineers with excellent technical judgment, strong interpersonal skills, and an…",
     "hasDesc": true
@@ -698,7 +730,7 @@ window.JOBS = [
       "C++",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely Explore (formerly known as Niantic), creator of hit games including Pokémon GO, Pikmin Bloom, and Monster Hunter Now is seeking a Client Engineer to help shape the future of our games by building high-quality, scalable gameplay systems that delight and engage our passionate players. We're a fast-paced, multi-disciplinary team of game makers, software developers, and creative professionals based all over the world. In this role, you will lead the technical design and implementation of cross-platform mobile experiences, driving performance, reliability, and engineering excellence — living up to our ambitious vision of merging the virtual with the real world and inspiring people to…",
     "hasDesc": true
@@ -726,7 +758,7 @@ window.JOBS = [
       "Java",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely Explore (formerly known as Niantic) seeks a Software Engineer to design and build the data infrastructure and experimentation platforms that power our mobile games. You will develop systems that help game, product, analytics, and engineering teams run trustworthy experiments, understand player behavior, and make better decisions at scale. This is a hands-on technical leadership role. You will write production code, make foundational architectural decisions, and operate critical distributed systems while guiding the technical direction of the platform. Beyond individual technical contribution, you will help lead and grow the Data Infrastructure organization by aligning engineers and…",
     "hasDesc": true
   },
@@ -753,7 +785,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "​​Pokémon GO is the global gaming sensation that has been downloaded over 1 billion times and named “Best Mobile Game” by the Game Developers Choice Awards and “Best App of the Year” by TechCrunch. Pokémon GO follows Scopely Explore’s mission of encouraging outdoor exploration, exercise, and significant social interactions, and has grossed over $6B in revenue since its debut in 2016. In order to delight our millions of players across the globe, the Pokémon GO team requires motivated and skilled individuals to develop new features and look for creative ways to optimize a continually growing game. We are seeking a Technical Artist with creative and technical expertise to help across a variety…",
     "hasDesc": true
   },
@@ -780,7 +812,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "​​Pokémon GO is the global gaming sensation that has been downloaded over 1 billion times and named “Best Mobile Game” by the Game Developers Choice Awards and “Best App of the Year” by TechCrunch. Pokémon GO follows Scopely Explore’s mission of encouraging outdoor exploration, exercise, and significant social interactions, and has grossed over $6B in revenue since its debut in 2016. In order to delight our millions of players across the globe, the Pokémon GO team requires motivated and skilled individuals to develop new features and look for creative ways to optimize a continually growing game. We are seeking a Technical VFX Artist with creative and technical expertise to help across a…",
     "hasDesc": true
   },
@@ -806,7 +838,7 @@ window.JOBS = [
       "Unreal",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description *The role is open to candidates only from the game industry who are based in Europe. People Can Fly is one of the leading independent AAA game development studios. Our international team consists of hundreds of talented individuals working from offices in Poland, the UK, Ireland, the US, and Canada, as well as remotely across the globe. Founded in 2002, we made our mark on the shooter genre with titles such as Painkiller, Bulletstorm, Gears of War: Judgment, and Outriders. As one of the most experienced Unreal Engine studios in the industry, we continue to expand on our expertise and push the boundaries of what’s possible in game development. Our creative teams are…",
     "hasDesc": true
   },
@@ -830,7 +862,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -855,7 +887,7 @@ window.JOBS = [
     "payMin": 156000,
     "payMax": 175500,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. This is an IT Ops Engineer who owns networking as their domain. It is not a network-only role, and it is not a role for a career network architect. It is built for someone who came up through IT operations and went deep on networking, and who wants to keep broadening from there. You work the full employee technology surface…",
     "hasDesc": true
   },
@@ -880,7 +912,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. Discord's IT Operations team owns the enterprise systems every Discordian relies on to do their best work: identity, devices, network, collaboration, and SaaS. We run them as engineered systems, automate the manual work away, and measure ourselves by leverage and outcomes, not tickets touched. This Senior IT Ops Engineer owns…",
     "hasDesc": true
   },
@@ -903,7 +935,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About You: We are looking for an Incident and Security Operations Engineer who is technically curious, detail-oriented, a strong communicator, and proactive to join our Global Technical Operations (GTO) team. The best candidate will thrive in a fast-paced, highly collaborative and dynamic setting. They will be excited to monitor and investigate production and security events across a global platform, help improve how we detect and respond to incidents, analyze trends and patterns in production data, and keep partners and stakeholders informed during incidents. Strong troubleshooting skills, observability platform experience, security incident response knowledge, and scripting ability are…",
     "hasDesc": true
   },
@@ -928,7 +960,7 @@ window.JOBS = [
     "payMin": 75000,
     "payMax": 90000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a hands-on Technical Support Specialist to join our Corporate IT team at our Los Angeles headquarters. You will be the go-to IT person on site. You will resolve escalated issues for employees, keep the LA office's network and meeting rooms running, and make sure every new hire starts day one with a working laptop and the right access. You enjoy solving problems, explain technical topics clearly to non-technical colleagues, and like working with a global team across time zones. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies…",
     "hasDesc": true
   },
@@ -957,7 +989,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Gaming team is made up of hybrid-casual, casual and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing and launching new hit games, whilst our 'Live' games team focuses on delivering higher…",
     "hasDesc": true
   },
@@ -985,7 +1017,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "岗位职责 • 负责游戏内环境与场景的地编美术工作，根据策划及视觉需求搭建高品质关卡与环境氛围； • 整合和运用现有美术资源，合理摆放场景物件，营造具有代入感和表现力的游戏空间； • 优化场景资源，提升性能并保证美术品质，协助完成部分工具的简单制作或流程优化； • 与策划、美术、程序等多岗位协作，保障场景相关需求高效落地和完整呈现； • 关注游戏体验与美术效果，根据测试与反馈持续优化场景表现； • 跟踪行业美术发展趋势，积极总结和沉淀优秀的地编方法与流程。 任职要求 • 本科及以上学历，2年以上游戏项目环境美术/场景地编相关工作经验； • 拥有至少半年以上Unreal Engine 5（UE5）项目场景搭建及资源整合经验，能独立完成场景布局和氛围营造； • 精通常用3D建模/贴图工具（如3ds Max、Maya、Blender、Substance等），具备美术基础和空间构成能力； • 熟悉主流引擎（如Unity等）环境搭建及资源整合流程者优先； • 有性能优化意识，能根据需求调整资源以提升交付品质和运行效率； • 具备良好沟通和协作能力，能高效协同多岗位共同推进项目目标； • 关注美术趋势，具备持续学习与自我驱动力。 加分项 • 拥有一年以上Unreal Engine 5（UE5）项目场景地编经验或参与过UE5大型游戏项目者加分； • 熟悉PBR流程、地编工具或关卡编辑器，有相关插件或工具开发经验； • **英语口语流利，能阅读或编写英文技术文档。** 用工性质：与专业人事服务公司FESCO Adecco签订劳动合同 For this role, you'll find…",
     "hasDesc": true
   },
@@ -1014,7 +1046,7 @@ window.JOBS = [
       "Substance",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -1040,7 +1072,7 @@ window.JOBS = [
       "Python",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are seeking a highly skilled and motivated Cloud Infrastructure and Security Engineer to implement, operate and manage scalable, secure and resilient public cloud infrastructure. The ideal candidate will have experience with public cloud platforms (preferably Tencent Cloud), understanding of cloud-native security service and practice, and a passion for building infrastructure as code. Responsibilities: • Manage daily operations of enterprise cloud platforms (Tencent Cloud) including resource provisioning, deployment, monitoring and incident resolution to ensure the stability of business systems; • Deploy cloud-native infrastructure components, e.g. VPCs, subnets, routing, computing…",
     "hasDesc": true
@@ -1064,7 +1096,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Content Producer on the VALORANT China Publishing team, you will lead production and delivery for China-facing, player-facing content across in-game experiences and out-of-game publishing and marketing materials. You will turn brand, publishing, and product objectives into clear production plans; orchestrate cross-functional and cross-organizational collaboration; and ensure high-quality content lands at the right cadence. This is a senior production role for complex delivery. You will build effective operating models across local and global teams, navigate multi-party dependencies and changing priorities, and create a stable, scalable production system for a continuously evolving…",
     "hasDesc": true
   },
@@ -1087,7 +1119,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. Since then we have grown into a multi-title, multi-region developer and publisher, with games and experiences played by hundreds of millions of players every month. Players form the foundation of our community, and it's for them that we continue to evolve and improve the experiences we create. We're looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you're…",
     "hasDesc": true
   },
@@ -1115,7 +1147,7 @@ window.JOBS = [
       "ZBrush",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was founded on the principle that putting players first leads to the exceptional. In 2009, we released League of Legends - today, millions log in every month. As we expand our global content, the Singapore Studio plays a key role in developing League’s cosmetics in partnership with Riot LA, maintaining craft quality and consistency across regions. We’re looking for a Manager, 3D Character Art, Skins – League of Legends who is a humble yet confident craft leader, passionate about stylized art, champion fantasy, and visual storytelling through form, color, and material detail. You’ll lead and mentor 3D artists, guide craft quality for cosmetic skins, and collaborate with Riot LA…",
     "hasDesc": true
   },
@@ -1144,7 +1176,7 @@ window.JOBS = [
       "Substance",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Manager, 3D Character Art in the Singapore Studio for Riot’s Unpublished R&D Product, you will channel your knowledge of color and light to explore and produce the best player value for players. You’ll guide the exploration and execution of the 3D character content. Through your expertise, you’ll mentor and level-up the craft and game developer skills of your 3D team. You will work with the Associate Art Director to implement a 3D style that fits within the art pillars and punctuates the game design. You’ll expand and support a high-performing external team and give them guidance and knowledge. You will set high expectations, push for growth for both each individual artist and the…",
     "hasDesc": true
   },
@@ -1170,7 +1202,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As Engineering Managers, we gain organisational alignment by building a strong engineering vision and offering creative solutions to organizational design. We also serve as mentors for a team of engineers, overseeing their performance and trying to find stretch opportunities for their growth. As a Manager, Software Engineering at Riot Games Sydney, you will lead a small team of staff software engineers contributing to Unreal Engine-based core technology. You will partner with engineering and product leaders to identify high-impact technical challenges, set…",
     "hasDesc": true
   },
@@ -1198,7 +1230,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
@@ -1228,7 +1260,7 @@ window.JOBS = [
       "Maya",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Established in 2020, Riot Singapore is a game development studio focused on delivering great experiences to our players. We partner with our LA headquarters on game development for League of Legends, Teamfight Tactics, Legends of Runeterra, VALORANT and 2XKO. Riot Singapore is seeking talented, passionate Rioters with backgrounds in all areas of game development to build games that make it better to be a player. We’re focused on working together to promote individual autonomy, ownership, collaboration, and inclusivity, so every Rioter can be their best while we boldly pursue games. That's where you come in. As a VFX Lead on the Cosmetics Team for Teamfight Tactics, you will channel your…",
     "hasDesc": true
@@ -1256,7 +1288,7 @@ window.JOBS = [
       "Unity",
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was founded on the principle that putting players first leads to the exceptional. In 2009, we released League of Legends—today, millions log in each month. As we expand our global content, we seek a VFX Lead based in Singapore to elevate our visual effects and maintain alignment across Riot and partner studios. We’re looking for someone humble yet confident in their craft—passionate about impact, clarity, and visual effects that bring champions and their abilities to life. You’ll bridge Riot’s creative vision with partner studio execution, ensuring skin VFX meet a world-class standard through clear feedback, craft direction, and collaboration. That's where you come in. As a VFX…",
     "hasDesc": true
@@ -1280,7 +1312,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played PC game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
@@ -1304,7 +1336,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played PC game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -1330,7 +1362,7 @@ window.JOBS = [
       "Unreal",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -1356,7 +1388,7 @@ window.JOBS = [
     "stack": [
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -1379,7 +1411,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
@@ -1408,7 +1440,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Established in 2020, Riot Singapore is a game development studio focused on delivering great experiences to our players. We partner with our LA headquarters on game development for League of Legends, Teamfight Tactics, Legends of Runeterra, VALORANT and 2XKO. Riot Singapore is seeking talented, passionate Rioters with backgrounds in all areas of game development to build games that make it better to be a player. We’re focused on working together to promote individual autonomy, ownership, collaboration, and inclusivity, so every Rioter can be their best while we boldly pursue games. That's where you come in. As a Senior Manager, Software Engineering — TFT Store & Cosmetics, you’ll lead two…",
     "hasDesc": true
   },
@@ -1436,7 +1468,7 @@ window.JOBS = [
       "C#",
       "Go"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Riot, we believe in putting players first. Our Sydney-based team contributes to the highly anticipated Riot MMO, collaborating globally to build next-generation features and technology. Whether focused on automation, performance, tools, or release systems, we create the foundations for great developer and player experiences. Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As a Senior Software Engineer, you will also dive into projects that focus on team cohesiveness and cross-team objectives. You will drive technical initiatives and provide other engineers with a clear illustration of extraordinary…",
     "hasDesc": true
   },
@@ -1465,7 +1497,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Engineers bring deep expertise in specific technical domains while embracing cross-functional collaboration to deliver exceptional player experiences. As a Software Engineer on an unpublished R&D project, you will focus on building and operating backend systems that power our social and store experiences. You will work closely with UI engineers, product, production, and central platform teams to deliver reliable, scalable services that directly impact players. This includes implementing high-load, highly available and secure client-server interactions that are fundamental to every player’s experience, as well as supporting the infrastructure, observability, and operational practices…",
     "hasDesc": true
   },
@@ -1494,7 +1526,7 @@ window.JOBS = [
       "C++",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games Sydney is looking for an experienced Senior Software Engineer to join the Sydney-based VALORANT, Personalisation Team. As Software Engineers at Riot, we bring deep knowledge of specific technical areas and also value the opportunity to work in a variety of broader domains. We have a deep passion for helping to bring joy to players via technical solutions. As a Senior Software Engineer on the VALORANT Personalisation Team, you’ll build experiences that help players make the game their own, from customising their loadout to showcasing their favourite Agents and celebrating the rewards they’ve earned. You’ll bring features to life across PC and console, connecting Unreal Engine…",
     "hasDesc": true
   },
@@ -1522,7 +1554,7 @@ window.JOBS = [
       "Python",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
@@ -1553,7 +1585,7 @@ window.JOBS = [
       "Substance",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -1584,7 +1616,7 @@ window.JOBS = [
       "Wwise",
       "FMOD"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "岗位定位 我们希望找到一位对游戏、玩家体验和声音设计充满热情的游戏音频设计师。 你将与游戏设计、美术、叙事、动画、工程等团队紧密合作。 这不仅是一个“制作声音资产”的岗位。你需要理解为什么需要这个声音、玩家什么时候听到它，以及它如何服务于玩法和体验。 主要职责 • 负责游戏中音效的设计、制作与实现。 • 根据玩法目标和玩家体验，建立清晰、有辨识度且具有情绪表现力的声音语言。 • 参与游戏音乐设计。 • 使用 Wwise / FMOD / Unreal / Unity 或内部引擎完成音频资产的游戏内实现。 • 设计音乐与音效的state、Transition、Layer、Trigger及其他交互逻辑。 • 与 Game Design、Art、Narrative、Animation、Engineering 等团队合作，将抽象体验目标转化为可执行的音频方案。 • 在保证艺术品质的同时，关注玩法信息传达、声音层级、可读性以及游戏性能。 • 主动根据玩家反馈、测试结果和团队反馈持续迭代。 • 与外部作曲家、录音师、音频供应商等合作，并能够提供明确、有效的创作反馈。 任职要求 • 具备成熟的游戏音效设计与制作能力，能够独立完成从概念到游戏内落地的完整流程。 • 熟练使用主流 DAW 及声音设计工具，如 Pro Tools、Reaper、Nuendo、Ableton、iZotope 等。 • 熟悉 Wwise / FMOD 等音频中间件，并具备实际游戏项目实施经验。 • 理解游戏引擎中的音频工作方式，具备 Unreal、Unity 或其他商业/自研引擎经验。 • 对Gameplay…",
     "hasDesc": true
   },
@@ -1608,7 +1640,7 @@ window.JOBS = [
     "spec": null,
     "lang": "zh",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
@@ -1637,7 +1669,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Riot, we believe in putting players first. Our Sydney-based team contributes to the unpublished R&D Product. A highly anticipated Riot MMO, collaborating globally to build next-generation features and technology. Whether focused on automation, performance, tools, or release systems, we create the foundations for great developer and player experiences. Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As a Staff Software Engineer, you will also dive into projects that focus on team cohesiveness and cross-team objectives. You will drive technical initiatives and provide other engineers with a clear…",
     "hasDesc": true
@@ -1666,7 +1698,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
@@ -1697,7 +1729,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
@@ -1726,7 +1758,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "As a Staff Software Engineer on an unpublished R&D product, you will architect the foundational social and store systems for one of Riot’s Unpublished R&D products. You will work closely with leadership, Product, and UX Design to set the long-term technical vision for engaging social and purchasing systems. In this role, you will lead the vertical integration of these systems, ensuring they meet and exceed player expectations while adhering to our social safety standards. You will drive cross-team collaboration, ensuring our systems are robust, scalable, and compliant, while providing technical mentorship to the team. Riot engineers bring deep knowledge of specific technical areas but also…",
     "hasDesc": true
@@ -1750,7 +1782,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Riot, we believe in delivering player-focused experiences that push the boundaries of what games can be. The Sydney-based team contributes to a new Unpublished R&D Product in collaboration with partners in North America, with a focus on building the technical foundations that enable great player and developer experiences. By encouraging collaboration, you’ll drive development, smashing through obstacles and driving products into players’ hands. Producers at Riot lead complex initiatives from conception through delivery, aligning teams around clear goals and enabling predictable, high-quality outcomes. As a Technical Producer II on an Unpublished R&D Product you will support a technology…",
     "hasDesc": true
   },
@@ -1778,7 +1810,7 @@ window.JOBS = [
       "Godot",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is seeking a highly motivated Engineering Manager (Unity) to join our Playgami team in Barcelona on a hybrid basis! Playgami is Scopely's internal technology platform that powers some of the world's most successful live games. Our products help game teams operate and scale their games, serve millions of daily players, and process the vast amount of data generated across the Scopely ecosystem. As an Engineering Manager, you will lead a team of engineers building the SDKs and tools that enable game teams to deliver exceptional player experiences. You will play a key role in shaping both the technical direction of our products and the growth of the engineers on your team. What You’ll…",
     "hasDesc": true
@@ -1802,7 +1834,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Product & Market Intelligence Analyst – Games to join our Product Strategy team in Barcelona on a hybrid basis, working 2 days a week from our hub! At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. The Product Strategy team’s mission is to support Scopely’s business in achieving best-in-class performance by providing actionable insights…",
     "hasDesc": true
   },
@@ -1831,7 +1863,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Game Software Engineer to join the team behind MONOPOLY GO! This role can be based remotely on the US East Coast or Eastern Canada and requires occasional business travel to our studios in Spain, typically around twice per quarter. MONOPOLY GO! is a global phenomenon and the biggest mobile game launch in history, captivating millions of players worldwide. The MONOPOLY GO! Tech team builds the game systems and engineering capabilities behind a reliable, responsive experience for millions of players. We’re looking for a senior mobile game engineer with strong software design and architecture skills, who can work across game systems, services, and development…",
     "hasDesc": true
   },
@@ -1859,7 +1891,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Software Engineer (Backend) to join the team in Bangalore on a hybrid basis! At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. WWE Champions is our ultimate and unique RPG puzzle match game featuring WWE superstars and legends across mobile and PC platforms. WWE Champions is the most downloaded WWE game to date, with a highly engaged and…",
     "hasDesc": true
   },
@@ -1886,7 +1918,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Sr. Performance Marketing Specialist (Scopely, Inc.; Culver City, CA): Manage performance marketing budgets across multiple channels to drive growth and profitability. Strategize, develop, execute, and optimize mobile marketing campaigns across platforms including paid social, demand-side platforms, and reward-based channels. Measure, analyze, and report key performance indicators related to user acquisition and campaign performance, and work with external partners and key internal leaders to rapidly iterate on UA spending decisions. Design and implement A/B and multivariate tests and present results to stakeholders. Develop and test winning ad creative ideas and run creative testing in…",
     "hasDesc": true
   },
@@ -1910,7 +1942,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Narrative Designer to join our External Dev Team in Warsaw. In this role, you will collaborate with external development partners around the world, supporting the creation of games that expand the worlds of The Witcher and Cyberpunk. Drawing on your professional experience as a game writer, you will…",
     "hasDesc": true
   },
@@ -1936,7 +1968,7 @@ window.JOBS = [
       "Unity",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Homa, we're building games for billions of people to play, love, and come back to for years. We want to create games that become part of people's lives, and we're building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we've launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world's top 50 grossing games. And we're just getting started. AI is at the heart of how we…",
     "hasDesc": true
   },
@@ -1959,7 +1991,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Homa, we’re building games for billions of people to play, love, and come back to for years. We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we’ve launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world’s top 50 grossing games. And we’re just getting started. AI is at the heart of how we…",
     "hasDesc": true
   },
@@ -1982,7 +2014,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Firesprite is a visionary game development studio where immersive experiences meet unforgettable storytelling. We build showcase titles for PlayStation platforms as part of the PlayStation Studios family. Our innovative games take players on thrilling journeys, with memorable characters and captivating narratives. Our commitment to the core values of “We are Adaptable, We are Creators and We act as One” is a key driving force behind our culture. Join the team who have created award winning experiences, now creating Until Dawn 2! Role Overview: We are looking for an experienced, driven planner with a background in Cinematic Production for games. You will be overseeing the cinematic pipeline…",
     "hasDesc": true
@@ -2011,7 +2043,7 @@ window.JOBS = [
       "C++",
       "Wwise"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Tech QA Analyst - Audio to take ownership of quality, stability and performance across our shared audio technologies. Working closely with Audio Code, Sound Design, Music and QA teams, you will be responsible for validating complex audio systems, investigating difficult technical problems and…",
     "hasDesc": true
   },
@@ -2041,7 +2073,7 @@ window.JOBS = [
       "Kubernetes",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Build Engineer to develop and improve the build pipelines, tools, and automation supporting CDPR's AAA game development. Our team develops and maintains proprietary systems responsible for building, testing, and delivering games across multiple platforms. We work closely with development teams to automate…",
     "hasDesc": true
   },
@@ -2069,7 +2101,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Gameplay Programmer (Camera), with a focus on Camera features, to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role you will collaborate with our team working in Unreal Engine 5 to build new camera mechanics and features to generate compelling gameplay and cinematic…",
     "hasDesc": true
   },
@@ -2097,7 +2129,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for an Expert Gameplay Programmer - AI to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role, you will help the team develop believable worlds by architecting systems and features to help our designers create and populate the open world. The main task in this role is to…",
     "hasDesc": true
   },
@@ -2125,7 +2157,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Rendering Engineer to join the team working on Cyberpunk 2, the follow-up to Cyberpunk 2077 and the next major video game in the Cyberpunk franchise. In this role, you will become part of the team responsible for developing rendering solutions and optimizations to enable designers and artists to…",
     "hasDesc": true
   },
@@ -2154,7 +2186,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Homa, we're building games for billions of people to play, love, and come back to for years. We want to create games that become part of people's lives, and we're building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we've launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world's top 50 grossing games. And we're just getting started. AI is at the heart of how we…",
     "hasDesc": true
   },
@@ -2181,7 +2213,7 @@ window.JOBS = [
     "stack": [
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -2205,8 +2237,33 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
+    "hasDesc": true
+  },
+  {
+    "id": "lv-xsolla-55a57577-993f-4cf4-bdbb-27219e761584",
+    "title": "Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior)",
+    "company": "Xsolla",
+    "locations": [
+      "Montreal"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-18",
+    "url": "https://jobs.lever.co/xsolla/55a57577-993f-4cf4-bdbb-27219e761584",
+    "source": "lever",
+    "site": "xsolla.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Python"
+    ],
+    "seen": "2026-12-25",
+    "descShort": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
   {
@@ -2230,7 +2287,7 @@ window.JOBS = [
     "reloc": true,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Crytek is looking for a Senior Level Designer to work on an unannounced project in our Frankfurt, Germany based studio. As a senior level designer you will support and mentor level designers within the team, working closely with team leads to ensure the vision of the game is presented in the missions appropriately. You design and create fun, exciting, beautiful environments from conception to completion, creating paper designs, contributing to design discussions and solving design challenges. Appreciation of technology and architecture is a plus. WHAT YOU'LL DO • Execute the design direction and be responsible for designing and building level content from whitebox to final quality • Mentor…",
     "hasDesc": true
   },
@@ -2253,7 +2310,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are At 2K, we build some of the most iconic and culture-shaping video games in entertainment. In 2026, we announced Small Axe Studios, our latest stand-alone studio that is shaping an ambitious plan to define the future of sports games. We are currently building a world-class team to deliver the next blockbuster sports franchise - one rooted in bold ideas, innovative experiences, and an unrelenting focus on the player. What We Need We are looking for an aspiring Brand Marketing professional to join our team. In this entry-level role, you will be supporting the foundational decisions that define our brand and go-to-market strategy. You will represent the player in every interaction…",
     "hasDesc": true
   },
@@ -2276,7 +2333,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHO WE ARE At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Lightkeeper, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -2299,7 +2356,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHO WE ARE At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Lightkeeper, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -2327,7 +2384,7 @@ window.JOBS = [
       "C++",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHO WE ARE At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -2352,7 +2409,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a creative designer on the Consumer Products team at Riot, you will be responsible for developing visual concepts and renderings, creating paint and deco callouts for Direct-to-Player hardlines projects, and reviewing licensed hardlines product submissions across League of Legends, Valorant, and other Riot IP. You’ll collaborate closely with designers, sculptors, game developers, and business partners to transform product ideas into reality. In this role, you’ll build strong, trust-based relationships with both internal teams and external partners through clear, consistent communication and thoughtful planning. Your approach will balance efficiency with creativity, ensuring smooth…",
     "hasDesc": true
   },
@@ -2376,7 +2433,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "The Esports team is focused on creating meaningful competitive experiences that inspire players and build lasting fandom. VALORANT Champions Tour brings together professional teams, players, and fans through regional competition and global events around the world. As the VCT Americas Product Manager, you will lead product planning and experience development for our highest-profile VCT Americas competitions, including Kickoff, Cups, studio competition, and live roadshow events across North America, Latin America, and Brazil. You will help shape what these products should be for fans and teams in the Region, translate product strategy into clear priorities and plans, and collaborate with…",
     "hasDesc": true
   },
@@ -2400,7 +2457,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played PC game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -2431,7 +2488,7 @@ window.JOBS = [
       "Photoshop",
       "Spine"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Motion Graphics Artist Intern at Riot, you'll take the player experience to the next level by creating high-quality motion graphics for our gameplay and systems. Your technical skill for motion and compositing will breathe life into the game, transforming static scenes into powerful moments for players. You will collaborate with other artists and designers to establish how assets and UI elements will respond, transition, and increase player immersion. League of Legends As a Motion Graphics Artist Intern on League of Legends, you’ll help bring player-facing UI and product experiences to life across in-game and around-game features. Working alongside motion artists and a…",
     "hasDesc": true
   },
@@ -2458,7 +2515,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As the EMEA Regional Community Lead for Teamfight Tactics (TFT), you will drive community, influencer, content, social, and communications efforts across TFT’s broader game ecosystem in EMEA. In partnership with game and publishing leadership, you will develop and deliver community initiatives that connect long-term strategy with day-to-day campaigns and player experiences. You will help ensure players across EMEA have a journey that feels consistent with TFT’s global experience while reflecting the region’s distinct markets, communities, and cultures. Working closely with global TFT publishing teams, EMEA partners, and local Community and Communications staff, you will turn player insight…",
     "hasDesc": true
   },
@@ -2489,7 +2546,7 @@ window.JOBS = [
       "ZBrush",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As part of the Environment Art team, you will channel your knowledge of concepting, modeling, and texturing to help tell stories through visually compelling environments. Working within both design and technical constraints you will build optimized environments that elevate the purpose and mood of the game. Your craft expertise and eye for structure, form, shape language, and design will help develop and build fantastic new worlds for our players to explore. VALORANT is Riot’s take on a character-based tactical shooter. As a 3D Environment Artist III on the VALORANT team, you will report to the Environment Art Director and will help create the handcrafted visual style of the project.…",
     "hasDesc": true
   },
@@ -2512,7 +2569,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Senior IT Endpoint Engineer on Riot’s Enterprise Technology team, you’ll help build and improve the systems that manage more than 13,000 Windows, macOS, Android, and iOS devices globally. Your work will keep devices secure, reliable, and ready for use so Rioters can spend less time dealing with technology issues and more time making and supporting games. This is a hands-on engineering role focused on Microsoft Intune and digital employee experience (DEX) platforms. As part of the endpoint engineering team, you’ll independently deliver technical initiatives, build automation, and use telemetry and Rioter feedback to address problems before they become recurring support needs. You’ll…",
     "hasDesc": true
   },
@@ -2538,7 +2595,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Established in 2020, Riot Singapore is a game development studio focused on delivering great experiences to our players. We partner with our LA headquarters on game development for League of Legends, Teamfight Tactics, Legends of Runeterra, VALORANT and 2XKO. Riot Singapore is seeking talented, passionate Rioters with backgrounds in all areas of game development to build games that make it better to be a player. As Senior Manager, Quality Assurance, you will be the line manager and craft lead for QA across the Singapore studio, covering all our games and Unpublished R&D Products. The team today has 13 QA team members, including 2 QA Managers, supported by 45+ QA professionals at our vendor…",
     "hasDesc": true
   },
@@ -2568,7 +2625,7 @@ window.JOBS = [
       "Java",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in many broader domains. As a Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team goals. You’ll lead without authority and provide other engineers with a clear illustration of extraordinary engineering. VALORANT is Riot's take on a character-based tactical shooter (learn more about VALORANT here). As a Senior Software Engineer on the VALORANT Build Platforms team, you will develop and improve the technologies that enable us to deliver VALORANT into our players’ hands. You will improve the iteration flow for hundreds of developers, including…",
     "hasDesc": true
   },
@@ -2598,7 +2655,7 @@ window.JOBS = [
       "Go",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. As a Senior Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team objectives. You’ll lead without authority and provide other engineers with a clear illustration of extraordinary engineering. VALORANT is Riot's take on a character-based tactical shooter (for more info on VALORANT click here!). As a Senior Software Engineer in VALORANT’s Core Services team, you will join a team of engineers responsible for the core game services that power VALORANT, a global live-service game with millions of daily active Players. You will…",
     "hasDesc": true
   },
@@ -2621,7 +2678,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas while valuing the opportunity to work across broader domains. As Security Engineers, we assess new and existing technology and build practical solutions that improve security maturity and protect Riot and our players. As a Staff Security Engineer focused on Application Security, you will partner with product and engineering teams globally to build secure applications and game experiences. You will own security outcomes across the software development lifecycle (SDLC)—from architecture and design through development, testing, release, and vulnerability remediation. You will combine hands-on application security expertise…",
     "hasDesc": true
   },
@@ -2651,7 +2708,7 @@ window.JOBS = [
       "Java",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As Software Engineers, we work with both new and current technology, creating innovative solutions to overcome high-volume obstacles and to deliver player value. As a Staff Software Engineer (Build/Services) on the Teamfight Tactics Core Tech team, you will provide technical leadership, architectural design, and hands-on implementation for core systems supporting build processes, CI/CD pipelines, test automation, release management, and developer tools. Your role will be pivotal in establishing and optimizing foundational systems that ensure efficient…",
     "hasDesc": true
   },
@@ -2681,7 +2738,7 @@ window.JOBS = [
       "Go",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. As a Staff Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team objectives. You’ll lead without authority and provide other engineers with a clear illustration of extraordinary engineering. VALORANT is Riot's take on a character-based tactical shooter (for more info on VALORANT click here!). As a Staff Software Engineer on VALORANT’s Core Services team, you will join a team of engineers responsible for the core game services that power VALORANT, a global live-service game with millions of daily active Players. You will lead…",
     "hasDesc": true
   },
@@ -2709,7 +2766,7 @@ window.JOBS = [
       "C#",
       "Go"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As a Staff Software Engineer, you’ll be expected to fully own the delivery of a complex, full stack feature including UI, implementation code, and integration with central systems. We work with both new and current technology, creating innovative solutions to overcome high-volume obstacles and to deliver player value. As a Staff Software Engineer on an unpublished R&D project, you will be responsible for designing and implementing core social and player flow systems for one of Riot’s most exciting new games. You will work closely with Product, UX Design…",
     "hasDesc": true
   },
@@ -2732,7 +2789,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As Technical Producers at Riot, we lead passionate technical teams to create products and experiences that want to achieve maximum developer and player value. We guide development, smash through obstacles, and push projects across the finish line while making sure that our teams are sustainable and have a great collaborative environment. As a Technical Producer II on the Riot Infrastructure team, you'll drive direction and delivery across the platforms the rest of Riot ships on: live game services in every region, internal tools Rioters build to do their jobs, and a fast-growing set of AI workloads. Much of the work ahead is extending those platforms to support emergent or underserved use…",
     "hasDesc": true
   },
@@ -2761,7 +2818,7 @@ window.JOBS = [
       "ZBrush",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do We're…",
     "hasDesc": true
   },
@@ -2788,7 +2845,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - GAMES What We Do Unreal Engine projects have been leading the pack of real-time entertainment with our constantly growing team of programming experts. We’re always…",
     "hasDesc": true
   },
@@ -2816,7 +2873,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Gameplay Programmer - AI to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role, you will help the team develop believable worlds by creating systems and features that aid our designers create highly advanced AI behaviours. This role will be responsible for core…",
     "hasDesc": true
   },
@@ -2843,7 +2900,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for an experienced Senior Level Designer to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077! Help us bring our vision of this vibrant open world RPG to life while pushing the bar for narrative-driven experiences higher! You will be responsible for pitching, planning, and building location…",
     "hasDesc": true
   },
@@ -2872,7 +2929,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Machine Learning & Game Tech Developer to join our R&D AI Team! In this role, you’ll be working on complex AI and game system integration, enabling novel experiences and serving as a bridge between machine learning and game developers. Responsibilities • Responsible for the implementation of hybrid game…",
     "hasDesc": true
   },
@@ -2899,7 +2956,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description We are looking for an experienced and versatile Senior Engineer to join our Open World Engineering team working on The Witcher 4. Our team builds the technology that brings a large, immersive open world to life: the gameplay, AI and world systems that make it feel alive, the backend that supports them, and the tools and pipelines designers use to fill it with…",
     "hasDesc": true
   },
@@ -2928,7 +2985,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description As a Senior Engineer in CD PROJEKT RED you will be responsible for the design, implementation, optimization and maintenance of our technology for Smart Objects related systems used in our games. In this position you will cooperate with designers, programmers and other specialists to build the tech that will drive our project and you’ll have the chance to try out…",
     "hasDesc": true
   },
@@ -2957,7 +3014,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for an Engineering Manager to join the team working on The Witcher 4. In this role, you'll lead a gameplay engineering team focused on NPC animation, locomotion, and navigation systems. You’ll collaborate closely with designers, animators, and QA to ensure top-quality gameplay experiences. This is a unique…",
     "hasDesc": true
   },
@@ -2984,7 +3041,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Engineer, Gameplay to join the NPC team working on The Witcher 4. In this role, you'll design, develop, and improve gameplay systems focused on NPC animation, locomotion, and navigation, helping bring the world and its characters to life. You'll work closely with designers, animators, and other…",
     "hasDesc": true
   },
@@ -3010,7 +3067,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description What if Designers could preview their story related content directly in Unreal Editor, without entering Play In Editor? That's one of the challenges we're working on in our Scenes team at CD PROJEKT RED. We're building and extending Unreal Engine tools, particularly Sequencer, to help our developers create, iterate on, and refine the narrative experiences our…",
     "hasDesc": true
   },
@@ -3035,7 +3092,7 @@ window.JOBS = [
     "payMin": 168200,
     "payMax": 231200,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is seeking a highly skilled and visionary Expert Writer to work out of our Boston hub. In this role, you will be responsible for crafting captivating narratives, compelling dialogues and innovative quests for Cyberpunk 2 - the follow-up to Cyberpunk 2077 and the next major video game in the Cyberpunk franchise. You will…",
     "hasDesc": true
   },
@@ -3064,7 +3121,7 @@ window.JOBS = [
       "Blender",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior UI Artist to bring immersive and visually striking user interfaces to life in Cyberpunk 2. As a Senior UI Artist, you will play a crucial role in defining the visual language of our UI, ensuring it not only fits the Cyberpunk aesthetic but also enhances gameplay and player immersion. You’ll work…",
     "hasDesc": true
   },
@@ -3094,7 +3151,7 @@ window.JOBS = [
       "Houdini",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for an experienced Senior World Building Technical Artist to join our North American team developing the next major video game in the Cyberpunk universe. In this role, you will be the technical owner of our open-world layout architecture, spatial data, and runtime streaming setup. Working closely with…",
     "hasDesc": true
   },
@@ -3122,7 +3179,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a talented and passionate Senior Gameplay Designer (Enemies/NPC) to join our team and help us develop a new game in the Witcher Saga! You will play a crucial role in developing behaviors for our unique NPCs and enemies in order to provide our players with engaging, fun and challenging encounters and…",
     "hasDesc": true
   },
@@ -3151,7 +3208,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description At CD PROJEKT RED, we’ve built our legacy on the rich world and storytelling present in The Witcher to the dystopian future of Cyberpunk 2077. Now, we’re setting out on the next journey: to create a completely new IP which is Project Hadar. It is shaped by the same passion, quality, and vision that define everything we do. Project Hadar…",
     "hasDesc": true
   },
@@ -3174,7 +3231,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description We are looking for someone who combines an analytical approach to finance with strong business acumen and the ability to build effective partnerships. If you enjoy working with data, translating insights into actionable recommendations, and having a real impact on business decisions, while valuing autonomy and working in a creative…",
     "hasDesc": true
   },
@@ -3203,7 +3260,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description At CD PROJEKT RED, we’ve built our legacy on the rich world and storytelling present in The Witcher to the dystopian future of Cyberpunk 2077. Now, we’re setting out on the next journey: to create a completely new IP which is Project Hadar. It is shaped by the same passion, quality, and vision that define everything we do. Project Hadar…",
     "hasDesc": true
   },
@@ -3228,7 +3285,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Homa, we’re building games for billions of people to play, love, and come back to for years. We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we’ve launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world’s top 50 grossing games. And we’re just getting started. AI is at the heart of how we…",
     "hasDesc": true
   },
@@ -3253,7 +3310,7 @@ window.JOBS = [
     "payMin": 41610,
     "payMax": 45990,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in… The key function of the Senior QA Analyst is to work as the primary owner of the test plan and task verification process for their assigned team (internal and external teams). They work collaboratively with development partners and other QA teams to contribute to the overall quality of the games. This role is a temporary…",
     "hasDesc": true
   },
@@ -3286,7 +3343,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -3311,7 +3368,7 @@ window.JOBS = [
     "payMin": 337570,
     "payMax": 390780,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3341,7 +3398,7 @@ window.JOBS = [
       "Swift",
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3367,7 +3424,7 @@ window.JOBS = [
     "payMax": 390780,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3395,7 +3452,31 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
+    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-roblox-8443993",
+    "title": "Quality Analyst",
+    "company": "Roblox",
+    "locations": [
+      "Gurugram, India"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-18",
+    "url": "https://careers.roblox.com/jobs/8443993?gh_jid=8443993",
+    "site": "roblox.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Аналитика",
+    "grade": null,
+    "spec": null,
+    "permit": true,
+    "stack": [],
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3425,7 +3506,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3450,7 +3531,7 @@ window.JOBS = [
     "payMin": 203380,
     "payMax": 242220,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3481,7 +3562,7 @@ window.JOBS = [
       "JavaScript",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3510,7 +3591,7 @@ window.JOBS = [
       "Python",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3539,7 +3620,7 @@ window.JOBS = [
       "C++",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3569,7 +3650,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -3596,7 +3677,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role Every time someone opens Twitch, our team…",
     "hasDesc": true
   },
@@ -3619,7 +3700,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": "Геймплей",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Due to the holiday break, our response time may be a bit longer than usual and we will most likely not return with any further information until January. We are looking for a Senior Gameplay Designer to join our Frostpunk 1886 team. You’ll be at the heart of how the game plays and tells its story through mechanics and scenarios, while working closely with multidisciplinary teams to shape a meaningful experience that stays with players long after the credits roll. This position is for a 1-year fixed-term contract (with a possibility of extension, depending on the project’s needs) and requires working in a hybrid model in our Warsaw office. What will you be doing on a day-to-day basis? •…",
     "hasDesc": true
   },
@@ -3645,7 +3726,7 @@ window.JOBS = [
       "Unreal",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -3670,7 +3751,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Principal Software Engineer on the League of Legends' Purchase Points theme, you will set technical direction for player-facing systems across the game client, engine, UI, content, and service integrations. You will bring expert C++ and game-development experience to complex, cross-team problems - making sound architectural decisions, clarifying tradeoffs, and helping teams build experiences that are performant, maintainable, reliable, and cohesive. You will partner with Engineering, Product, Design, Art, UX, QA, and Production, and lead through influence rather than formal authority. Responsibilities: • Set technical direction and lead architecture for complex initiatives spanning…",
     "hasDesc": true
   },
@@ -3697,7 +3778,7 @@ window.JOBS = [
       "Java",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Software Engineer on the League of Legends Dublin team you will own and develop core player-facing front-ends that provide engaging content experiences for League of Legends. You will work across technology stacks to achieve reliable and performant player experiences. You will exercise your skills to work in a diverse group, being a trusted technology partner to product owners. Responsibilities: • Develop and test player content experiences in League of Legends • Collaborate with cross-disciplinary teams • Give feedback to designers and artists on the technical tradeoffs of their designs and ideas • Work with guidance from team technical leadership on design and implementation • Write…",
     "hasDesc": true
   },
@@ -3722,7 +3803,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -3746,7 +3827,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a QA Engineer, you will work with numerous disciplines to drive quality ownership across the software development life cycle, as well as helping to establish and execute team wide quality goals. It will be important for you to aggressively protect the player experience and deliver results in a high pressure, agile development environment. You will also be accountable as the quality owner of an area or product in addition to identifying and implementing quality improvements to the team’s development process. Additionally, you may partner with and mentor remote QA teams to ensure features are delivered at a high quality bar. Lastly, you will identify and mitigate risks to feature delivery…",
     "hasDesc": true
   },
@@ -3773,7 +3854,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do Epic is…",
     "hasDesc": true
   },
@@ -3801,7 +3882,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. INFOSEC What We Do Keep Epic’s networks, hardware, and people safe from security risks. Install security measures and operate software to protect systems and information…",
     "hasDesc": true
   },
@@ -3826,7 +3907,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. MARKETING What We Do We deliver the most innovative gaming experiences possible to players around the world. Whether through community outreach, world-class events, or partnership…",
     "hasDesc": true
@@ -3855,7 +3936,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - GAMES What We Do Unreal Engine projects have been leading the pack of real-time entertainment with our constantly growing team of programming experts. We’re always…",
     "hasDesc": true
   },
@@ -3881,7 +3962,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. DESIGN What We Do Put your design skills to work at a cutting-edge company that challenges the norm. From character and level design to competitive gameplay and system design, help…",
     "hasDesc": true
   },
@@ -3907,7 +3988,7 @@ window.JOBS = [
       "Unreal",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - EPIC RESEARCH What We Do Epic Research conducts state-of-the-art research in machine learning, AI, character animation, and digital humans. We work with leading…",
     "hasDesc": true
   },
@@ -3935,7 +4016,7 @@ window.JOBS = [
       "Unreal",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - GAMES What We Do Unreal Engine projects have been leading the pack of real-time entertainment with our constantly growing team of engineering experts. We’re always…",
     "hasDesc": true
@@ -3962,7 +4043,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. MARKETING What We Do We deliver the most innovative gaming experiences possible to players around the world. Whether through community outreach, world-class events, or partnership…",
     "hasDesc": true
   },
@@ -3987,7 +4068,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do Epic…",
     "hasDesc": true
   },
@@ -4017,7 +4098,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ONLINE INFRASTRUCTURE What We Do We enable Epic’s online services teams to build, deploy, and manage services that are used by more than half a billion players around the world. Our…",
     "hasDesc": true
   },
@@ -4043,7 +4124,7 @@ window.JOBS = [
       "Unreal",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ONLINE INFRASTRUCTURE What We Do We enable Epic’s online services teams to build, deploy, and manage services that are used by more than half a billion players around the world. Our…",
     "hasDesc": true
   },
@@ -4071,7 +4152,7 @@ window.JOBS = [
       "Unreal",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do Epic…",
     "hasDesc": true
   },
@@ -4100,7 +4181,7 @@ window.JOBS = [
       "Go",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal Engine-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts…",
     "hasDesc": true
   },
@@ -4130,7 +4211,7 @@ window.JOBS = [
       "Go",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal Engine-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts…",
     "hasDesc": true
   },
@@ -4162,7 +4243,7 @@ window.JOBS = [
       "Kubernetes",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ONLINE INFRASTRUCTURE What We Do We enable Epic’s online services teams to build, deploy, and manage services that are used by more than half a billion players around the world. Our…",
     "hasDesc": true
   },
@@ -4187,7 +4268,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do Epic…",
     "hasDesc": true
   },
@@ -4214,7 +4295,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ANALYTICS What We Do Our Data & Analytics teams build powerful stories and visuals that inform the games we make, the technology we develop, and business decisions that drive Epic.…",
     "hasDesc": true
   },
@@ -4240,7 +4321,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. DESIGN What We Do Put your design skills to work at a cutting-edge company that challenges the norm. From character and level design to competitive gameplay and system design, help…",
     "hasDesc": true
   },
@@ -4266,7 +4347,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - UNREAL ENGINE What We Do Unreal Engine-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of engineering experts…",
     "hasDesc": true
   },
@@ -4295,7 +4376,7 @@ window.JOBS = [
       "Python",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ANALYTICS What We Do Our Data & Analytics teams build powerful stories and visuals that inform the games we make, the technology we develop, and business decisions that drive Epic.…",
     "hasDesc": true
   },
@@ -4323,7 +4404,7 @@ window.JOBS = [
       "Unreal",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PRODUCT MANAGEMENT What We Do Product Management partners with game development, publishing, marketing, and platform teams to provide a data and market-driven view of product…",
     "hasDesc": true
   },
@@ -4350,7 +4431,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts are…",
     "hasDesc": true
   },
@@ -4380,7 +4461,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PROGRAMMING - UNREAL ENGINE What We Do Unreal-powered projects have been on the bleeding edge of real-time entertainment for over 20 years. Our team of programming experts are…",
     "hasDesc": true
   },
@@ -4410,7 +4491,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ENGINEERING - EPIC RESEARCH What We Do Epic Research conducts state-of-the-art research in machine learning, AI, character animation, and digital humans. We work with leading…",
     "hasDesc": true
   },
@@ -4435,7 +4516,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. PRODUCT MANAGEMENT What We Do Product Management partners with game development, publishing, marketing, and platform teams to provide a data and market-driven view of product…",
     "hasDesc": true
   },
@@ -4462,7 +4543,7 @@ window.JOBS = [
       "Photoshop",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "WHAT MAKES US EPIC? At the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating. Being Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development. ART What We Do Push your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire. What You'll Do As a UI…",
     "hasDesc": true
@@ -4488,7 +4569,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Product Manager to join our Star Trek™ Fleet Command team in Barcelona on a hybrid basis. Star Trek Fleet Command's ongoing success goes from strength to strength. Our in-house developed 4X MMO was launched in 2018 and continues to evolve, being consistently one of the top grossing Massive Multiplayer Strategy games on the market. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting…",
     "hasDesc": true
   },
@@ -4516,7 +4597,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Software Engineer (Web Fullstack) to join the team in Bangalore on a hybrid basis! WWE Champions is our ultimate and unique RPG puzzle match game featuring WWE superstars and legends across mobile and PC platforms. WWE Champions is the most downloaded WWE game to date, with a highly engaged and passionate community. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of…",
     "hasDesc": true
   },
@@ -4539,7 +4620,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Tech QA Analyst to join our team working on Cyberpunk 2, the next mainline Cyberpunk 2077 game. In this role, you will be a senior individual contributor within Technical QA, helping translate the project QA strategy into effective technical testing approaches, quality assessments, and measurable…",
     "hasDesc": true
   },
@@ -4564,7 +4645,7 @@ window.JOBS = [
     "payMin": 101000,
     "payMax": 185100,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is seeking a Senior Narrative Producer to join our team working on Cyberpunk 2, the next mainline Cyberpunk 2077 game. In this role you will be at the forefront of our creative endeavors, guiding our developers to deliver content and foster an innovative and collaborative production culture. If you are passionate about…",
     "hasDesc": true
   },
@@ -4588,7 +4669,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description We are looking for a Senior Marketing Partnerships Manager to join our Global Marketing team. In this senior-level role, you will coordinate the delivery of strategic marketing partnerships and co-marketing initiatives with global brands, entertainment IPs, gaming companies, and other strategic partners. Working closely with Business…",
     "hasDesc": true
   },
@@ -4619,7 +4700,7 @@ window.JOBS = [
       "Substance",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description Join CD PROJEKT RED as an Expert Environment Artist and play a pivotal role in the development of Cyberpunk 2. You will craft the future of atmospheric storytelling and serve as a key architect through world building. We are looking for a highly experienced artist who thrives on collaboration and teamwork. You will own the skyline to the…",
     "hasDesc": true
   },
@@ -4644,7 +4725,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a QA Lead to join the Cyberpunk 2 team in our Boston Hub. In this role, you will manage a gameplay QA team within the project, adapting the project QA strategy into clear team plans, priorities and measurable outcomes. You will be responsible for developing a high-performing QA team, ensuring reliable…",
     "hasDesc": true
   },
@@ -4672,7 +4753,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Gameplay Designer to work on Cyberpunk 2, the follow-up to Cyberpunk 2077 and the next major video game in the Cyberpunk franchise. As a Senior Gameplay Designer you'll be tasked to design, implement, and iterate on features, mechanics, and core gameplay systems that fulfill the game’s high-level design vision. We are…",
     "hasDesc": true
   },
@@ -4699,7 +4780,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. As a driven team of talented professionals from all around the globe, we want to earn our place as one of the world’s top video-game developers, push narrative boundaries, and build unforgettable stories that set and redefine the standards for the genre. Job Description CD PROJEKT RED is looking for a Senior Lighting Artist to join our Boston hub and the team working on Cyberpunk 2, the next mainline Cyberpunk 2077 game. You will report to and work closely with our Lead Lighting Artist, and the cinematic and environment teams to craft unified compositions, visual…",
     "hasDesc": true
   },
@@ -4727,7 +4808,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Gameplay Programmer to join our team to work on Cyberpunk 2, the follow-up to Cyberpunk 2077. In this role, you will help the team develop believable worlds by creating systems and features for vehicles. This role will be responsible for vehicle pathfinding and AI, managing vehicle physics and drive models, and integrating…",
     "hasDesc": true
   },
@@ -4758,7 +4839,7 @@ window.JOBS = [
       "Blender",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior 2D Motion Designer to join our Motion Design & 3D team in Warsaw. In this role, you will help shape the motion design language across our trailers, promotional videos, and various marketing assets for our games and franchises. Working alongside our Team Lead, Motion Designers, Graphic Designers, and Video Editors, you’ll…",
     "hasDesc": true
   },
@@ -4786,7 +4867,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Tech QA Lead to join The Witcher 4. In this role, you will manage a Technical QA team within the project, adapting the project QA strategy into clear team plans, priorities and measurable outcomes. You will be responsible for developing a high-performing Tech QA team, ensuring reliable milestone…",
     "hasDesc": true
   },
@@ -4810,7 +4891,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Localization QA Lead to lead and develop our Localization QA capability within Shared Development. This is a central role supporting multiple projects at different stages of development, from early production through release and live updates. You will help projects deliver high-quality localized experiences by setting clear LQA…",
     "hasDesc": true
   },
@@ -4841,7 +4922,7 @@ window.JOBS = [
       "TypeScript",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description Join CD PROJEKT RED and help shape the future of QA Engineering across our projects and Shared Development Services initiatives. We’re looking for a Senior QA Engineer to help build and scale technical quality solutions, automation frameworks and testing infrastructure used across multiple Unreal Engine projects. You will be part of the…",
     "hasDesc": true
   },
@@ -4872,7 +4953,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is seeking a highly skilled and motivated Tech QA Analyst to join our Publishing team in Warsaw. Publishing QA is a team working across various projects, and had successfully supported releases of projects like Cyberpunk 2077 on Switch 2, ongoing Cyberpunk 2077 patches and The Witcher 3 REDkit. This role is crucial for…",
     "hasDesc": true
   },
@@ -4897,7 +4978,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Shared Tech QA Lead to lead and develop our Shared Tech QA team within Shared Development. This is a central role supporting technologies used across multiple projects, including shared engine systems, internal tools, development pipelines, and cross-project features. You will establish effective testing approaches, develop the…",
     "hasDesc": true
   },
@@ -4923,7 +5004,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Art QA Lead to join the Cyberpunk 2 team in our Warsaw headquarters. In this role, you will manage a QA team supporting Art development, adapting the project QA strategy into clear team plans, priorities, and measurable quality outcomes. You will be responsible for developing a high-performing QA team…",
     "hasDesc": true
   },
@@ -4950,7 +5031,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description At CD PROJEKT RED, we use data to help teams across the Studio make better decisions. We're looking for a Senior Power BI Developer who knows how to build more than just dashboards. Someone who understands data, enjoys solving complex problems, and can design BI solutions that are reliable, efficient, and easy to maintain. You'll work with Power BI and…",
     "hasDesc": true
   },
@@ -4977,7 +5058,7 @@ window.JOBS = [
       "Unreal",
       "Wwise"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for an Audio QA Lead to lead and develop our Audio QA capability within Shared Development. This is a central role supporting multiple projects at different stages of development, from early production through release and live updates. You will help projects deliver audio experiences that meet both technical requirements and creative…",
     "hasDesc": true
   },
@@ -5001,7 +5082,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description We're looking for a Brand Art Director to define and evolve the art direction for The Witcher marketing, branding, and communication initiatives. In this role, you'll be responsible for ensuring the visual consistency, creative excellence, and artistic quality of assets developed across Integrated Marketing Communications. Working…",
     "hasDesc": true
   },
@@ -5026,7 +5107,7 @@ window.JOBS = [
     "payMin": 99000,
     "payMax": 163000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior Environment Concept Artist to join our office in Boston and help us develop Cyberpunk 2 - the follow-up to Cyberpunk 2077 and the next major video game in the Cyberpunk franchise. As a Senior Environment Concept Artist, you’ll be a part of a team of talented artists, working in close collaboration with Art Directors to help…",
     "hasDesc": true
   },
@@ -5056,7 +5137,7 @@ window.JOBS = [
       "Substance",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description To create revolutionary, story-driven RPGs which go straight to the hearts of gamers — this is our mission. Want to dive deeper into our company’s culture? Explore our social media and check out our YouTube channel and Beyond the Game Blog where we share behind-the-scenes insights and stories direct from our team members! Job Description CD PROJEKT RED is looking for a Senior 3D Motion Designer to join our Motion Design & 3D team in Warsaw. In this role, you will help shape the motion design language across our trailers, promotional videos, and various marketing assets for our games and franchises. Working alongside our Team Lead, Motion Designers, Graphic Designers, and…",
     "hasDesc": true
   },
@@ -5084,7 +5165,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5112,7 +5193,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5138,7 +5219,7 @@ window.JOBS = [
     "payMax": 225810,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5167,7 +5248,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5195,7 +5276,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5223,7 +5304,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5251,7 +5332,7 @@ window.JOBS = [
     "stack": [
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5281,7 +5362,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5304,7 +5385,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5333,7 +5414,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5361,7 +5442,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5386,7 +5467,7 @@ window.JOBS = [
     "payMin": 268940,
     "payMax": 329280,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5413,7 +5494,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5441,7 +5522,7 @@ window.JOBS = [
       "Python",
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. Discord's Enterprise Technology org is building a software engineering discipline from the ground up, and this is one of its first engineering hires. The Enterprise Platform team is brand new. You will not be inheriting a mature system or a long backlog: you will own core domains of the platform that turns the internal systems…",
     "hasDesc": true
   },
@@ -5468,7 +5549,7 @@ window.JOBS = [
       "Java",
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role We're looking for a Software Engineer to join…",
     "hasDesc": true
   },
@@ -5498,8 +5579,89 @@ window.JOBS = [
       "Houdini",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Job Overview Wargaming Kyiv is looking for an experienced VFX Artist to work on the legendary project World of Tanks. Our team is focused on becoming a reference point for art and technology in game real-time visual effects creation. This position provides a wide range of opportunities for skill development, artistic and career growth. What will you do? • Design and implement high-quality visual effects (e.g., snow, rain, fire, smoke, explosions, and other environmental effects) to support story, art direction, and gameplay. • Handle technical setup, integration, optimization, and troubleshooting of effects in our internal real-time engine. • Manage VFX performance (particle and overdraw…",
+    "hasDesc": true
+  },
+  {
+    "id": "lv-xsolla-1088ba62-a43d-4bf5-bb2a-ed3946047eba",
+    "title": "Application Security Engineer (Mid-level / Senior)",
+    "company": "Xsolla",
+    "locations": [
+      "Montreal"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.lever.co/xsolla/1088ba62-a43d-4bf5-bb2a-ed3946047eba",
+    "source": "lever",
+    "site": "xsolla.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Python",
+      "JavaScript",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-25",
+    "descShort": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
+    "hasDesc": true
+  },
+  {
+    "id": "lv-xsolla-aae7e509-575c-4c60-a216-c7a30f997871",
+    "title": "Detection Engineer (Mid-level / Senior)",
+    "company": "Xsolla",
+    "locations": [
+      "Montreal"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.lever.co/xsolla/aae7e509-575c-4c60-a216-c7a30f997871",
+    "source": "lever",
+    "site": "xsolla.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Python",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-25",
+    "descShort": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
+    "hasDesc": true
+  },
+  {
+    "id": "lv-xsolla-24e21ad5-573d-4ae0-9356-950ce61d0bc7",
+    "title": "DevSecOps Engineer (Mid-level / Senior)",
+    "company": "Xsolla",
+    "locations": [
+      "Montreal"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": null,
+    "posted": "2026-12-16",
+    "url": "https://jobs.lever.co/xsolla/24e21ad5-573d-4ae0-9356-950ce61d0bc7",
+    "source": "lever",
+    "site": "xsolla.com",
+    "industry": "gamedev",
+    "role": "Программирование",
+    "grade": "Senior",
+    "spec": null,
+    "stack": [
+      "Python",
+      "JavaScript",
+      "Docker",
+      "Kubernetes"
+    ],
+    "seen": "2026-12-25",
+    "descShort": "About Us Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
   {
@@ -5523,7 +5685,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "/",
     "hasDesc": true
   },
@@ -5546,7 +5708,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Introduction: At Huuuge Games we make top grossing mobile games that bring people together through fun and social mobile gaming. Join our Product team as Product Director and own what we build and why. Reporting to the VP of Product, you will lead 4 Senior Product Managers and a Senior Product Designer across feature development, player onboarding and retention, and DTC, turning strategic priorities into a roadmap that keeps millions of players coming back every day. This is a hands-on leadership role: you will stay close to your squads, coach through the work and help the team make sound decisions as they happen. Become a part of an exciting adventure bringing fun & truly social experience…",
     "hasDesc": true
   },
@@ -5571,7 +5733,7 @@ window.JOBS = [
     "stack": [
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences. As a Lead Producer at Lightkeeper, you will join a world-class development team to help shape the execution strategy and delivery of major cross-discipline features and pipelines. In your role, you will collaborate closely across disciplines to craft actionable production plans, alignment across teams, and predictable milestone execution that elevate our studio velocity and creative ambitions, ultimately bringing to life the…",
     "hasDesc": true
   },
@@ -5594,7 +5756,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class experiences…",
     "hasDesc": true
   },
@@ -5619,7 +5781,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHO WE ARE At 31st Union, we’re building the next standout AAA 3rd-person PvP shooter. A bold and original new game with a renewed direction and vision – a skill-based competitive multiplayer experience crafted from the ground up that will challenge and thrill players. At this time in the industry the opportunity to make an original game at a major publisher is scarce. As a team, we continue to see strong commitment and investment from Take-Two and 2K towards making an incredible game for our players. We have studios in the San Francisco Bay Area (San Mateo) and Valencia, Spain, with some remote opportunities available for the right person and right role. We are driven by our mission to…",
     "hasDesc": true
   },
@@ -5642,7 +5804,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As Community Lead for VALORANT in Northern Europe, you will be a key connector between our players, our brand, and our product and esports teams. You will lead programmes and initiatives that deepen community engagement, strengthen creator and influencer relationships, and bring VALORANT’s biggest moments to life for players across Northern Europe. You will help grow a network of creators who can act as trusted local voices and spokespeople for VALORANT across our events, campaigns, and community moments. You will champion player perspectives, help grow healthy local community ecosystems, and create meaningful opportunities for players to connect with the game and each other. You will also…",
     "hasDesc": true
   },
@@ -5670,7 +5832,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot’s Data Engineers harness petabytes of data and state-of-the-art processing technologies to build products that elevate the player experience at massive scale. Turning this data into meaningful insights is a complex challenge, and our engineers meet it by staying deeply player-focused and collaborating across diverse teams to improve the lives of millions of players worldwide. As a Principal Data Engineer supporting Riot’s Central Product Insights, you will design, build, and maintain scalable data pipelines and models that power critical data products, including centralized player data models, and publishing activity data systems. These systems support understanding of player…",
     "hasDesc": true
@@ -5697,7 +5859,7 @@ window.JOBS = [
       "Python",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Continuously delivering content to a global audience of millions of players while also building new games affords Riot's InfoSec discipline with a mountain of exciting and complex challenges. And of course, the attention of very interesting adversary groups. That's where you come in. Riot Security Operations Engineers hold an in-depth knowledge of specific areas of expertise. We don't just focus on breaking things; we proactively support teams across Riot to develop robust security capabilities which help protect player experiences. We relish the opportunity to work with new tech stacks and product teams, each with their own unique security risk profile. At the most fundamental level, their…",
     "hasDesc": true
   },
@@ -5726,7 +5888,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -5755,7 +5917,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in a variety of broader domains. As an Engineering Manager, you’ll guide an engineering team through all the phases of the software development and operations lifecycle. You’ll also serve as a people manager, mentor, and coach for the engineers, overseeing performance management, growth opportunities, and accountability. The services that power Riot’s games help millions of players around the globe play together every day. Commerce is an initiative within Riot’s Publishing Platform, building a holistic commerce platform that aligns sustainable business growth with long-term player…",
     "hasDesc": true
   },
@@ -5783,7 +5945,7 @@ window.JOBS = [
       "ZBrush",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a creative and enthusiastic AI Art (2D) - Intern to join our Royal Lounge Casino team in Bangalore on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. The Royal Lounge Casino team is home to slots, bingo, cards, and more! Work on incredible games, including a top-10 grossing app, alongside the best in the business. What You'll Be…",
     "hasDesc": true
   },
@@ -5806,7 +5968,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a QA Manager to join the team in Bangalore on a hybrid basis! WWE Champions is our ultimate and unique RPG puzzle match game featuring WWE superstars and legends across mobile and PC platforms. WWE Champions is the most downloaded WWE game to date, with a highly engaged and passionate community. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily.…",
     "hasDesc": true
   },
@@ -5833,7 +5995,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Senior Analytics Manager (Scopely, Inc.; Culver City, CA): Work closely with Product stakeholders to build the data and analytics strategy of the business. Foster a high-performance culture, leading analysts and delivering multiple projects and priorities in a fast-paced environment. Mentor and coach both new and experienced analytics colleagues in the development of skills and sophisticated business problem resolution. Demonstrate creative ability to recommend narratives and visualizations of data that empower key stakeholders to easily interpret complex information and quickly identify key insights. Partner with Data Science, Marketing Analytics, and Player Research teams to provide…",
     "hasDesc": true
   },
@@ -5857,7 +6019,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Content Producer to join our unannounced cross-platform Strategy/MMO project in Barcelona in a hybrid basis. At Scopely, we care deeply about inspiring play, every day, both in how we work and in the experiences we create. We are a global team of game makers developing, publishing, and operating some of the most successful mobile-first and cross-platform games in the industry, connecting millions of players worldwide. We are building an ambitious new Strategy/MMO title and assembling a team of exceptional developers to help shape a long-lasting, content-rich live game. You will partner closely with Design, Narrative, Art, Tech, Product, and Live Ops to ensure…",
     "hasDesc": true
   },
@@ -5890,7 +6052,7 @@ window.JOBS = [
       "Swift",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5919,7 +6081,7 @@ window.JOBS = [
       "C#",
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -5946,7 +6108,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Team Twitch is all about community, and our…",
     "hasDesc": true
   },
@@ -5972,7 +6134,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Team Twitch is all about community, and our…",
     "hasDesc": true
   },
@@ -5999,7 +6161,7 @@ window.JOBS = [
       "Go",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role Creators are the backbone of Twitch, and they…",
     "hasDesc": true
   },
@@ -6027,7 +6189,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role At Twitch, Financial Planning & Analysis…",
     "hasDesc": true
   },
@@ -6054,7 +6216,7 @@ window.JOBS = [
     "stack": [
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Team We're a dynamic group of security engineers…",
     "hasDesc": true
   },
@@ -6081,7 +6243,7 @@ window.JOBS = [
       "TypeScript",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role The Twitch Ads team owns the systems that…",
     "hasDesc": true
   },
@@ -6111,7 +6273,7 @@ window.JOBS = [
       "TypeScript",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role Join Twitch’s Memberships team within the…",
     "hasDesc": true
   },
@@ -6136,7 +6298,7 @@ window.JOBS = [
     "stack": [
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role The Community Growth organization is driving…",
     "hasDesc": true
   },
@@ -6164,7 +6326,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role The Community Growth organization is driving…",
     "hasDesc": true
   },
@@ -6192,7 +6354,7 @@ window.JOBS = [
       "JavaScript",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role Twitch's Enterprise Platform & Technology…",
     "hasDesc": true
   },
@@ -6219,7 +6381,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role For many of our creators, streaming on Twitch…",
     "hasDesc": true
   },
@@ -6245,7 +6407,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X, and discover the projects we’re solving on our Blog. Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role This content team’s goal is to engage viewers…",
     "hasDesc": true
   },
@@ -6269,7 +6431,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Please apply to this job with your personal email address (not your University or Program account) to avoid important Twitch emails hitting your spam inbox. About Us: Launched in 2011, Twitch is a global community that comes together each day to create multiplayer entertainment: unique, live, unpredictable experiences created by the interactions of millions. We bring the joy of co-op to everything, from casual gaming to world-class esports to anime marathons, music, and art streams. Twitch also hosts TwitchCon, where we bring everyone together to celebrate, learn, and grow their personal interests and passions. We’re always live at Twitch. Stay up to date on all things Twitch on Linkedin, X…",
     "hasDesc": true
   },
@@ -6293,7 +6455,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Please apply to this job with your personal email address (not your University or Program account) to avoid important Twitch emails hitting your spam inbox. About Us: Launched in 2011, Twitch is a global community that comes together each day to create multiplayer entertainment: unique, live, unpredictable experiences created by the interactions of millions. We bring the joy of co-op to everything, from casual gaming to world-class esports to anime marathons, music, and art streams. Twitch also hosts TwitchCon, where we bring everyone together to celebrate, learn, and grow their personal interests and passions. We’re always live at Twitch. Stay up to date on all things Twitch on Linkedin, X…",
     "hasDesc": true
   },
@@ -6321,7 +6483,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Animoca Brands Animoca Brands Corporation Limited (ACN: 122 921 813) is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It has received broad industry and market recognition including Fortune Crypto 40, Top 50 Blockchain Game Companies 2025, Financial Times’ High Growth Companies Asia-Pacific, and Deloitte Tech Fast. Animoca Brands is recognized for building platforms such as Moca Network, Minds by Animoca Brands, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing services to help Web3 companies launch and grow; and investing in frontier…",
     "hasDesc": true
   },
@@ -6346,7 +6508,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Animoca Brands Animoca Brands Corporation Limited (ACN: 122 921 813) is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It has received broad industry and market recognition including Fortune Crypto 40, Top 50 Blockchain Game Companies 2025, Financial Times’ High Growth Companies Asia-Pacific, and Deloitte Tech Fast. Animoca Brands is recognized for building platforms such as Moca Network, Minds by Animoca Brands, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing services to help Web3 companies launch and grow; and investing in frontier…",
     "hasDesc": true
   },
@@ -6374,7 +6536,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Animoca Brands Animoca Brands Corporation Limited (ACN: 122 921 813) is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It has received broad industry and market recognition including Fortune Crypto 40, Top 50 Blockchain Game Companies 2025, Financial Times’ High Growth Companies Asia-Pacific, and Deloitte Tech Fast. Animoca Brands is recognized for building platforms such as Moca Network, Minds by Animoca Brands, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing services to help Web3 companies launch and grow; and investing in frontier…",
     "hasDesc": true
   },
@@ -6402,7 +6564,7 @@ window.JOBS = [
       "Kotlin",
       "Swift"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Company： As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build a more…",
     "hasDesc": true
   },
@@ -6428,7 +6590,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WE ARE GAME MAKERS Who We Are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. Who we are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We…",
     "hasDesc": true
   },
@@ -6454,7 +6616,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -6479,7 +6641,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This role will be on-site in Warsaw. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this…",
     "hasDesc": true
   },
@@ -6502,7 +6664,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -6525,7 +6687,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -6549,7 +6711,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Technical Product Managers combine deep technical knowledge with product leadership to deliver key Riot Games products and experiences that make it better to be a player. Technical Product Managers drive strategic vision across Riot's products and technologies. By leading multidisciplinary teams, they solve complex technical and user-experience challenges to deliver impactful solutions. As a Principal Technical Product Manager on the Commerce (Store) team, you will own and operate large-scale, distributed services that support millions of Riot players worldwide, enabling them to purchase digital goods such as champions and cosmetics within their favorite games. Working closely with game…",
     "hasDesc": true
   },
@@ -6573,7 +6735,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Game Designer, you will design, tweak, and optimize the player experience. Your analytical skills, player insight, and creativity aid in crafting in- and out-of-game experiences that engage and surprise players. You will collaborate with interdisciplinary teams and work with every tool at hand to innovate and iterate player-focused designs that'll delight millions around the world. VALORANT is Riot’s take on a character-based tactical shooter (for more info on VALORANT click here!). As a Senior Game Designer working on the VALORANT Agents team you will design and deliver world-class agents that continue to surprise and delight players. You will deeply understand the tactical loop and…",
     "hasDesc": true
   },
@@ -6597,7 +6759,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Senior Game Designer, you will design, tweak, and optimize the player experience. Your analytical skills, player insight, and creativity aid in crafting in- and out-of-game experiences that engage and surprise players. You will collaborate with interdisciplinary teams and work with every tool at hand to innovate and iterate player-focused designs that'll delight millions around the world. VALORANT is Riot’s take on a character-based tactical shooter (for more info on VALORANT click here!). As a Senior Game Designer on the Competitive Systems team, you’ll design and deliver world-class competitive and ranked systems that celebrate mastery, fairness, and player growth. You’ll develop a…",
     "hasDesc": true
   },
@@ -6620,7 +6782,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -6643,7 +6805,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "As Technical Producers at Riot, we lead passionate technical teams to create products and experiences that achieve maximum developer, operator, and player value. We guide development, clear blockers, and push projects across the finish line while ensuring our teams are sustainable and foster a collaborative environment. As a Senior Technical Producer on the Developer Connections team, you will lead production for a complex technical product, service area, or operational surface that spans more than one team. You will partner with Engineering Managers, Technical Leads, and product partners to shape technical product direction, own the execution system that makes delivery predictable, and set…",
     "hasDesc": true
@@ -6667,7 +6829,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -6693,7 +6855,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Product Analyst to join the Tiki Solitaire TriPeaks team, working remotely from Canada. At Scopely, we care deeply about what we do and want to inspire play every day. We are a global team of game lovers developing, publishing, and innovating in mobile games, connecting millions of players around the world. Tiki Solitaire TriPeaks is a top-grossing solitaire game with a passionate player community and a close-knit team. We embrace and respect one another as individuals and equals, building a culture where people can contribute, challenge ideas, and grow together. What You Will Do As a Senior Product Analyst dedicated to Tiki Solitaire TriPeaks, you will help…",
     "hasDesc": true
   },
@@ -6718,7 +6880,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Rockstar Games, we create world-class entertainment experiences. Become part of a team working on some of the most rewarding, large-scale creative projects to be found in any entertainment medium - all within an inclusive, highly-motivated environment where you can learn and collaborate with some of the most talented people in the industry. Rockstar is on the lookout for a passionate Senior Security Vulnerability Engineer to own the health, reliability, and performance of the tooling that drives our vulnerability management program. This is a hands-on platform engineering role focused on keeping vulnerability scanning, asset inventory, and reporting systems running reliably and producing…",
     "hasDesc": true
   },
@@ -6743,7 +6905,7 @@ window.JOBS = [
     "payMin": 80000,
     "payMax": 110000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT THE POSITION Digital Extremes is seeking a strategic and highly collaborative Product Marketing Manager (Strategist) to help drive the global campaign strategies for Warframe and Soulframe. Working hand-in-hand with the Marketing Director, you will act as a master craftsman of strategic frameworks, messaging and consumer positioning to shape the campaign visions that map directly to our business goals. You will bring leadership experience to elevate the Product Marketing team's strategic capabilities, inspiring PMMs and setting the benchmark for future campaigns. This role requires an agile strategic lead who balances high-level positioning with hands-on campaign execution, remaining…",
     "hasDesc": true
   },
@@ -6774,39 +6936,7 @@ window.JOBS = [
       "Python",
       "Houdini"
     ],
-    "seen": "2026-12-24",
-    "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
-    "hasDesc": true
-  },
-  {
-    "id": "lv-skybox-labs-13f848ab-d0c6-4428-a93f-708eae95fcd3",
-    "title": "Senior Technical Artist (Generalist)",
-    "company": "Skybox Labs",
-    "locations": [
-      "Burnaby, British Columbia"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 102 000 – 142 000",
-    "posted": "2026-12-15",
-    "url": "https://jobs.lever.co/skyboxlabs/13f848ab-d0c6-4428-a93f-708eae95fcd3",
-    "source": "lever",
-    "site": "skyboxlabs.com",
-    "industry": "gamedev",
-    "role": "Технический художник",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 102000,
-    "payMax": 142000,
-    "permit": true,
-    "stack": [
-      "C++",
-      "Python",
-      "Maya",
-      "Blender",
-      "Houdini"
-    ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -6838,7 +6968,7 @@ window.JOBS = [
       "Maya",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -6869,7 +6999,7 @@ window.JOBS = [
       "TypeScript",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -6895,7 +7025,7 @@ window.JOBS = [
     "payMax": 153120,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -6925,7 +7055,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -6953,7 +7083,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -6981,7 +7111,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7007,7 +7137,7 @@ window.JOBS = [
     "payMax": 242220,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7033,7 +7163,7 @@ window.JOBS = [
     "payMax": 467130,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7059,7 +7189,7 @@ window.JOBS = [
     "payMax": 536020,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7084,7 +7214,7 @@ window.JOBS = [
     "payMin": 407410,
     "payMax": 467130,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7112,7 +7242,7 @@ window.JOBS = [
       "C#",
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7139,7 +7269,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7164,7 +7294,7 @@ window.JOBS = [
     "payMin": 301160,
     "payMax": 351940,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7194,7 +7324,7 @@ window.JOBS = [
       "C++",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7220,7 +7350,7 @@ window.JOBS = [
     "payMax": 351940,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7249,7 +7379,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7277,7 +7407,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7305,7 +7435,7 @@ window.JOBS = [
     "stack": [
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7334,7 +7464,7 @@ window.JOBS = [
       "C++",
       "Go"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7360,7 +7490,7 @@ window.JOBS = [
     "payMax": 327300,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7389,7 +7519,7 @@ window.JOBS = [
       "Python",
       "Go"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7419,7 +7549,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7449,7 +7579,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7474,7 +7604,7 @@ window.JOBS = [
     "payMin": 301160,
     "payMax": 351940,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7502,7 +7632,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7531,7 +7661,7 @@ window.JOBS = [
       "C++",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7560,7 +7690,7 @@ window.JOBS = [
       "C++",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7591,7 +7721,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7619,7 +7749,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7648,7 +7778,7 @@ window.JOBS = [
       "C#",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7679,7 +7809,7 @@ window.JOBS = [
       "Java",
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7704,7 +7834,7 @@ window.JOBS = [
     "payMin": 301160,
     "payMax": 351940,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7730,7 +7860,7 @@ window.JOBS = [
     "payMax": 351940,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7756,7 +7886,7 @@ window.JOBS = [
     "payMax": 351940,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7785,7 +7915,7 @@ window.JOBS = [
       "C++",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7814,7 +7944,7 @@ window.JOBS = [
       "C++",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7842,7 +7972,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7870,7 +8000,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7896,7 +8026,7 @@ window.JOBS = [
     "payMax": 249390,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7925,7 +8055,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7955,7 +8085,7 @@ window.JOBS = [
       "Go",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -7985,7 +8115,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8014,7 +8144,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8043,7 +8173,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8071,7 +8201,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8102,7 +8232,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8130,7 +8260,7 @@ window.JOBS = [
     "stack": [
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8158,7 +8288,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8188,7 +8318,7 @@ window.JOBS = [
       "Java",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8216,7 +8346,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8244,7 +8374,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8267,7 +8397,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8295,7 +8425,37 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
+    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
+    "hasDesc": true
+  },
+  {
+    "id": "gh-roblox-7540219",
+    "title": "Senior Software Engineer, Avatar Animation",
+    "company": "Roblox",
+    "locations": [
+      "San Mateo, United States",
+      "Vancouver, Canada"
+    ],
+    "remote": false,
+    "rkind": null,
+    "salary": "$ 248 160 – 301 160",
+    "posted": "2026-12-15",
+    "url": "https://careers.roblox.com/jobs/7540219?gh_jid=7540219",
+    "site": "roblox.com",
+    "source": "greenhouse",
+    "industry": "gamedev",
+    "role": "Анимация",
+    "grade": "Senior",
+    "spec": null,
+    "payMin": 248160,
+    "payMax": 301160,
+    "permit": true,
+    "stack": [
+      "C++",
+      "Lua"
+    ],
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8326,7 +8486,7 @@ window.JOBS = [
       "Go",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8359,7 +8519,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8388,7 +8548,7 @@ window.JOBS = [
       "C++",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8417,7 +8577,7 @@ window.JOBS = [
       "C++",
       "Lua"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8446,7 +8606,7 @@ window.JOBS = [
       "C++",
       "Swift"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8474,7 +8634,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8500,37 +8660,7 @@ window.JOBS = [
     "payMax": 301160,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
-    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-roblox-8042578",
-    "title": "Senior Software Engineer, Data Infrastructure Compute",
-    "company": "Roblox",
-    "locations": [
-      "San Mateo, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 248 160 – 301 160",
-    "posted": "2026-12-15",
-    "url": "https://careers.roblox.com/jobs/8042578?gh_jid=8042578",
-    "site": "roblox.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": "DevOps",
-    "payMin": 248160,
-    "payMax": 301160,
-    "stack": [
-      "Python",
-      "Java",
-      "AWS",
-      "Kubernetes"
-    ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8560,7 +8690,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8588,7 +8718,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8616,7 +8746,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8648,7 +8778,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8676,7 +8806,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8704,7 +8834,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8733,7 +8863,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8761,7 +8891,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8792,7 +8922,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8820,7 +8950,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8851,7 +8981,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8881,7 +9011,7 @@ window.JOBS = [
       "Java",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8909,36 +9039,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
-    "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
-    "hasDesc": true
-  },
-  {
-    "id": "gh-roblox-7309267",
-    "title": "Senior Software Engineer, Platform",
-    "company": "Roblox",
-    "locations": [
-      "San Mateo, United States"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "$ 248 160 – 301 160",
-    "posted": "2026-12-15",
-    "url": "https://careers.roblox.com/jobs/7309267?gh_jid=7309267",
-    "site": "roblox.com",
-    "source": "greenhouse",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Senior",
-    "spec": null,
-    "payMin": 248160,
-    "payMax": 301160,
-    "permit": true,
-    "stack": [
-      "C++",
-      "C#"
-    ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at…",
     "hasDesc": true
   },
@@ -8966,7 +9067,7 @@ window.JOBS = [
       "Python",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We are seeking a QA Automation Engineer to join Discord’s Business Systems team. In this role, you will own automated test suite development and maintenance across Oracle ERP Cloud (Fusion) and Salesforce, with a focus on Tosca-based regression and progression testing. You will embed automated testing into CI/CD pipelines and…",
     "hasDesc": true
   },
@@ -8994,7 +9095,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -9020,7 +9121,7 @@ window.JOBS = [
       "Unreal",
       "Wwise"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Due to the holiday break, our response time may be a bit longer than usual and we will most likely not return with any further information until January. We are looking for a Senior Sound Designer who will make all the bzzz, drrrr, grrrr, and other sounds that we actually don’t know how to put into words. You’ll work closely with the rest of the Audio Team to figure out how our games should sound and feel – from early experiments to final implementation in the engine. If you get excited about testing unconventional ideas and seeing your work directly shape the projects, you’ll feel right at home here. This position requires working in a hybrid model in our Warsaw office. What will you be…",
     "hasDesc": true
   },
@@ -9047,7 +9148,7 @@ window.JOBS = [
       "Blender",
       "ZBrush"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WE ARE GAME MAKERS Who We Are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. As an Expert Concept Artist at 31st Union, you will be a key contributor to the development and evolution of our project’s environment direction. You are an exceptional conceptual designer and visual…",
     "hasDesc": true
   },
@@ -9073,7 +9174,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHO WE ARE At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -9104,7 +9205,7 @@ window.JOBS = [
       "Substance",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences. As a Lead Level Artist at Lightkeeper, you will join a world-class development team to help shape compelling, stylized, high-quality level art and immersive world-building. In your role, you will collaborate closely across disciplines to craft believable, cohesive environments and modular architectural systems that elevate our world-building and visual storytelling, ultimately bringing to life the richly imagined, unforgettable…",
     "hasDesc": true
   },
@@ -9130,7 +9231,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences. As a Lead Lighting Artist at Lightkeeper, you will join a world-class development team to help shape our visual narrative and atmosphere. In your role, you will collaborate closely across disciplines to craft visually stunning, dynamic lighting that elevates our world-class real-time environments and cinematics, ultimately bringing to life the richly imagined, unforgettable world of BioShock Memento Mori to our players. What…",
     "hasDesc": true
   },
@@ -9158,7 +9259,7 @@ window.JOBS = [
       "Photoshop",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences. As a Lead UI Artist at Lightkeeper, you will join a world-class development team to help shape our project's user interface, HUD elements, and overall visual identity. In your role, you will collaborate closely across disciplines to craft high-fidelity UI elements and 2D artwork that elevate our immersive user experience and seamless visual consistency, ultimately bringing to life the richly imagined, unforgettable world of…",
     "hasDesc": true
   },
@@ -9186,7 +9287,7 @@ window.JOBS = [
       "Houdini",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Lightkeeper, we are proud stewards of the iconic BioShock franchise. Rooted in the legacy of the titles that came before us, our mission is to protect what made those worlds unforgettable while boldly carrying the torch forward into novel, immersive experiences. As a Senior Rendering Engineer at Lightkeeper, you will join a world-class development team to help shape Unreal Engine 5 rendering systems and visual fidelity. In your role, you will collaborate closely across disciplines to craft core shaders, rendering technologies, and performance optimizations that elevate our artistic vision and visual immersion, ultimately bringing to life the richly imagined, unforgettable world of…",
     "hasDesc": true
   },
@@ -9214,7 +9315,7 @@ window.JOBS = [
       "Blender",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WE ARE GAMEMAKERS Who we are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. What we need: A passionate and talented Senior Lighting Artist possessing solid artistic skills, including a thorough understanding of color theory, composition, lighting, shadows and exposure system. You…",
     "hasDesc": true
   },
@@ -9237,7 +9338,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 1000 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publishers worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team is a transversal entity aiming to maximize and deliver the potential of any mobile product by leveraging performance marketing. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn…",
     "hasDesc": true
   },
@@ -9271,7 +9372,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This position is fully remote as long as you can work within CET ±5h CET. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching…",
     "hasDesc": true
@@ -9295,7 +9396,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games’ Film/TV Animation Studio is building a partner-powered franchise studio focused on bespoke longform content. Our studio model is focused on scaling creative judgment, production stewardship, partner governance, and ecosystem leverage through a disciplined slate and trusted external partners. The Director of Production will own the production operations for Riot’s Film/TV Animation Studio. This role will help translate creative ambition into executable production plans, including a production partner strategy and ensuring Riot’s studio can scale ambition without scaling chaos. This role will report into the Global Head of Operations of the Animation Studio and partner closely…",
     "hasDesc": true
   },
@@ -9318,7 +9419,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Game Product Managers at Riot lead passionate teams to create and evolve experiences for our players. We seek to deeply understand our product's audience and drive strategy to create value for players and for Riot. As a Senior Game Product Manager, Gameplay on Teamfight Tactics, you will help shape the future of TFT's gameplay experiences, with a primary focus on Sets: the evolving worlds, mechanics, systems, and content that are at the heart of TFT. You will also help identify opportunities to create compelling new gameplay experiences that support and expand the effectiveness of sets. With TFT having established itself over seven years as a globally successful game, we are looking for…",
     "hasDesc": true
   },
@@ -9344,7 +9445,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the chance to work in many broader domains. As the Senior Engineering Manager, you'll be tasked with building the long-term success for your organization by helping define the product vision, mentoring and growing talent, and being accountable for delivering results. As a Senior Engineering Manager on the Graphics team, you’ll own the vision and staffing strategy for the core rendering engine features and tools that power League of Legends. Reporting to an Engineering Director, you’ll lead a team of one of the most seasoned engineering teams in League of Legends that build and evolve the technology that artists…",
     "hasDesc": true
   },
@@ -9373,7 +9474,7 @@ window.JOBS = [
       "Unreal",
       "Godot"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Get excited to join Scopely’s AI-native incubation team, which is focused on discovering the next generation of mobile games. This role can be remote in the US or hybrid in Culver City, LA. Rather than spending years developing a single title, we believe one of the most effective ways to find great games is to rapidly transform ideas into playable experiences, launch them to real players, and learn from live market feedback. We’re pioneering a new approach to game creation—one in which AI enables creators to work across traditional discipline boundaries, take greater ownership of ideas from concept through launch, and bring more great games to players. What You’ll Do If you’re a producer…",
     "hasDesc": true
   },
@@ -9401,7 +9502,7 @@ window.JOBS = [
       "C++",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Game Client Engineer to join our Star Trek Fleet Command team in Barcelona on a Hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. Star Trek Fleet Command's ongoing success goes from strength to strength. Our in-house developed multi-platform 4X MMO was launched in 2018 and continues to evolve, being consistently one of the…",
     "hasDesc": true
   },
@@ -9424,7 +9525,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Live-Ops QA Tester to join our WWE Champions team in the United States on a remote basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. WWE Champions is our ultimate and unique RPG puzzle match game featuring WWE superstars and legends across mobile and PC platforms. WWE Champions is the most downloaded WWE game to date, with a highly…",
     "hasDesc": true
   },
@@ -9451,7 +9552,7 @@ window.JOBS = [
       "Photoshop",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! At Socialpoint, we are…",
     "hasDesc": true
   },
@@ -9478,7 +9579,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! Position Overview We are…",
     "hasDesc": true
   },
@@ -9505,7 +9606,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a leading mobile games developer, Jam City is looking to “level up” our talent for our talent team in Toronto. We’re on the hunt for innovators who consider themselves dynamic, collaborative and thrive in a fast-paced environment. PERKS & BENEFITS Unlimited Vacation* Employer Paid Benefits* Additional Flex Healthcare Spending* Parental leave and Kin care* RRSP Matching* *Only applies to full-time positions. We are looking for a passionate, data-driven Senior Product Manager to join our Jam City Toronto studio on the Bingo Pop team! In this role, you will lead the strategic vision, feature development, and economic health for one of our flagship titles. You will blend corporate rigor…",
     "hasDesc": true
   },
@@ -9531,7 +9632,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Homa, we’re building games for billions of people to play, love, and come back to for years. We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we’ve launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world’s top 50 grossing games. And we’re just getting started. AI is at the heart of how we…",
     "hasDesc": true
   },
@@ -9557,7 +9658,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Homa, we’re building games for billions of people to play, love, and come back to for years. We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we’ve launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world’s top 50 grossing games. And we’re just getting started. AI is at the heart of how we…",
     "hasDesc": true
   },
@@ -9580,7 +9681,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Homa, we’re building games for billions of people to play, love, and come back to for years. We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we’ve launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world’s top 50 grossing games. And we’re just getting started. AI is at the heart of how we…",
     "hasDesc": true
@@ -9604,7 +9705,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Homa, we’re building games for billions of people to play, love, and come back to for years. We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we’ve launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world’s top 50 grossing games. And we’re just getting started. AI is at the heart of how we…",
     "hasDesc": true
   },
@@ -9628,7 +9729,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Chez Kabam, nous relevons constamment la barre de l'excellence dans le domaine des jeux mobiles gratuits. Nous embauchons pour la passion et la diversité, afin de triompher grâce à nos compétences collectives. Nos équipes sont composées d'une fusion de personnalités et d'intérêts unis par une nature collaborative, une culture axée sur le plaisir, et une volonté de tout mettre en œuvre pour créer d'excellents jeux. Et c'est là que vous intervenez... Nous sommes à la recherche d'un·e Concepteur·trice d'économie principal·e pour rejoindre notre équipe de Montréal sur une base contractuelle. Il s'agit d'un contrat d'une durée d'un an. Vous concevrez, modéliserez et ajusterez les économies de…",
     "hasDesc": true
   },
@@ -9651,7 +9752,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in... We are looking for a Senior Economy Designer to join our Montreal team on a contract basis. This is a one-year contract. You will design, model and tune the free-to-play economies of our games, working alongside Product, Live Operations, Data Science and Engineering. You will use telemetry, KPIs and A/B testing to make…",
     "hasDesc": true
   },
@@ -9680,7 +9781,7 @@ window.JOBS = [
       "Unreal",
       "Godot"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We’re looking for a Staff Developer Advocate to help game studios and publishers connect their games with players through Discord’s developer services. This includes our advertising solution, called Quests. You’ll bridge game development and advertising by helping technical teams understand our products, implement integrations…",
     "hasDesc": true
   },
@@ -9705,7 +9806,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About NetEase Games: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build…",
     "hasDesc": true
@@ -9730,7 +9831,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About NetEaseGames: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China andglobally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming intoa meaningful vehicle to build a…",
     "hasDesc": true
@@ -9760,7 +9861,7 @@ window.JOBS = [
       "Unreal",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About NetEase Games: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build…",
     "hasDesc": true
@@ -9785,7 +9886,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Job Description • Responsible for the technical R&D and quality breakthroughs of the runtime animation system for the dual-perspective shooting game, systematically improving character movement, aiming, weapon handling, combat states, and the overall shooting experience. • Personally design, validate, and implement core solutions for aiming and weapon handling experience, procedural animation, animation graphs, and state orchestration. Identify and resolve animation quality issues across assets, engine, gameplay, and runtime from both first-person and third-person perspectives. • Hold decision-making authority for the project’s animation technical approach. Establish animation technical…",
     "hasDesc": true
   },
@@ -9809,7 +9910,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About NetEase Games: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicleto build a…",
     "hasDesc": true
@@ -9836,7 +9937,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Company: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build a more…",
     "hasDesc": true
   },
@@ -9859,7 +9960,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About NetEase Games: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build…",
     "hasDesc": true
@@ -9884,7 +9985,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About NetEase Games: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build…",
     "hasDesc": true
   },
@@ -9907,7 +10008,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About the Role We are looking for a Game Community Operations Executive to expand and manage our overseas gaming community channels. You will identify and partner with community owners and core player organisers across major platforms, design collaboration models that drive user growth, GMV and ROI, and build a scalable community resource base. Key Responsibilities - Expand and operate overseas game communities and community channels; continuously source new partnership resources to drive user growth, GMV and ROI. - Identify and build relationships with community owners, admins, and core player organisers across Discord, Reddit, Facebook Groups, Telegram, and game forums. - Design and…",
     "hasDesc": true
   },
@@ -9934,7 +10035,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About the Role We are looking for a Senior or Lead Gameplay Animator with strong AAA FPS experience to help shape responsive, compelling character movement and moment-to-moment gameplay. With a focus on Character, Controls, and Camera (3C), you will combine animation craft with practical implementation skills to develop features from early prototypes through final in-game polish. Working closely with gameplay designers, programmers, and technical animators, you will help ensure that character animation, player input, and camera behavior work together to deliver a cohesive player experience. This is a hands-on role with meaningful ownership of gameplay animation features and opportunities to…",
     "hasDesc": true
   },
@@ -9960,7 +10061,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Company： As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build a more…",
     "hasDesc": true
   },
@@ -9983,7 +10084,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Company: As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build a more…",
     "hasDesc": true
   },
@@ -10006,7 +10107,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Company： As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build a more…",
     "hasDesc": true
   },
@@ -10029,7 +10130,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Company： As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build a more…",
     "hasDesc": true
   },
@@ -10052,7 +10153,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Company： As a leading internet technology company based in China, NetEase, Inc. (NASDAQ: NTES and HKEX:9999, “NetEase”) provides premium online services centered around content creation. With extensive offerings across its expanding gaming ecosystem, the Company develops and operates some of China’s most popular and longest-running mobile and PC games. Powered by industry-leading in-house R&D capabilities in China and globally, NetEase creates superior gaming experiences, inspires players, and passionately delivers value for its thriving community worldwide. By infusing play with culture and education with technology, NetEase transforms gaming into a meaningful vehicle to build a more…",
     "hasDesc": true
   },
@@ -10078,7 +10179,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Key Responsibilities • Lead the spatial design of urban environments, including street and district layouts, landmark placement, visual guidance, and multi-layered spaces across street level, building interiors, and underground areas. • Design engaging and intuitive player exploration routes that deliver exceptional gameplay experiences. • Integrate environmental storytelling into level design, embedding the history of urban districts and traces of survival into the environments themselves. • Design combat encounter layouts, cover placement, and extraction routes, as well as non-combat exploration challenges. • Produce level design documentation and whitebox prototypes, collaborating…",
     "hasDesc": true
   },
@@ -10102,7 +10203,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ANALYSTE LQA TITRE : Analyste en assurance qualité linguistique (LQA) arabe LIEU : Montréal SERVICE : Localisation mondiale ENTREPRISE : 2K (Take-Two Interactive) TYPE : Temps plein Chez 2K, nous créons des jeux vidéo emblématiques qui façonnent la culture populaire, dont NBA® 2K, l'une des franchises les plus vendues au monde, ainsi que des titres légendaires comme BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization® et XCOM®, sans oublier les favoris du public WWE® 2K, TopSpin® et PGA TOUR® 2K. Nous créons des expériences inoubliables en repoussant les limites de la créativité, de l'authenticité et de l'innovation dans tous les genres. Notre portefeuille est porté par certains des…",
     "hasDesc": true
   },
@@ -10128,7 +10229,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WE ARE GAME MAKERS Who we are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. What we need: 31st Union is looking for a strategic, supportive Art Director to own the visual direction for a major area of our game. Reporting to the Studio Art Director, you will lead Associate Art…",
     "hasDesc": true
   },
@@ -10151,7 +10252,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are Founded in 2023, Small Axe Studios is 2K’s newest stand-alone studio, built to push the boundaries of game development and bring 2K’s next groundbreaking sports franchise to life. Headquartered in Burnaby, we are assembling a world-class team of visionaries, builders, and passionate gamers who thrive on creative collaboration, technical excellence, and bold ideas. At Small Axe Studios, we believe big things start with sharp focus—and we’re crafting an exceptional, player-first experience from the ground up. If you’re ready to tackle unique challenges, leave your mark on a brand-new IP, and help shape the future of interactive sports entertainment, we want you on our team! What We…",
     "hasDesc": true
   },
@@ -10180,7 +10281,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who We Are Founded in 2023, Small Axe is the newest stand alone studio at 2K looking to push game development boundaries to bring 2K's next groundbreaking sports franchise to life. We're building a world-class team at our new Vancouver, BC location where our goal is to deliver an exceptional experience through bold ideas, technical excellence, and creative collaboration. We're seeking passionate and driven professionals across all areas of game development to help shape this ambitious vision. If you’re interested in tackling unique challenges and think you have what it takes to level up our team, we encourage you to apply! What We Need We’re looking for an Expert Online Services SE to help…",
     "hasDesc": true
@@ -10206,7 +10307,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHO WE ARE At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -10231,7 +10332,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are Founded in 2023, Small Axe Studios is 2K’s newest stand-alone studio, built to push the boundaries of game development and bring 2K’s next groundbreaking sports franchise to life. Headquartered in Burnaby, we are assembling a world-class team of visionaries, builders, and passionate gamers who thrive on creative collaboration, technical excellence, and bold ideas. At Small Axe Studios, we believe big things start with sharp focus—and we’re crafting an exceptional, player-first experience from the ground up. If you’re ready to tackle unique challenges, leave your mark on a brand-new IP, and help shape the future of interactive sports entertainment, we want you on our team! What We…",
     "hasDesc": true
   },
@@ -10258,7 +10359,7 @@ window.JOBS = [
       "C++",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "What We Need A specialist Lead Developer who extends Unreal Engine's Gauntlet framework and makes sure a green result actually means the build is good. You're deeply fluent in Unreal Engine internals and plugin architecture, leading a small team from the front, coding alongside them, not reviewing from a distance. What You'll Do • Deliver high quality automation features with a small team of engineers behind you. • Extend Unreal's Gauntlet framework: build the harnesses, telemetry, and reporting. • Build test infrastructure that works: input simulation, AI-driven test agents, performance telemetry at scale. • Turn technical complexity into clarity for whoever needs to act on it, technical…",
     "hasDesc": true
   },
@@ -10284,7 +10385,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "WE ARE GAME MAKERS Who We Are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. What We Need: We're seeking a Lead UI Engineer, to provide tech direction for our AAA multiplayer project and leadership for our team of UI engineers. In this role, you will design and build flexible…",
     "hasDesc": true
@@ -10309,7 +10410,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -10338,7 +10439,7 @@ window.JOBS = [
       "Maya",
       "Houdini"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Job Title Principal Technical Animator (Gameplay) Department Technical Art Location(s) Brighton, Prague, Brno Reports To Associate Director Technical Animation Job Type (Permanent, fixed term, internship) Permanent Job Summary The Principal Technical Animator (Gameplay) will help define the technical vision, architectural framework, and long-term strategy for character animation integration across the studio. In this highly influential role, you will champion innovation, driving the adoption of cutting-edge technologies to ensure our games achieve world-class animation quality and responsiveness. You will serve as a technical authority on gameplay animation, solving the studio’s complex R&D…",
     "hasDesc": true
@@ -10362,7 +10463,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
   },
@@ -10390,7 +10491,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WE ARE GAMEMAKERS Who We Are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. Who You Are: 31st Union is seeking a Senior AI Tools Engineer to join our core Tools team. You will be the studio's expert on AI tooling. You'll design, build, and maintain the internal agent tools and…",
     "hasDesc": true
   },
@@ -10418,7 +10519,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Job Title Senior Animation Engineer Department Engineering Location(s) Brighton, UK Brno, CZ Prague, CZ Reports To Lead engineer Job Type Permanent Job Summary As a Senior Animation Engineer you will set a high bar for code quality and bring a deep passion for character animation and the technology behind it. In this role you will own and continue the development of our core animation systems, tools, and pipelines, extending and maintaining the code of our technology while working closely with animators, character artists, technical artists, designers, and fellow engineers to bring our characters to life and deliver spectacular, believable animation for our games. Duties and…",
     "hasDesc": true
@@ -10449,7 +10550,7 @@ window.JOBS = [
       "AWS",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class experiences…",
     "hasDesc": true
   },
@@ -10475,7 +10576,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class experiences…",
     "hasDesc": true
   },
@@ -10506,7 +10607,7 @@ window.JOBS = [
       "ZBrush",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WE ARE GAMEMAKERS Who we are: We are a diverse team of developers driven by a passion for our art, united by our core values and inspired by a culture of inclusivity to build amazing games that thrill players everywhere. We pursue growth and innovation in an environment of safety and trust. Our culture is built on the belief that the more varied voices in our collective will strengthen our team and our games. We are looking for our next teammate who will raise our bar and make us better. What we need: We are seeking a highly talented Senior Environment Artist with a passion for making exceptional games and who takes pride in giving shape to immersive spaces that transport players to unique…",
     "hasDesc": true
   },
@@ -10534,7 +10635,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "WHO WE ARE Founded in 2023, Small Axe Studios is 2K’s newest stand-alone studio, built to push the boundaries of game development and bring 2K’s next groundbreaking sports franchise to life. Headquartered in Burnaby, we are assembling a world-class team of visionaries, builders, and passionate gamers who thrive on creative collaboration, technical excellence, and bold ideas. At Small Axe Studios, we believe big things start with sharp focus—and we’re crafting an exceptional, player-first experience from the ground up. If you’re ready to tackle unique challenges, leave your mark on a brand-new IP, and help shape the future of interactive sports entertainment, we want you on our team! WHAT WE…",
     "hasDesc": true
   },
@@ -10557,7 +10658,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": "Геймплей",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who We Are Founded in 2023, 2K Sports Lab is the newest stand alone studio at 2K looking to push game development boundaries to bring 2K's next groundbreaking sports franchise to life. We're building a world-class team at our new Vancouver, BC location where our goal is to deliver an exceptional experience through bold ideas, technical excellence, and creative collaboration. We're seeking passionate and driven professionals across all areas of game development to help shape this ambitious vision. If you’re interested in tackling unique challenges and think you have what it takes to level up our team, we encourage you to apply! What We Need Our studio is looking for a Senior Gameplay…",
     "hasDesc": true
@@ -10588,7 +10689,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class experiences…",
     "hasDesc": true
@@ -10612,7 +10713,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
@@ -10637,7 +10738,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are 2K is headquartered in Novato, California and is a wholly owned label of Take-Two Interactive Software, Inc. (NASDAQ: TTWO). Founded in 2005, 2K Games is a global video game company, publishing titles developed by some of the most influential game development studios in the world. Our studios responsible for developing 2K’s portfolio of world-class games across multiple platforms, include Visual Concepts, Firaxis, Hangar 13, CatDaddy, Cloud Chamber, 31st Union, and HB Studios. Our portfolio of titles is expanding due to our global strategic plan, building and acquiring exciting studios whose content continues to inspire all of us! 2K publishes titles in today’s most popular…",
     "hasDesc": true
   },
@@ -10663,7 +10764,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Job Title Senior Rendering Engineer Department Engineering Location(s) Prague (Czech Republic) Reports To Lead Render Engineer Job Type Permanent Who We Are Hangar 13 is an internal 2K development studio that crafts unforgettable AAA gaming experiences across all major platforms . With studios in Brighton (UK), Brno, and Prague (CZ), we work as one team to bring to life narrative-rich games that keep players immersed. Each of our locations provides the opportunity to work with some of the most talented developers in the industry, on creatively challenging and exciting projects, in a diverse and welcoming environment. Job Summary Hangar 13 is looking for a seasoned Senior Rendering Engineer…",
     "hasDesc": true
   },
@@ -10691,7 +10792,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who We Are At 2K, we create some of the most iconic and culture-shaping video games in entertainment, including NBA® 2K, one of the top-selling franchises in the world, and legendary titles like BioShock®, Borderlands®, Mafia, Sid Meier’s Civilization®, and XCOM®, as well as fan favorites WWE® 2K, TopSpin®, and PGA TOUR® 2K. We build unforgettable experiences by pushing the boundaries of creativity, authenticity and innovation across every genre. Our portfolio is brought to life by some of the most influential game development studios in the world. Visual Concepts, Firaxis Games, Hangar 13, Cat Daddy Games, 31st Union, Cloud Chamber, Gearbox, HB Studios, and 2K SportsLab create world-class…",
     "hasDesc": true
@@ -10721,7 +10822,7 @@ window.JOBS = [
       "Maya",
       "Houdini"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Job Title Principal Technical Animator (Gameplay) Department Technical Art Location(s) Brighton, Prague, Brno Reports To Associate Director Technical Animation Job Type (Permanent, fixed term, internship) Permanent Job Summary The Principal Technical Animator (Gameplay) will help define the technical vision, architectural framework, and long-term strategy for character animation integration across the studio. In this highly influential role, you will champion innovation, driving the adoption of cutting-edge technologies to ensure our games achieve world-class animation quality and responsiveness. You will serve as a technical authority on gameplay animation, solving the studio’s complex R&D…",
     "hasDesc": true
@@ -10750,7 +10851,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Job Title Senior Animation Engineer Department Engineering Location(s) Brighton, UK Brno, CZ Prague, CZ Reports To Lead Engineer Job Type Permanent Job Summary As a Senior Animation Engineer you will set a high bar for code quality and bring a deep passion for character animation and the technology behind it. In this role you will own and continue the development of our core animation systems, tools, and pipelines, extending and maintaining the code of our technology while working closely with animators, character artists, technical artists, designers, and fellow engineers to bring our characters to life and deliver spectacular, believable animation for our games. Duties and…",
     "hasDesc": true
@@ -10777,7 +10878,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Job Title Senior Rendering Engineer Department Engineering Location(s) Prague (Czech Republic) Reports To Lead Render Engineer Job Type Permanent Who We Are Hangar 13 is an internal 2K development studio that crafts unforgettable AAA gaming experiences across all major platforms . With studios in Brighton (UK), Brno, and Prague (CZ), we work as one team to bring to life narrative-rich games that keep players immersed. Each of our locations provides the opportunity to work with some of the most talented developers in the industry, on creatively challenging and exciting projects, in a diverse and welcoming environment. Job Summary Hangar 13 is looking for a seasoned Senior Rendering Engineer…",
     "hasDesc": true
@@ -10809,7 +10910,7 @@ window.JOBS = [
       "Substance",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Visual Concepts China 仟竞软件科技（上海）有限公司 Visual Concepts China Seeks Sr. 3D Character Artist for Game Studio in Shanghai, China Shanghai, China – 2026– Widely regarded as one of the world’s top video game studios, Visual Concepts, a subsidiary of Take-Two Interactive Software, Inc. (TTWO) seeks 3D Character Artist to join its Development Team at its Shanghai-based development studio. Visual Concepts is best known for some of the world’s greatest sports videogames, including the world’s #1-rated and #1-selling basketball franchise, NBA 2K. 岗位职责： • 根据开发需求及/或概念图，设计、制作高品质、次世代角色模型，（包括但不限于角色本身及相关的服装、 配饰、发型、道具等元素的模型、贴图等） • 确保模型的表现效果符合原画设计要求，在概念设计到三维化的过程中，具备良好的沟通技巧，提出对细 节的理解，并有能力在细节上进行深入 •…",
     "hasDesc": true
   },
@@ -10864,7 +10965,7 @@ window.JOBS = [
       "Spine",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This position can be fully remote within CET +/-2h. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new hit games, whilst…",
     "hasDesc": true
   },
@@ -10887,7 +10988,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -10914,7 +11015,7 @@ window.JOBS = [
       "C++",
       "Go"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in many broader domains. As a Software Engineering Manager on the Player Dynamics team, you’ll also dive into projects that focus on team cohesiveness and cross-team goals. You’ll collaborate with a multidisciplinary leadership team to lead a small, passionate team of developers in the delivery of exciting new features for VALORANT and our players. VALORANT is Riot’s take on a character-based tactical shooter (for more info on VALORANT click here!). In this role on the VALORANT Player Dynamics team, you will be responsible for building and improving the full stack of Player Dynamics…",
     "hasDesc": true
   },
@@ -10942,7 +11043,7 @@ window.JOBS = [
       "Unreal",
       "Spine"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于我们 我们以玩家体验为核心，专注于设计创新与高质量打磨。作为 Riot 中国的在研项目组，我们致力于打造面向全球玩家的创新型游戏产品，通过多元协作与持续优化，让每位成员都能获得成长与成就。期待热爱游戏、关注动态表现与视觉体验的你加入，与我们共创未来！ 岗位职责 • 负责游戏 UI 动效的设计与制作，输出界面转场、操作反馈、状态变化、弹窗、奖励表现及活动包装等动效内容； • 根据项目视觉风格和体验目标，设计统一、清晰且富有节奏感的 UI 动效方案； • 与策划、交互、视觉、程序及技术美术团队协作，推动动效方案在游戏引擎中落地； • 整理和维护动效资源，参与建立动效规范、制作流程及组件化资源，提升团队协作效率； • 根据玩家反馈、实际体验和项目需求，持续优化 UI 动效表现。 任职要求 • 本科及以上学历，2 年以上游戏 UI 动效、交互动效或相关视觉动效设计经验； • 有完整的游戏 UI 动效项目经验，能够独立完成从概念设计到资源交付及落地跟进，了解性能、资源体量和实现限制，能平衡表现力与可实现性； • 对 UI 视觉与交互设计具备一定理解，能够结合界面结构、交互逻辑和视觉风格设计合适的动效表现； • 熟练使用 After Effects、Spine、Unity Timeline、Unreal Engine 5 或其他主流动效工具中的一种或多种； • 掌握动画原理、节奏控制、缓动规律与视觉构成，能够通过动效准确传达层级、状态和操作反馈； • 具备良好的视觉审美、细节把控和设计表达能力，能够输出清晰的动效逻辑与实现说明； • 具备系统思维、主动推进能力和良好的跨团队协作能力；…",
     "hasDesc": true
   },
@@ -10967,7 +11068,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -10990,7 +11091,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As Producers at Riot, we lead passionate cross-functional teams to create innovative products and experiences that seek to deliver maximum player value. We drive development, smash through obstacles, and push projects across the finish line. We meet and exceed expectations by helping concept, deliver, enhance, and influence projects at every stage of production. As a Senior Game Producer on the League of Legends Champion Content team, you will lead the development and delivery of champion and cosmetic content that brings memorable experiences to players around the world. You will partner closely with artists, designers, engineers, and other development disciplines to guide content through…",
     "hasDesc": true
   },
@@ -11016,7 +11117,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Senior Software Engineer on an unpublished R&D project, you will be responsible for designing and implementing core social and store systems for one of Riot’s most exciting new games. You will work closely with Product, UX Design, and central teams to design, integrate, and build engaging social and purchasing systems in our game. In this role you will own the full vertical integration of social systems in our game, meeting and exceeding player expectations for our genre while adhering to our social safety standards. Additionally you will own the full integration of our in-game store and purchasing systems, offering players a world-class and secure experience in discovering…",
     "hasDesc": true
   },
@@ -11044,7 +11145,7 @@ window.JOBS = [
       "Python",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -11071,7 +11172,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "All Game Designers at Riot have a base set of skills: you design, tweak, and optimize the player experience. Your analytical skills, player insight, and creativity aid in crafting in- and out-of-game experiences that engage and surprise players. As a Technical Game Design Intern, you will work extensively in technical problem spaces, building tools and systems that unlock themselves and other game designers, and also own key gameplay designs. In your application, you will select which product you prefer to apply for. Potential Responsibilities: League of Legends • Work on live operations and new content for one of the core gameplay expressions of League of Legends (Summoner’s Rift or ARAM…",
     "hasDesc": true
   },
@@ -11097,7 +11198,7 @@ window.JOBS = [
       "Unreal",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Visual Designers seek to craft the best player experiences through their knowledge of systemic design, graphic design, interactivity, layout, typography, colour theory and illustration. Designers collaborate with cross disciplinary teams and act as both artistic and design problem solvers. They understand players and ask questions about the what, who and how when solving for an interface or communication challenge. As a Visual Design Artist II on an Unpublished R&D product, you will develop and execute visuals to support new content and features. You will work with the existing style guide, applying it to your work and also helping to improve it. You will report to the Manager…",
     "hasDesc": true
   },
@@ -11126,7 +11227,7 @@ window.JOBS = [
       "Photoshop",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "关于我们 我们以玩家体验为核心，专注于设计创新与高质量打磨。作为 Riot 中国的在研项目组，我们致力于打造面向全球玩家的创新型游戏产品，通过多元协作与持续优化，让每位成员都能获得成长与成就。期待热爱游戏、关注视觉表达与玩家体验的你加入，与我们共创未来！ 岗位职责 • 负责游戏 UI 视觉设计，涵盖界面布局、视觉表现、图标、装饰元素及活动界面等内容； • 根据产品定位与整体美术风格，探索并完善 UI 视觉方向，提升界面的识别度、品质感与易读性； • 与策划、交互、动效、美术及程序团队协作，推动设计方案准确、高效地落地； • 整理和维护 UI 视觉资源，参与建立设计规范、组件及交付标准，保障界面体验的一致性； • 根据项目需求、玩家反馈及实际呈现效果，持续优化 UI 视觉方案。 任职要求 • 3年以上游戏 UI设计经验； • 具备0到1的游戏 UI 视觉设计项目经验，能够独立完成从设计探索到资源交付及落地跟进； • 具备理解和梳理复杂功能信息的能力，能够重构信息层级，并转化为清晰、易用且可落地的界面方案； • 具备扎实的视觉设计基础，熟悉版式、色彩、字体、图形及信息层级设计； • 对 UI 交互与动效具备一定理解，能够结合界面结构和使用场景进行视觉设计； • 熟练使用 Photoshop、Illustrator、Figma 或其他主流设计工具，具备良好的文件整理和规范意识； • 具备良好的审美判断、细节把控、沟通表达与跨团队协作能力； • 热爱游戏，关注玩家体验与行业趋势，具备持续学习和主动优化的意识。 加分项 • 理解界面落地拼接原理，有 Unreal Engine…",
     "hasDesc": true
@@ -11150,7 +11251,7 @@ window.JOBS = [
     "reloc": true,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We are looking for a Senior Manager, Developer Solutions who is passionate about building partnerships in the games industry that accelerate adoption of Discord’s engagement and monetization solutions (social layer SDK, Nitro Rewards, Social Commerce, Collectibles). You will build partnership and sales strategies, as well as…",
     "hasDesc": true
   },
@@ -11173,7 +11274,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -11196,7 +11297,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Riot, we believe Quality is a set of values, practices, and behaviors that inform every part of the development process. By honing our craft of quality and demonstrating cross-discipline partnerships we help Riot sustainably craft excellent experiences for players, globally. As a Manager of Quality Assurance on VALORANT, you will lead quality strategy and people across some of VALORANT’s most technically complex and cross-cutting domains. You will manage quality owners responsible for a variety of areas within the game and your primary focus will be on the Game Engine, Technical Art, and Release Engineering that power VALORANT. You will be accountable for defining and executing a…",
     "hasDesc": true
   },
@@ -11220,7 +11321,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Producer to join our Stumble Guys team in Barcelona, working in a hybrid mode 3 days from the hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. Stumble Guys is a global sensation, with millions of fans joining the party every single day and with the ambition of becoming nothing less than a beloved franchise to be played for many years to…",
     "hasDesc": true
   },
@@ -11248,7 +11349,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are seeking a Lead Technical Artist to join our dynamic Technical Art team, where you will have the opportunity to work on a variety of exciting, yet-to-be-announced projects. This is your chance to become part of a studio renowned for the Sniper Elite series and fresh from the success of Atomfall, our biggest game launch…",
     "hasDesc": true
   },
@@ -11274,7 +11375,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -11302,7 +11403,7 @@ window.JOBS = [
       "Unreal",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As part of the Illustration team, you’ll put stylus to Cintiq and create promotional art that represents the essence of a Champion, thematic, or gameplay to millions of players. You will use your artistic eye and experience with dynamic lighting, form, and color to tell concise and evocative stories. Responsibilities: • Strong sense of composition, color, value and 2D art fundamentals like visual communication, clarity, legibility, hierarchy, value, and color theory • Demonstrated collaboration with UI crafts like visual design, motion graphics, etc • Demonstrated experience with drawing/sketching, and a keen eye for design • Support other disciplines throughout the production process with…",
     "hasDesc": true
   },
@@ -11325,7 +11426,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -11351,7 +11452,7 @@ window.JOBS = [
       "Unity",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a 3D Animator to join our MARVEL STRIKE FORCE team in Mexico City on a hybrid basis! At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. Marvel Strike Force is Scopely's squad-based Hero Collector RPG, housing heroes and villains across the Marvel Universe. What You Will Do You will create 3D character animations for Heroes, Villains, and Creatures…",
     "hasDesc": true
   },
@@ -11377,7 +11478,7 @@ window.JOBS = [
       "Unity",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a VFX Artist to join our MARVEL Strike Force team in Mexico City on a hybrid basis! At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people around the world daily. Marvel Strike Force is Scopely’s squad-based Hero Collector RPG, featuring heroes and villains across the Marvel Universe. What You Will Do You will create real-time visual effects in Unity for Heroes, Villains…",
     "hasDesc": true
   },
@@ -11402,7 +11503,7 @@ window.JOBS = [
     "reloc": true,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for Rotational Product Managers to join our MBA Product Leadership Rotational Program in-person in Barcelona. We can support with visa sponsorship and relocation support. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. Shape the future of play. Scopely's MBA Product Leadership Rotational Program offers MBA graduates (Class of 2026 or 2027) the…",
     "hasDesc": true
   },
@@ -11425,7 +11526,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a passionate Product Specialist to join our performance marketing team. In this role, you will ensure our games’ success and growth by creating playable ads for user acquisition and designing marketable onboarding experiences inside our games. In the studio, you will work closely with engineers and artists to create experiences that will be played by millions of people all around the world. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for! RESPONSIBILITIES • Improving players’ first experience…",
     "hasDesc": true
   },
@@ -11452,7 +11553,7 @@ window.JOBS = [
       "Unreal",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As an Animation Artist Intern at Riot, you will bring champions and characters to life through classic animation principles and body mechanics. You will create high quality animations for a diverse and rapidly growing universe, including bipeds, quadrupeds, and creatures. A great reel will showcase a variety of body types, a diverse selection of action oriented game-related animation, and a strong foundation in the principles of animation, including weight, anticipation, and impact. Also working to expand our current content pipeline, you will collaborate with designers and artists to develop new features and technologies. Your craft expertise will breathe life into iconic and beloved…",
     "hasDesc": true
   },
@@ -11479,7 +11580,7 @@ window.JOBS = [
       "C++",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot’s Anti-Cheat team is passionate about protecting the integrity of multiplayer games and creating a fair experience for players. We work across low-level systems, software protection, and security research to help protect the legitimacy of players’ games. As an Anti-Cheat Engineering Intern, you’ll work with experienced Vanguard engineers on a summer research project exploring how agentic AI is changing the effectiveness of software obfuscation and virtualization. With mentorship from the team, you’ll use and improve research harnesses that iteratively challenge code-protection techniques, measure the boundaries of AI-assisted reverse engineering, and investigate methods for making…",
     "hasDesc": true
   },
@@ -11503,7 +11604,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Riot Games, Community Managers are responsible for providing game teams with strategic, upstream visibility into player needs and creative opportunities to exceed player expectations. For our Community, they are charged with ensuring players understand the current and future state of games. We strive to consistently and proactively manage player expectations and ensure we surprise and delight players at every opportunity. As a Community Management Intern, you’ll work with Riot Games’ community teams to help execute programs and initiatives that deepen community engagement, build strong influencer relationships, and deliver impactful marketing communications that inspire, delight, and…",
     "hasDesc": true
   },
@@ -11529,7 +11630,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Concept Art Intern at Riot you will bring characters and creatures to life. Drawing inspiration from as little as a napkin sketch or as much as a full-blown narrative concept, you will generate ideas and craft designs that are resonant, compelling and iconic. As a problem solver, first and foremost, you will help come up with visual solutions for game concepts. As a Concept Artist Intern on the Teamfight Tactics Gameplay team, you’ll work closely with other developers to design creatures, props, and visual effects that enhance the game’s narrative and visual cohesion. You will collaborate across disciplines to ensure assets are implemented effectively, creatively solve design…",
     "hasDesc": true
   },
@@ -11560,7 +11661,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot’s Data Engineers build tools and data products that help teams understand and improve the experience of players worldwide. They work across data pipelines, data modeling, data infrastructure, and data quality to make large-scale data useful, reliable, and accessible. As a Data Engineering Intern, you’ll work with data engineers, software engineers, data scientists, analysts, and game or product partners to build and improve data products. You’ll gain exposure to transforming raw data into clean, queryable datasets, designing data models, validating data quality, and supporting data pipelines. You’ll be supported by experienced team members as you learn Riot’s tools, systems, and…",
     "hasDesc": true
   },
@@ -11584,7 +11685,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Game Producer Intern, you’ll lead passionate cross-functional teams in crafting creative content and incredible experiences for players around the world. By encouraging teams to collaborate, you’ll drive development, smashing through obstacles and driving products into players’ hands. You’ll exceed expectations by helping concept, deliver, improve, and influence creative projects at every stage of production. As a Game Producer Intern on Teamfight Tactics, you will report to a Game Producer and will support production on one or more projects during your time with us. Projects could span areas from game content production, to feature creation, to events, or even internal…",
     "hasDesc": true
   },
@@ -11613,7 +11714,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Machine Learning Engineers at Riot combine expertise in data processing, automation, machine learning, artificial intelligence, and experimentation to develop data-powered products that improve the player experience, protect competitive integrity, and ensure fair play. As a Machine Learning Engineering Intern, you’ll work with experienced engineers, data scientists, and game or product partners to explore how data and machine learning can support Riot’s games, from shaping engaging player experiences to safeguarding fair and competitive play. You’ll gain exposure to the full ML development cycle, including preparing datasets, engineering features, prototyping models, evaluating results, and…",
     "hasDesc": true
   },
@@ -11637,7 +11738,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Technical Artist, you will help ensure that game content is built in ways that are both visually compelling and efficient for the runtime. You will bring a strong understanding of game-engine data and content structure, rendering costs, and the practical demands of shipping games. Working across art, design, and engineering, you will guide how assets and scenes are authored, validated, and optimized so the team can meet performance goals without compromising the intended visual quality. As a Principal Rendering Technical Artist on an unpublished R&D product, you will be a key partner to engineering in developing automated performance analysis and validation workflows. You will…",
     "hasDesc": true
   },
@@ -11668,7 +11769,7 @@ window.JOBS = [
       "Photoshop",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Technical Artist, you will focus on supporting artists with art asset prototypes so they can realize their work in-game. You will work with artists across all departments from modeling to lighting to ensure all assets work within the scope of the technical pipeline requirements. Working closely with each artistic department, you will standardize and improve development processes for the production of in game assets, materials, shaders, and scalable development pipelines. As a Rendering Technical Artist Intern on League, you will focus on supporting artists with shaders, materials, and art asset prototypes so they can realize their work in-game. You will work with artists across all…",
     "hasDesc": true
   },
@@ -11699,7 +11800,7 @@ window.JOBS = [
       "Photoshop",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Lighting Artist, you will focus on building and executing our lighting workflows to realize the product’s creative direction in-game. You will work with art direction, technical artists, and rendering engineers to collaborate in developing the right tools, shaders, technical budgets, and art assets to hit an ideal balance of fidelity and performance to delight our players. As a Lighting Artist Intern on League, you will work with artists, designers, and technical artists to help implement lighting that supports the intended look and gameplay readability. You will also assist with setting up and testing lighting scenarios and PBR materials in-engine, then document observations and share…",
     "hasDesc": true
   },
@@ -11724,7 +11825,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is looking for a Game Design (Intern) to join our Royal Lounge Casino team in Bangalore on a hybrid basis! At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. With 30M+ downloads, Royal Lounge Casino is home to slots, bingo, cards, and more! Team members are distributed across the globe with hubs in Bengaluru, Tel Aviv, Barcelona, among others What You Will Do •…",
     "hasDesc": true
@@ -11749,7 +11850,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Location: Cambridgeshire, UK - This position offers flexible working options, including predominantly remote work. Applicants should be based (or willing to relocate) within a comfortable commuting distance of our office to attend onsite as required. Have you ever been the one getting a game update through certification, past QA and out to players on time, every month? We're looking for a Senior Live Producer to take charge of how RuneScape: Dragonwilds, our co-op openworld survival crafting game set in the forgotten continent of Ashenfall, gets its updates to players. You'll plan and run each monthly release, guide us through platform certification and submissions, and keep development…",
     "hasDesc": true
   },
@@ -11776,7 +11877,7 @@ window.JOBS = [
     "stack": [
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. • 다양한 AI 모델을 안전하고 효율적으로 활용할 수 있는 LLM Gateway 및 AI Infrastructure, 사내 데이터·시스템을 AI Agent와 연결하는 Enterprise AI Connectivity, 개발자가 AI 기반 서비스를 빠르게 개발·배포할 수 있는 AI Platform을 구축하고 있습니다. • 나아가 코드 탐색부터 개발, 테스트, 코드 리뷰, 배포에 이르는 전 과정에서 AI Agent가 엔지니어링 업무를 직접 수행할 수 있도록 AI-assisted / Autonomous Software Engineering 환경으로 고도화하고 있습니다. • 본 포지션은 AI 모델과 Agent 기술을 실제 프로덕션 환경에서 안정적으로 활용할 수 있도록, 소프트웨어 엔지니어링과 시스템 설계를 기반으로 AI Platform과 개발 환경을…",
     "hasDesc": true
   },
@@ -11801,7 +11902,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Gismart is a value-driven mobile app developer with a strong presence in the Health & Wellness, Utilities, and Music app markets. We have recently achieved a significant milestone of over 1 billion downloads worldwide, taking a step toward our mission of cultivating the well-being of people worldwide. With headquarters in London, UK, Gismart is a dynamic global company with a reach extending across Europe and far beyond. Our team consists of 400+ professionals who bring diversity, creativity, innovation, and relentless drive to the company. Gismart unites professionals from diverse backgrounds in entertainment, music, and tech, allowing us to play to each other’s strengths and…",
     "hasDesc": true
   },
@@ -11829,7 +11930,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. Discord is looking for a Data Engineer to join our Data Engineering team and help build the trusted data foundations that power decisions across the company. Data Engineering is the foundational layer between Discord's raw data and the teams that depend on it: Data Science, ML, Product, Engineering, and business stakeholders.…",
     "hasDesc": true
   },
@@ -11858,7 +11959,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. More broadly, Discord is about empowering people to find belonging in all kinds of communities, and those people trust us to keep their communications safe. Our Platform Security Engineering team protects the systems we use to create Discord, making the “secure way” the “easy way.” We’re looking for an Engineering Manager to…",
     "hasDesc": true
   },
@@ -11885,7 +11986,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We're looking for a Senior Machine Learning Engineer to join our Engagement ML team, working as part of the cross-functional Onboarding squad in Discord's Growth organization. You'll design and build 0→1 end-to-end ML solutions that help brand-new users find their place on Discord: the servers, people, and content that turn a…",
     "hasDesc": true
   },
@@ -11911,7 +12012,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. Discord is looking for a Staff Data Engineer to join our Data Engineering team and partner with Consumer Revenue. Our mission is to make it easy for all users to discover, understand, buy, and keep Premium Products on Discord. In this role, you will set technical direction for the data systems that support Nitro, Shop, server…",
     "hasDesc": true
   },
@@ -11938,7 +12039,7 @@ window.JOBS = [
     "stack": [
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We're looking to hire a Staff Machine Learning Engineer on our Consumer Revenue ML team. This team applies Machine Learning across Discord's core revenue surfaces — Shop, Nitro, Server Subscriptions, and Gifting — building the ranking, targeting, and recommendation systems that connect users to the right products…",
     "hasDesc": true
   },
@@ -11966,7 +12067,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. The Safety Foundations team is at the heart of keeping Discord safe for all users. We provide the infrastructure and services that make safety on Discord scalable and reliable. We’re looking for a Staff Software Engineer who will be a technical leader and force multiplier for the team. You’ll own high-impact projects that are…",
     "hasDesc": true
   },
@@ -11995,7 +12096,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We are looking for a passionate and motivated Strategic Finance Analyst to join our growing Revenue Finance team at Discord. Reporting to the Finance Manager for Revenue, you will be responsible for driving revenue modeling, revenue forecasting, preparing regular reporting and analysis, understanding the drivers of our rapidly…",
     "hasDesc": true
   },
@@ -12023,7 +12124,7 @@ window.JOBS = [
       "Java",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Job Overview Wargaming is looking for an Automation QA Lead to join our World of Warships PC team in Belgrade or Nicosia office. In this role, you’ll lead the team, drive performance testing and automation using Python, and help ensure the game delivers a smooth and stable experience for players. Our focus is on a specialist with a strong and broad background in engineering who can combine hands-on expertise with team leadership. Reports to Head of QA What will you do? • Lead the QA team: task planning, coordination, people management, mentoring, and technical guidance • Design, develop, and maintain Python-based automated tests for functional, performance, and stability validation…",
     "hasDesc": true
   },
@@ -12046,7 +12147,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "The Space Engineers franchise has reached millions of players worldwide. With more than 6 million copies sold, Space Engineers continues to evolve more than a decade after its original release, while Space Engineers 2 represents the next generation of our sandbox experience, pushing the boundaries of technology, creativity, and gameplay. As QA Lead, you will play a key role in shaping the quality of our games, with an initial focus on Space Engineers 2 and the opportunity to drive QA excellence across the wider Space Engineers franchise. You will work alongside experienced developers, own critical release decisions, establish effective QA practices, and help shape how quality is built into…",
     "hasDesc": true
   },
@@ -12070,7 +12171,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are: Small Giant Games is one of the top-performing mobile gaming companies in the world. We are proudly part of the Zynga & Take-Two Interactive family. We believe small, skilled, and independent teams can accomplish gigantic things. We know the best teams are created by hiring the best individuals and by trusting these individuals with ownership and responsibility for the work they do. Transparency, low hierarchy, and a good work-life balance are not just buzzwords for us but critical parts of our culture. We focus on the essentials while constantly looking to learn more and improve our products, our processes, and how we work together as a company. Position Overview We are looking…",
     "hasDesc": true
   },
@@ -12095,7 +12196,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "/",
     "hasDesc": true
   },
@@ -12119,7 +12220,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team helps maximize the potential of each Voodoo product within the ecosystem. The team is split into several job expertise such as user acquisition, ad monetization, video ads, playable ads, and influencer marketers. Being part of the Growth Team at Voodoo…",
     "hasDesc": true
@@ -12147,7 +12248,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in many broader domains. As a Software Engineer, you’ll also dive into projects that focus on team cohesiveness and cross-team goals. You’ll lead without authority and provide other engineers with a clear illustration of extraordinary engineering. VALORANT is Riot's take on a character-based tactical shooter (learn more about VALORANT here). As a Staff Software Engineer on VALORANT’s Developer Experience & Workflows team, you will develop and improve the platforms, tools, and workflows that power how VALORANT’s game developers create, iterate on, and validate content for PC and console.…",
     "hasDesc": true
@@ -12178,7 +12279,7 @@ window.JOBS = [
       "JavaScript",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a talented Playable Ads Developer to join Forge, our Creative Technology & AI team within Flamed, in our Barcelona office on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play, every day—whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers developing, publishing, and innovating the mobile games industry, connecting millions of people around the world every day. Forge is shaping the future of creative production. We combine AI, engineering, automation, and creative technology to build the platforms, products, and…",
     "hasDesc": true
   },
@@ -12209,7 +12310,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! Position Overview Come…",
     "hasDesc": true
   },
@@ -12235,7 +12336,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description *The role is open to candidates from the game industry who are currently based in Canada. People Can Fly est l'un des principaux studios indépendants de développement de jeux AAA. Notre équipe internationale est composée de centaines de personnes talentueuses qui travaillent dans nos bureaux en Pologne, au Royaume-Uni, en Irlande, aux États-Unis et au Canada, ainsi qu'à distance dans le monde entier. Fondée en 2002, notre société s'est imposée dans le genre des jeux de tir avec des titres tels que Painkiller, Bulletstorm, Gears of War: Judgement and Outriders. En tant que l'un des studios les plus chevronnés dans l'utilisation du moteur Unreal Engine, nous continuons à…",
     "hasDesc": true
   },
@@ -12258,7 +12359,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -12284,7 +12385,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -12310,7 +12411,7 @@ window.JOBS = [
       "Unity",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Do you have a data-driven mindset and find the thought of applying analytics to creative campaigns for mobile games exhilarating? Working on category-leading sports mobile games and growing them further excites you? This just might be the role for you! We are looking for a Senior User Acquisition Manager to join our UA team and become the driving force behind scaling the player base and maximizing revenue for one of our category-leading titles, Golf Rival. While your primary focus will be championing growth for Golf Rival, you will be part of a world class UA hub that oversees four major sports powerhouse titles within the Zynga and Take-Two Interactive portfolio: Top Eleven Football…",
     "hasDesc": true
   },
@@ -12337,7 +12438,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot engineers bring deep knowledge of specific technical areas but also value the opportunity to work in many broader domains. As an Engineering Manager, you will gain organizational alignment by building a strong engineering vision and offering creative solutions to organizational design. You’ll also serve as a mentor for a team of engineers, overseeing performance management, growth opportunities, and accountability. VALORANT is Riot's take on a character-based tactical shooter (learn more about VALORANT here). As a Manager, Software Engineering in VALORANT’s Developer Experience & Workflows team, you will lead a team of engineers directly on VAL’s development team, working hand-in-hand…",
     "hasDesc": true
   },
@@ -12360,7 +12461,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As the Marketing Creative Director for R&D you will report to the Director of Marketing Creative Direction. Partnering closely with internal teams and external production partners to deliver on the high demand for compelling creative content across gameplay trailers, cinematics, illustrations, UA assets and more–all crafted with authenticity and a deep connection to both the product and the player. Working with the R&D publishing team, you’ll help execute creative strategy, manage and guide vendor partnerships, and ensure each campaign meets its strategic goals and maintains the highest quality standards with a hands-on approach. This role can be based out of Riot's Los Angeles or Mercer…",
     "hasDesc": true
   },
@@ -12383,7 +12484,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Producers at Riot lead passionate cross-functional teams to craft creative content and incredible experiences for our players. We encourage teams to collaborate and drive development, smashing through obstacles to deliver products into players’ hands. We support concepting, building and delivering content at all stages of production As a Principal Game Producer on the League of Legends Game Modes team, you will own the production approach that turns creative ambition, product strategy, and team capabilities into clear plans, healthy operating rhythms, and shipped player value in League of Legends. You will help move game modes from early ideas through production, launch, and live…",
     "hasDesc": true
   },
@@ -12409,7 +12510,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "The Insights discipline helps empower Rioters' decision-making to be more data-informed. We're an interdisciplinary group of scientists, consultants, and strategists from all sorts of backgrounds who join together to represent and advocate for gamers around the world. We believe that illuminating the globally diverse experiences, behaviors, and needs of gamers is critical to Riot living up to our player-focused mission. We're a group united by our love of games, science, and helping others succeed. As a Product Data Scientist on Central PubSports Insights, you’ll use your wide technical expertise across model development, data processing, machine learning, causal analysis, experiment…",
     "hasDesc": true
   },
@@ -12432,7 +12533,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience. We’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to…",
     "hasDesc": true
   },
@@ -12462,7 +12563,7 @@ window.JOBS = [
       "Blender",
       "Houdini"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Riot, we believe in putting players first. Our Sydney-based team is partnering globally to build next-generation features and technology on an exciting Unpublished R&D Product. The team focuses on supporting the game's visual targets and content production needs - helping our artists to realize a vibrant and rich world for players to be immersed and express themselves in. As a Technical Artist, Tools & Pipeline, you’ll shape the creative engine that powers our teams - building and elevating end-to-end workflows across disciplines including Character Art, Animation, Environment Art, Audio, and VFX. You’ll be a strategic partner to artists, Technical Art, and Engineering, evaluating tools…",
     "hasDesc": true
   },
@@ -12487,7 +12588,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! We are looking for an ASO…",
     "hasDesc": true
   },
@@ -12516,7 +12617,7 @@ window.JOBS = [
       "Python",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Job Overview We are looking for a Senior Automation QA Engineer to join our World of Warships PC team. This position is open in our Belgrade and Nicosia office. In this role, you’ll focus on performance testing and automation using Python, helping us identify performance bottlenecks and ensure a smooth and stable experience for our players. You’ll work closely with QA and development teams to investigate, analyze, and improve game performance. If you’re enjoy sharing your expertise and learning from others, and want to contribute to the quality of a large-scale PC game, we’d love to hear from you. Reports to Automation QA Lead What will you do? • Develop and maintain automated tests for…",
     "hasDesc": true
@@ -12546,7 +12647,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -12575,7 +12676,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -12604,7 +12705,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Do you dream about developing infrastructure and pipelines for handling and processing petabytes of data? What if we told you that this actually helps us make decisions that make millions of gamers happy. Interested? Well Neo, get into the Matrix, it’s your time to shine! WHAT YOU’LL DO: • Build large-scale data pipelines that process billions of events every day with data processing frameworks like Airflow, Kafka, BigQuery and Google Cloud Platform • Design and develop our self-service Data Warehouse and Business Intelligence platform that enables our game teams to utilize data to bring the best experience to our players • Design and develop pipelines to help our data scientists…",
     "hasDesc": true
   },
@@ -12631,7 +12732,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Ready to tackle data engineering challenges at a scale where billions of events are just another day at work? And what if the systems you build could help shape the experience of millions of players? If this sounds like your kind of thing, keep reading! THE DIFFERENCE YOU’LL MAKE: • As a Senior Data Engineer, you will architect and implement data pipelines and structure petabytes of data essential for making data-informed business decisions across different teams in Nordeus • In this role, you'll collaborate with top experts, work with rich datasets, and leverage cutting-edge technology, while seeing the direct impact of your work on products and players alike WHAT YOU’LL DO: • Build…",
     "hasDesc": true
   },
@@ -12654,7 +12755,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Introduction: At Huuuge Games, we make top-grossing mobile games that bring people together through fun and social gaming. Join our IT Workspace Administration team and be the local point of contact for everyday IT support in our Szczecin office (minimum 30 hours per week). This role is a good fit for a student or someone starting out in IT who enjoys helping people. You’ll work with the wider IT team when an issue needs more support. You’ll get hands-on experience setting up, testing and troubleshooting modern IT hardware, including Windows laptops, Macs, docking stations and video conferencing equipment. How will you make an impact with us? • Reach out to colleagues when you notice a…",
     "hasDesc": true
   },
@@ -12677,7 +12778,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We’re looking for an experienced and deeply passionate creative leader to join a new publishing leadership team for one of Riot’s upcoming R&D titles. As the Marketing Creative Director, you will play a key role in establishing the game’s player-facing creative identity, developing a successful creative strategy and directing marketing creative for a global audience. You will also design and build the marketing creative team. You will report to the game’s Publishing Lead and work closely with game leadership, creative, product, brand, regional publishing, and partner teams to craft the creative player journey in-and-around the game. You are intuitively player-focused, a player yourself and…",
     "hasDesc": true
   },
@@ -12706,7 +12807,7 @@ window.JOBS = [
       "Python",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Riot Games was founded on the principle that putting players first leads to the exceptional. In 2009, we released League of Legends – today, millions log in every month. The Singapore League team partners with Riot teams in Los Angeles and external studios to create champion content and cosmetics. We’re looking for a Technical Art Manager who combines strong real-time rendering craft with thoughtful people leadership. You’ll lead and develop technical artists, support our partner teams, and help bring League’s creative vision to life through shaders, materials, lighting, and production-ready rendering workflows. There's never been a more exciting time to join the League of Legends team.…",
     "hasDesc": true
   },
@@ -12731,7 +12832,7 @@ window.JOBS = [
     "payMin": 65700,
     "payMax": 80300,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in... Reporting to the Systems Engineer Lead, the Senior Network Engineer is an individual contributor responsible for designing, delivering, and operating Kabam’s corporate network and infrastructure across its studio locations, and for leading network-focused projects, including hybrid connectivity to public and private cloud…",
     "hasDesc": true
   },
@@ -12761,7 +12862,7 @@ window.JOBS = [
       "Swift",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in... The key function of the Software Engineer is to build and maintain systems. This position works collaboratively with other engineers and teams to maintain high performance and optimize workflows to support our game teams. This role is a full-time, on-site position based 5 days a week at our Downtown Vancouver studio. IN…",
     "hasDesc": true
   },
@@ -12790,7 +12891,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -12818,7 +12919,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -12846,7 +12947,7 @@ window.JOBS = [
       "Spine",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this high-potential game up to the successful and…",
     "hasDesc": true
   },
@@ -12871,7 +12972,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a Concept Artist at Riot, you bring characters, creatures, environments, and props to life through compelling visual design. From early exploration to production-ready concepts, you create artistic solutions that balance gameplay clarity, visual storytelling, and player fantasy. As an Environment Concept Art Lead for League of Legends, you will lead and develop a team of Concept Artists, with a primary focus on environment art while supporting broader Concept discipline needs. You will be responsible for maintaining a high craft quality bar, guiding artistic execution, and supporting the professional growth of your team. Working closely with Art Direction, Production, and…",
     "hasDesc": true
   },
@@ -12897,7 +12998,7 @@ window.JOBS = [
     "payMin": 186300,
     "payMax": 291000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely looking for a Director of Product, Gameplay to join our team developing an unannounced and groundbreaking new title with a popular IP. Our game is F2P (mobile + PC) and approaching pre-production. This role can be fully remote in the US or hybrid in our Culver City office. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the gaming industry, connecting millions of people around the world daily. What You’ll Do • Be a student of F2P action…",
     "hasDesc": true
   },
@@ -12923,7 +13024,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Senior Platform Engineer Scopely is looking for a Senior Platform Engineer to join our Playgami Data Platform team. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Playgami builds technology for game teams across Scopely. Our Data Platform provides the shared foundation that enables teams to use data safely and reliably at scale, supporting 15+ games and 2,000+ active users…",
     "hasDesc": true
   },
@@ -12948,7 +13049,7 @@ window.JOBS = [
     "payMin": 79000,
     "payMax": 95000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Rockstar Games, we create world-class entertainment experiences. Become part of a team working on some of the most rewarding, large-scale creative projects to be found in any entertainment medium - all within an inclusive, highly-motivated environment where you can learn and collaborate with some of the most talented people in the industry. Rockstar is on the lookout for a Technical Research Analyst to support the intake, documentation, and coordination of software and SaaS product updates. You’ll partner with stakeholders across the business to gather requirements, keep requests moving, and ensure decisions and action items are clearly captured. This is a full-time, in-office position…",
     "hasDesc": true
@@ -12975,7 +13076,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! About the Role We’re…",
     "hasDesc": true
   },
@@ -13002,7 +13103,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -13029,7 +13130,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -13056,7 +13157,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "A gamer yourself, you know what makes a great game. And as a Game Designer, you’d never compromise on that.You understand what motivates and excites players, and what works well in gameplay – and what doesn’t. What sets you apart from the rest is that you know what and how can be improved. Confident in your skills and collaborative in your approach, you can take an idea and run with it, or work with the team to brainstorm and create something truly great together.Sound like you? Then apply now and let’s work on awesome games together. In this role you will • Manage the end-to-end game design process for Talking Tom and Friends IP games. • Collaborate with product, art, and engineering leads…",
     "hasDesc": true
   },
@@ -13081,7 +13182,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who We Are: Gram Games is the studio behind popular titles like 1010!, Six!, Merge Dragons!, and Merge Magic!, with more exciting projects in the pipeline. We are proudly part of the Zynga & Take-Two Interactive family. We do things differently here: we work in small self-managing teams, giving you an incredible amount of ownership, autonomy, and impact. At Gram, everyone is expected to have a razor-sharp focus on creating a tangible impact on their team, their work environment, and on the overall company strategy. If you are motivated by autonomy, constant improvement, collaboration, and a sense of belonging, this is the place for you. We are looking for an ASO Lead to drive organic growth…",
     "hasDesc": true
@@ -13111,7 +13212,7 @@ window.JOBS = [
       "Photoshop",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description People Can Fly is one of the leading independent AAA game development studios. Our international team consists of hundreds of talented individuals working from offices in Poland, the UK, Ireland, the US, and Canada, as well as remotely across the globe. Founded in 2002, we made our mark on the shooter genre with titles such as Painkiller, Bulletstorm, Gears of War: Judgment, and Outriders. As one of the most experienced Unreal Engine studios in the industry, we continue to expand on our expertise and push the boundaries of what’s possible in game development. Our creative teams are currently working on several exciting titles: Gears of War: E-Day developed in…",
     "hasDesc": true
   },
@@ -13136,7 +13237,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. • Global Creative Division은 KRAFTON의 주요 프랜차이즈 IP가 게임을 넘어 다양한 문화 콘텐츠와 경험으로 확장될 수 있도록 크리에이티브 기획과 제작을 담당합니다. • Creative Producer Team은 주요 캠페인과 브랜드 모멘트에 필요한 핵심 크리에이티브를 발굴하고, IP의 정체성을 담은 비주얼 방향을 수립합니다. 프로젝트별로 내부 팀 및 외부 프로덕션 파트너와 협업해 아이디어가 구체적인 결과물로 구현되는 과정과 품질을 관리합니다. • 시니어 아트디렉터는 IP의 핵심 특성과 프로젝트 목표를 시각적 언어로 발전시키고, 다양한 제작 형식에서 일관되고 설득력 있게 구현되도록 이끕니다. 시안과 디렉션으로 프로덕션의 기준을 명확히 세우고 최종 결과물까지 책임 있게 관리할 분을 찾습니다 우리 팀과 함께할 미션을 소개합니다. •…",
     "hasDesc": true
   },
@@ -13159,7 +13260,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a passionate Product Specialist to join our performance marketing team. In this role, you will ensure our games’ success and growth by creating playable ads for user acquisition and designing marketable onboarding experiences inside our games. In the studio, you will work closely with engineers and artists to create experiences that will be played by millions of people all around the world. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for! RESPONSIBILITIES • Improving players’ first experience…",
     "hasDesc": true
   },
@@ -13182,7 +13283,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Marketing Lead (F1 Clash) | Marketing | London | Permanent We’re Hutch, a mobile games developer & publisher with studios in central London, Dundee and Canada. Our mission is to build the most diverse and engaged automotive gaming community on mobile. Our games have been played by over 300 million people, with new titles in development. We believe in putting our people first. Here you can make games without sacrificing quality time with family and friends. We strive to ensure our people are happy and healthy. Our teams are small and empowered, they have the independence to take on creative and technical challenges together, to work collaboratively, to make great games and have fun along the…",
     "hasDesc": true
   },
@@ -13205,7 +13306,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Network Engineer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Enforce network security policies and procedures • Install and maintain network equipment(switches, routers, firewalls) • Implement and manage network security components such as next generation firewalls, intrusion detection and prevention systems • Maintain documentation regarding network hardware and software • Assist…",
     "hasDesc": true
   },
@@ -13233,7 +13334,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家2013年创立于巴黎的消费科技公司，我们的使命只有一个：用娱乐点亮世界。如今我们拥有1000多名员工，年收入超过10亿美元，并持续盈利。旗下游戏和应用累计下载量已突破80亿次，每月活跃用户超过2亿，使 Voodoo 成为全球下载量排名第三的移动发行商，仅次于 Google 和 Meta。一路走来，我们先后获得了高盛（Goldman Sachs）、腾讯（Tencent）和 GBL 的投资。 工作地点：北京（成都可协商），需全职到岗办公。 团队介绍 Voodoo 游戏团队汇聚了混合休闲、休闲和中重度游戏领域的专家。其中，“Core ”游戏团队与全球内部及外部工作室合作，创造、开发并发行新的爆款游戏；“Live” 游戏团队则专注于提升现有成功产品的长线运营。 我们正在北京组建一个全新的中重度游戏工作室。团队小而精，由前后端研发、策划和美术组成，并由 Voodoo 欧洲的工作室和技术团队提供支持，共享代码、工具和经验。你将在项目起步阶段加入，深度参与并影响游戏从 0 到 1 的搭建。 岗位职责 作为客户端开发工程师，你将使用 Unity 开发一款中重度在线手游的玩法、系统与内容。 1. 使用 Unity 和 C# 开发游戏的核心玩法、系统和内容； 2. 负责 UI 开发，搭建数据驱动、实时响应服务端更新的各类功能界面； 3. 与服务端同学共同设计数据结构和接口协议，完成前后端联调与问题排查； 4. 负责状态同步、延迟处理、断线重连等网络相关开发，保证弱网环境下的游戏体验； 5.…",
     "hasDesc": true
   },
@@ -13285,7 +13386,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This position can be fully remote within CET +/-2h. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new hit games, whilst…",
     "hasDesc": true
   },
@@ -13314,7 +13415,7 @@ window.JOBS = [
       "C++",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Client Engineer to join our Stumble Guys Team. At Scopely, we care deeply about what we do and want to inspire play, every day — both through our work environment and through the strong connections we build with our player communities. We are a global team of game lovers developing, publishing, and innovating in the mobile games industry, connecting millions of players worldwide daily. Stumble Guys is one of our most recent hits, with millions of fans joining the party every day and keeping the game at the top of the charts in more than 50 countries. Our ambition is to build a beloved franchise that players enjoy for many years to come. What You Will Do •…",
     "hasDesc": true
   },
@@ -13339,7 +13440,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This role will be on-site in Warsaw. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this…",
     "hasDesc": true
   },
@@ -13371,7 +13472,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家2013年创立于巴黎的消费科技公司，我们的使命只有一个：用娱乐点亮世界。如今我们拥有1000多名员工，年收入超过10亿美元，并持续盈利。旗下游戏和应用累计下载量已突破80亿次，每月活跃用户超过2亿，使 Voodoo 成为全球下载量排名第三的移动发行商，仅次于 Google 和 Meta。一路走来，我们先后获得了高盛（Goldman Sachs）、腾讯（Tencent）和 GBL 的投资。 工作地点：北京（成都可协商），需全职到岗办公。 团队介绍 Voodoo 游戏团队汇聚了混合休闲、休闲和中重度游戏领域的专家。其中，“Core ”游戏团队与全球内部及外部工作室合作，创造、开发并发行新的爆款游戏；“Live” 游戏团队则专注于提升现有成功产品的长线运营。 我们正在北京组建一个全新的中重度游戏工作室。你将作为工作室的资深后端工程师加入，日常与客户端和游戏策划紧密配合。 你还将接入 Voodoo统一的游戏后端平台。这套基于 Golang 的架构和技术方案，已经在多款百万级玩家的产品上得到验证。在巴黎后端团队的支持下，你将在平台基础上做开发，也会把成果反哺给平台。 岗位职责 这款游戏的核心在服务端：玩家数据、社交玩法、经济系统和运营活动都由服务端承载。你将负责整套服务端的设计、开发和运维工作。 1. 基于服务端权威架构开发游戏核心逻辑，包括玩法规则、经济系统、战斗结算和奖励校验等； 2. 开发游戏核心系统，如全服共享的持久化游戏状态、社交系统、定时器与定时任务、运营活动等； 3. 设计与 Unity…",
     "hasDesc": true
   },
@@ -13399,7 +13500,7 @@ window.JOBS = [
       "Unity",
       "Spine"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家2013年创立于巴黎的消费科技公司，我们的使命只有一个：用娱乐点亮世界。如今我们拥有1000多名员工，年收入超过10亿美元，并持续盈利。旗下游戏和应用累计下载量已突破80亿次，每月活跃用户超过2亿，使 Voodoo 成为全球下载量排名第三的移动发行商，仅次于 Google 和 Meta。一路走来，我们先后获得了高盛（Goldman Sachs）、腾讯（Tencent）和 GBL 的投资。 工作地点：北京（成都可协商），需全职到岗办公。 团队介绍 Voodoo 游戏团队汇聚了混合休闲、休闲和中重度游戏领域的专家。其中，“Core ”游戏团队与全球内部及外部工作室合作，创造、开发并发行新的爆款游戏；“Live” 游戏团队则专注于提升现有成功产品的长线运营。 我们正在北京组建一个全新的中重度游戏工作室。团队小而精，由前后端研发、策划和美术组成，并由 Voodoo 欧洲的工作室及美术团队提供支持，共享工具和经验。你将在项目起步阶段加入，深度参与并影响游戏的美术表现和团队的内容生产方式。 岗位职责 作为 2D 美术设计师，你将负责游戏中角色、建筑和场景等核心美术内容的设计与绘制。 1. 负责英雄等角色的设计与绘制，包括立绘、头像及不同等级的外观变化； 2. 制作等距视角（斜 45 度）的建筑和场景元素，以及图标等游戏内 2D 资源，确保资源规范、可直接接入 Unity； 3. 遵循并参与确立游戏的美术风格； 4. 与开发配合，在 Unity 中完成资源接入，并根据游戏内实际效果迭代调整； 5.…",
     "hasDesc": true
   },
@@ -13426,7 +13527,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. [AI Research 본부 비전] 크래프톤 AI Research 본부는 사내외 여러 분야와 협업하여 다양한 문제에 대한 AI 솔루션을 제공하며, 자체 딥러닝 연구를 통해 우리만의 서비스를 개발합니다. 그 방향성은 크게 네 가지입니다. • Production Cost Down : 게임 제작 공정에 딥러닝 기술을 적용하여 제작 효율을 높이고, 제작자들의 업무 경험을 혁신합니다. • New Way to Create : 생성형 AI를 포함한 다양한 딥러닝 기술로 게임 창작의 방식을 확장합니다. • Virtual Friends : 딥러닝 기반 Virtual Friend를 개발하여 게임 안팎의 새로운 사용자 경험을 만듭니다. • Unique, Endless Gameplay : 딥러닝을 통해 유저에게 매번 새로운 경험을 제공하는 게임 콘텐츠를 구현합니다.…",
     "hasDesc": true
@@ -13451,7 +13552,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. CNTD Dept.는 크래프톤의 AI 경쟁력을 강화하고 새 성장 기회를 확보하기 위해 AI 사업과 기술 투자 기회를 발굴하는 조직입니다. 단순 재무 투자에 그치지 않고 크래프톤의 중장기 전략 방향을 바탕으로 유망 기술과 사업 기회를 앞서 탐색합니다. 투자 이후에는 사업 접점과 협업 여지도 함께 봅니다. 이를 위해 AI 기술, 제품, 산업 구조를 조사하고 잠재 투자 대상을 발굴/분석하며, 필요 시 투자 실행과 후속 연계 방안까지 검토합니다. 이 포지션은 빠르게 변화하는 AI 산업의 기술과 사업 모델을 분석하고, 시장 리서치와 투자 검토를 통해 크래프톤의 성장 기회를 구체화하는 역할입니다. 우리 팀과 함께할 미션을 소개합니다. • 글로벌 AI 시장·기술·산업 구조 분석 및 투자 인사이트 도출 • 크래프톤의 중장기 전략과 연계한 AI 사업·기술 투자 기회…",
     "hasDesc": true
   },
@@ -13474,7 +13575,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms. We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour Rotterdam) and in the UK (Behaviour UK–North & South). Our day to day revolves around two core business focuses: Services and Original Games. Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional work-for-hire development and…",
     "hasDesc": true
   },
@@ -13500,7 +13601,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Job Overview We are seeking a data analytics professional to join our Data & Marketing Tech Team, to help improve measurement, analysis, and decision-making across complex data environments. This role combines data analysis, data research, and applied AI automation to work with multiple data sources, investigate business questions, and support reliable, scalable analytical workflows. Reports to: Team Lead of Data & Marketing Technology What will you do? • Analyze data to answer business questions, identify patterns, and generate actionable insights • Research data across complex systems with multiple internal and external sources, understanding data flows, dependencies, and limitations •…",
     "hasDesc": true
   },
@@ -13525,7 +13626,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are: Ghost Story Games is a self-publishing game development studio founded by Ken Levine (Creative Director of System Shock 2, Bioshock, and Bioshock Infinite) and former Irrational Games developers. The studio’s mission is to create narrative-driven experiences rooted in immersive world building and gameplay. The Challenge For the remote Principal Lighting Artist role, you should have extensive experience in real-time lighting in Unreal Engine 4, including particular emphasis on in-game environmental and character lighting and a deep experience set in post-process tuning, color grading, and balancing an end-to-end HDR pipeline across a broader lighting team. As a Principal Lighting…",
     "hasDesc": true
   },
@@ -13550,7 +13651,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is seeking a mid-level Analytics Engineer to join our Marketing Analytics team in Barcelona, Spain, on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Scopely is building the best SaaS gaming platform ever! The Marketing data team strives to create the world’s best products for UA, Ads, ASO, and Player Experience verticals. Powering many…",
     "hasDesc": true
   },
@@ -13578,7 +13679,7 @@ window.JOBS = [
       "Unreal",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a Client Engineer in Barcelona, Spain, on a hybrid 3 days a week. We can support with visa sponsorship from any location. At Scopely, we create games for everyone - and want to ensure that the people behind our games reflect that! We are committed to creating a diverse, supportive work environment where everyone is treated with respect. We are committed to providing equal employment opportunities and welcome individuals from all backgrounds to join us & embrace the adventure! We are in the early stages of development on an ambitious, unannounced, cross-platform Strategy/MMO title, creating a team of talented and passionate game makers to join us on this exciting journey!…",
     "hasDesc": true
   },
@@ -13605,7 +13706,7 @@ window.JOBS = [
       "SQL",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is seeking a mid-level Marketing Data Scientist to join our Marketing Analytics team in Barcelona, Spain, on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. As a Marketing Data Scientist, you will be part of the Marketing Analytics team, which is responsible for executing the cross-portfolio analytics initiatives for Scopely’s User Acquisition and Ads…",
     "hasDesc": true
   },
@@ -13628,7 +13729,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Game Producer to join the WWE Champions team in Bangalore! At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. WWE Champions is our ultimate and unique RPG puzzle match game featuring WWE superstars and legends across mobile and PC platforms. WWE Champions is the most downloaded WWE game to date, with a highly engaged and passionate…",
     "hasDesc": true
   },
@@ -13653,7 +13754,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. 지난 2021년부터 크래프톤은 우리가 가진 게임 제작역량을 새롭게 확장할 수 있는 영역이자 새로운 도전을 지속할 분야로 딥러닝을 제시하고 해당 분야 연구에 집중하고 있으며, 본격화를 위하여 핵심 인재 영입 등 적극적인 투자를 진행하고 있습니다. [AI Research 본부 비전] 크래프톤 AI Research 본부는 게임과 비게임 분야를 위한 자체 AI 핵심 기술을 연구 개발하여, 기존 사업의 경쟁력을 강화하는 동시에 AI 기술의 사업화를 지원하며 새로운 가치와 혁신을 창출합니다: • Multimodal Foundation Model, AI Agent 등 차세대 AI 핵심 기술을 연구·개발하여 게임과 현실 세계에서 사람과 자연스럽게 상호작용하는 지능형 Agent를 구현합니다. • AI 기술을 게임 개발과 서비스는 물론 다양한 산업 분야에 적용하여 제작…",
     "hasDesc": true
   },
@@ -13677,7 +13778,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We’re looking for a talented and driven Assistant Producer to join our passionate production team and contribute to our upcoming unannounced projects! The Assistant Producer role is dedicated to proactively managing the creation and tracking of submission schedules and support production. As part of the Production team, you…",
     "hasDesc": true
   },
@@ -13704,7 +13805,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This position is Paris-based, with relocation support available. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered…",
     "hasDesc": true
@@ -13730,18 +13831,19 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000+ people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 8 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Growth team is a transversal entity aiming to scale any product we build. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn applications into global hits. With over 150 experts, we operate…",
     "hasDesc": true
   },
   {
     "id": "ab-voodoo-77321740-4d37-42ac-9065-4ff51b54cac8",
-    "title": "Data Analyst - Publishing - CHINA",
+    "title": "Senior Data Analyst - Publishing - CHINA",
     "company": "Voodoo",
     "locations": [
+      "Shanghai",
       "Beijing"
     ],
-    "remote": false,
+    "remote": true,
     "rkind": null,
     "salary": null,
     "posted": "2026-11-24",
@@ -13750,18 +13852,18 @@ window.JOBS = [
     "site": "voodoo.io",
     "industry": "gamedev",
     "role": "Аналитика",
-    "grade": null,
+    "grade": "Senior",
     "spec": null,
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
-    "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This position is Beijing based. TEAM Our Gaming team is made up of hybrid-casual, casual and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing and launching new hit games, whilst our 'Live' games team…",
+    "seen": "2026-12-25",
+    "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This is a remote position; if you are based in Beijing, you will opt for a hybrid work arrangement. TEAM Our Gaming team is made up of hybrid-casual, casual and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating…",
     "hasDesc": true
   },
   {
     "id": "ab-voodoo-ca5d376f-2d8f-46b3-bf3d-1cfe1945dc68",
-    "title": "3D美术设计师 - Puzzle 游戏 - 中国",
+    "title": "资深3D美术设计师 - Puzzle 游戏 - 中国",
     "company": "Voodoo",
     "locations": [
       "Beijing",
@@ -13782,7 +13884,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家2013年创立于巴黎的消费科技公司，我们的使命只有一个：用娱乐点亮世界。如今我们拥有1000多名员工，年收入超过10亿美元，并持续盈利。旗下游戏和应用累计下载量已突破80亿次，每月活跃用户超过2亿，使 Voodoo 成为全球下载量排名第三的移动发行商，仅次于 Google 和 Meta。一路走来，我们先后获得了高盛（Goldman Sachs）、腾讯（Tencent）和 GBL 的投资。 工作地点：北京（成都可协商），需全职到岗办公。 团队介绍 Voodoo 游戏团队汇聚了混合休闲、休闲和中重度游戏领域的专家。其中，“Core ”游戏团队与全球内部及外部工作室合作，创造、开发并发行新的爆款游戏；“Live” 游戏团队则专注于提升现有成功产品的长线运营。 我们正在国内组建一支全新的内容研发团队，负责 Voodoo 正在运营中的爆款休闲益智游戏。团队小而精，由主策划、关卡策划、资深 Unity 开发和 3D 美术组成，并与 Voodoo 欧洲成熟的项目团队紧密协作，共享美术风格、工具和经验。团队将从新障碍物和新关卡做起，随着团队成长，逐步承担长线运营内容和关卡类活动的研发，目标是发展成为一个独立的内部工作室。 岗位职责 作为团队的 3D 美术设计师，你将在游戏现有美术风格的基础上，制作数百万玩家每天看到并破解的新障碍物和关卡元素。 1. 为新的玩法障碍物和关卡元素制作风格化 3D 模型、贴图和材质； 2. 确保所有元素在手机端具备良好的辨识度和视觉表现力； 3. 与现有美术风格保持一致，并在新内容需要时进行延展； 4. 与团队开发配合，在…",
     "hasDesc": true
   },
@@ -13810,7 +13912,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家2013年创立于巴黎的消费科技公司，我们的使命只有一个：用娱乐点亮世界。如今我们拥有1000多名员工，年收入超过10亿美元，并持续盈利。旗下游戏和应用累计下载量已突破80亿次，每月活跃用户超过2亿，使 Voodoo 成为全球下载量排名第三的移动发行商，仅次于 Google 和 Meta。一路走来，我们先后获得了高盛（Goldman Sachs）、腾讯（Tencent）和 GBL 的投资。 工作地点：北京（成都可协商），需全职到岗办公。 团队介绍 Voodoo 游戏团队汇聚了混合休闲、休闲和中重度游戏领域的专家。其中，“Core ”游戏团队与全球内部及外部工作室合作，创造、开发并发行新的爆款游戏；“Live” 游戏团队则专注于提升现有成功产品的长线运营。 我们正在国内组建一支全新的内容研发团队，负责 Voodoo 正在运营中的爆款休闲益智游戏。团队小而精，由主策划、关卡策划、资深 Unity 开发和 3D 美术组成，并与 Voodoo 欧洲成熟的项目团队紧密协作，共享代码、工具和经验。团队将从新障碍物和新关卡做起，随着团队成长，逐步承担长线运营内容和关卡类活动的研发，目标是发展成为一个独立的内部工作室。 岗位职责 作为游戏开发工程师，你将在游戏现有的 Unity 代码基础上，开发新的解谜机制、障碍物和工具，支撑数百万玩家每天挑战的关卡。 1. 使用 Unity 和 C# 实现新的解谜机制和障碍物； 2. 开发关卡编辑器及内容工具，帮助关卡策划更高效地制作和测试关卡； 3. 配合关卡策划和产品团队，支持关卡迭代与难度调优； 4.…",
     "hasDesc": true
   },
@@ -13836,7 +13938,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for an Analytics Engineer, Finance to join our Finance team in Barcelona, Spain, on a hybrid basis, working 3 days a week from our hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. Show us the money! As the Finance team, we’re number crunchers with top-notch analytical and reporting skills. As a shared service, we get to work with all of…",
     "hasDesc": true
   },
@@ -13862,7 +13964,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is looking for a Principal Software Engineer (Unity) to join the WWE Champions team in Bangalore! At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. WWE Champions is our ultimate and unique RPG puzzle match game featuring WWE superstars and legends across mobile and PC platforms. WWE Champions is the most downloaded WWE game to date, with a highly engaged and…",
     "hasDesc": true
@@ -13890,7 +13992,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT THE POSITION As the Associate Influencer Marketing Manager, you will play a key role in working with influencers and content creators across major online platforms (Twitch, YouTube, TikTok, etc.) to support global marketing and communication campaigns for Digital Extremes’ games, including Warframe and Soulframe. With a Global focus, develop relationships with influencers and content creators, research and explore new and creative opportunities to work with them, and, where appropriate, partner with agencies and regional teams for global campaigns. RESPONSIBILITIES • Develop strategic influencer marketing plans, activations, media buys and partnerships through paid, earned and owned…",
     "hasDesc": true
@@ -13920,7 +14022,7 @@ window.JOBS = [
       "C#",
       "Spine"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -13946,7 +14048,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -13972,7 +14074,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -13996,7 +14098,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -14023,7 +14125,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -14051,7 +14153,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -14079,7 +14181,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于我们 我们以玩家体验为核心，用高品质的场景创作为全球玩家带来沉浸式体验。你将与美术、策划、程序等多团队紧密协作。我们鼓励大胆创想和持续学习，期待富有热情的你加入！ 岗位职责 • 负责游戏内环境与场景的地编美术工作，根据策划及视觉需求进行搭建； • 优化场景资源，提升性能并保证美术品质，协助完成部分工具的简单制作或流程优化； • 与策划、美术、程序等多岗位协作，保障场景相关需求高效落地和完整呈现； • 关注游戏体验与美术效果，根据测试与反馈持续优化场景表现； • 跟踪行业美术发展趋势，积极总结和沉淀优秀的地编方法与流程。 任职要求 • 本科及以上学历，2年以上游戏项目环境美术/场景地编相关工作经验； • 拥有至少半年以上Unreal Engine 5（UE5）项目场景搭建及资源整合经验，能独立完成场景布局和氛围营造； • 精通常用3D建模/贴图工具（如3ds Max、Maya、Blender、Substance等），具备美术基础和空间构成能力； • 熟悉主流引擎（如Unity等）环境搭建及资源整合流程者优先； • 有性能优化意识，能根据需求调整资源以提升交付品质和运行效率； • 能高效协同多岗位共同推进项目目标； 加分项 • 拥有一年以上Unreal Engine 5（UE5）项目场景地编经验或参与过UE5大型游戏项目者加分； • 熟悉PBR流程、地编工具或关卡编辑器，有相关插件或工具开发经验； • 有国际化、多文化团队协作经验； • 英语口语流利，能阅读或编写英文技术文档。 用工性质：与专业人事服务公司FESCO Adecco签订劳动合同 For this role…",
     "hasDesc": true
   },
@@ -14105,7 +14207,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "我们正在寻找能够高效产出高质量角色设计，并快速融入团队流程的执行型设计师。 作为一名角色设计师（Contract），你将加入拳头，基于既定美术风格与设计方向，负责角色概念设计与细化，与原画、3D及技术团队紧密协作，确保设计具备良好的可落地性与稳定的交付质量。该岗位更侧重专业能力、执行效率与协作能力，适合具备成熟产出能力的设计师。 📌 岗位职责 角色设计执行 • 根据既定风格与需求，完成角色设计 • 独立完成从草图 → 细化 → 完整设定的设计流程 • 在明确方向下进行设计延展与细节补充，保证设计质量与一致性 设计落地与支持 • 输出清晰规范的设计稿（结构、材质、细节说明等），支持3D制作 • 与3D角色美术、动画及TA协作，确保设计具备可实现性 • 根据反馈快速迭代设计方案，满足制作与项目需求 规范执行与质量控制 • 遵循项目美术风格与设计规范 • 在设计中合理控制复杂度 • 保持稳定的设计质量与产出节奏 协作与沟通 • 与内部团队高效沟通，准确理解需求并快速执行 • 根据反馈进行调整与优化 • 在多任务环境下合理安排工作优先级 任职要求 • 3年以上游戏角色设计经验，有完整项目经验优先 • 扎实的美术基础（人体结构、透视、造型、色彩） • 具备良好的角色设计能力，能够快速适应既定风格 • 熟练使用 Photoshop（或同类工具），具备稳定产出能力 • 能独立完成完整设计流程（草图 → 精细设定） • 理解基础3D制作流程，具备“设计可落地”意识 • 良好的执行力与时间管理能力，能在周期内稳定交付 • 良好的沟通能力，能够高效响应反馈 加分项 •…",
     "hasDesc": true
   },
@@ -14134,7 +14236,7 @@ window.JOBS = [
       "JavaScript",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Location: Cambridgeshire, UK - This position offers flexible working options, including predominantly remote work. Applicants should be based (or willing to relocate) within a comfortable commuting distance of our office to attend onsite as required. Do you want to build systems that millions of players depend on every day without necessarily knowing they exist? Our Player Platform organisation is the foundation that powers all things RuneScape. From the moment a player logs in to the moment they complete a purchase, our teams own the technology that makes it work. We're looking for Full Stack Engineers to join our Player Platform team - you'll work across Java backends, React frontends…",
     "hasDesc": true
   },
@@ -14164,7 +14266,7 @@ window.JOBS = [
       "Kotlin",
       "Swift"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -14194,7 +14296,7 @@ window.JOBS = [
       "SQL",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -14219,7 +14321,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -14242,7 +14344,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Community Manager to build strong relationships with Star Trek™ Fleet Command players and keep them informed, heard, and engaged. You will work on a hybrid basis in our Barcelona hub. This is a highly player-facing role. At its core, you will spend time engaging directly with players in Discord and crafting clear, timely communications for the community. You will work with internal teams to gather accurate information, turn it into useful player communications, and bring player feedback back to the people who can act on it. You will help players understand what is happening in the game, give them meaningful ways to participate, and make sure their perspectives are…",
     "hasDesc": true
   },
@@ -14265,7 +14367,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a Community Marketing Manager to join our Pokémon GO team in Bangalore on a hybrid basis! Niantic Games, now part of Scopely, builds innovative, real-world gaming experiences that inspire movement, exploration, and social connection. Niantic Marketing drives community-focused initiatives for our global audience of tens-of-millions of users, demonstrating key partnerships and creative campaigns that reflect the spirit of our company's mission. We believe in making games players love to play, while pushing the boundaries of location-based and AR experiences on mobile. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work…",
     "hasDesc": true
   },
@@ -14293,7 +14395,7 @@ window.JOBS = [
       "Kotlin",
       "Swift"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely’s Security team is seeking a Senior Client Security Engineer to establish a new client security function supporting our operations in China. Based in our Tokyo office, this role will focus on developing and implementing security best practices across the region. Professional proficiency in both Mandarin and English is required. You will design and ship client/server-side protections for large-scale mobile games, combat sophisticated cheating ecosystems, and help ensure fair play for tens of millions of players. What You Will Do • Build, and grow the Client Security team in China, setting China specific technical direction, and operational best practices. • Design, implement, and…",
     "hasDesc": true
   },
@@ -14318,7 +14420,7 @@ window.JOBS = [
     "payMin": 125000,
     "payMax": 155000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in… We are looking for a Senior Growth Marketing Manager who will be at the forefront of shaping and executing our growth strategy across various user acquisition channels, re-engagement tactics, and ad monetization efforts. Leveraging their expertise in data-driven decision-making, cross-functional collaboration, and strategic…",
     "hasDesc": true
   },
@@ -14344,7 +14446,7 @@ window.JOBS = [
     "payMax": 120000,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Field Marketing Manager, Americas who is organized, relationship-driven, and results-focused to join our Regional Marketing team at Xsolla Global Headquarters in Los Angeles, California. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to turn a calendar of 70+ industry conferences, trade shows, Xsolla Connects, and partner events across the U.S., Canada, and LATAM into meetings, leads, and pipeline for Business Development. Strong project management, communication, and content skills are essential, along with experience in B2B, field, or event marketing, ideally in gaming or…",
     "hasDesc": true
   },
@@ -14393,7 +14495,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new hit games, whilst our 'Live' games team focuses on delivering higher…",
     "hasDesc": true
   },
@@ -14420,7 +14522,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Paper.io 2, alongside popular apps such as BeReal and Wizz. TEAM We are looking for a Technical Artist with strong Unity experience to help make the game feel more satisfying, polished, and modern. Your mission will be to improve one of our legacy game’s visual feedback, animations, VFX, transitions, impact moments, rhythm, and…",
     "hasDesc": true
@@ -14446,7 +14548,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this high-potential game up to the successful and…",
     "hasDesc": true
@@ -14476,7 +14578,7 @@ window.JOBS = [
       "C++",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for an Engineering Manager, Client (Unity) to join our new unannounced project in Barcelona, Spain to work on a hybrid basis 3 times a week. We can support with visa sponsorship and relocation support At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a distributed team of game enthusiasts who are developing, publishing, and innovating in the mobile games industry, connecting millions of people around the world every day We embrace AI-forward development practices and expect our engineers to be curious…",
     "hasDesc": true
   },
@@ -14501,7 +14603,7 @@ window.JOBS = [
     "payMin": 90000,
     "payMax": 105000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is looking for a Senior Associate Product Marketing Manager to join our Monopoly GO! Game in Culver City on a hybrid basis, working 2 days a week from the hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. Monopoly GO! is a worldwide phenomenon, reaching tens of millions of players worldwide. This role is an opportunity to be part of a world-class team of…",
     "hasDesc": true
@@ -14532,7 +14634,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a Senior Graphics Engineer. This role can be based remotely in the UK, Ireland, Portugal, Spain or from our Barcelona hub on a hybrid basis. If you're open to working in any of these locations, there's no need to apply more than once. We'll discuss location preferences during the hiring process. We can support with visa sponsorship from any location. We are looking for strong rendering expertise and a passion for delivering high-quality, high-performance visuals. You will work on real-time rendering features and optimizations that help our game look and run its best across a wide range of devices. We are in the early stages of development on an ambitious, unannounced…",
     "hasDesc": true
   },
@@ -14560,7 +14662,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are looking for a Senior Graphics Engineer in Ireland, UK, Spain, or Portugal in a hybrid or remote basis. We can support with visa sponsorship from any location. We are looking for strong rendering expertise and a passion for delivering high-quality, high-performance visuals. You will work on real-time rendering features and optimizations that help our game look and run its best across a wide range of devices. We are in the early stages of development on an ambitious, unannounced, cross-platform Strategy/MMO title, creating a team of talented and passionate game makers to join us on this exciting journey! At Scopely, we care deeply about what we do and want to inspire play, every day —…",
     "hasDesc": true
@@ -14589,7 +14691,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Server Engineer (Performance) to join a new truly unique multiplayer strategy game in Barcelona on a hybrid basis or remotely in the UK, Ireland, Portugal, and the rest of Spain. If you're open to working in any of these locations, there's no need to apply more than once. We'll discuss location preferences during the hiring process. We can support with visa sponsorship from any location. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing…",
     "hasDesc": true
   },
@@ -14621,7 +14723,7 @@ window.JOBS = [
       "Blender",
       "Houdini"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Technical Artist to join our new unannounced project in Barcelona, Spain to work on a hybrid basis 3 times a week. We can support with visa sponsorship and relocation support. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a distributed team of game enthusiasts who are developing, publishing, and innovating in the mobile games industry, connecting millions of people around the world every day. We are in the development stages of one of our new unannounced projects. We are looking for…",
     "hasDesc": true
   },
@@ -14646,7 +14748,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We're looking for an experienced and passionate Level Designer to bring their creativity and expertise to an exciting, unannounced project! This is a fantastic opportunity to join a studio renowned for creating acclaimed titles such as the Sniper Elite series and BAFTA-winning Atomfall. Your role is to create game levels and…",
     "hasDesc": true
   },
@@ -14671,7 +14773,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We're looking for a passionate Senior Level Designer to bring their creativity and expertise to an exciting, unannounced project! This is a fantastic opportunity to join a studio renowned for creating acclaimed titles such as the Sniper Elite series and BAFTA-winning Atomfall. Your role is to create game levels and implement…",
     "hasDesc": true
   },
@@ -14701,7 +14803,7 @@ window.JOBS = [
       "Blender",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in... You possess a combination of strong technical ability, a thorough understanding of art pipelines across modeling, animation and VFX, and a passion for tools and pipelines development and innovation, including optimizing the use of AI. You also have the ability to contribute to VFX production. You are adaptable, you like…",
     "hasDesc": true
   },
@@ -14727,7 +14829,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -14751,7 +14853,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -14777,7 +14879,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is seeking a technically rigorous Finance Engineer to join the team behind MONOPOLY GO!, one of the fastest-growing mobile games in the world. This is a rare opportunity to sit at the intersection of finance and engineering inside a dynamic, rapidly scaling global gaming company — building the systems, pipelines, and automation that the game's finance organization runs on. The role is based in Culver City, CA, on a hybrid basis. MONOPOLY GO! is a global phenomenon and the biggest mobile game launch in history, captivating millions of players worldwide. In this role you will own the technical backbone of Product Finance for MONOPOLY GO!: the data models behind OpEx reporting, the…",
     "hasDesc": true
   },
@@ -14807,7 +14909,7 @@ window.JOBS = [
       "Swift",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is seeking a highly motivated Software Engineer (Ad Tech) to join our Playgami team in Barcelona on a hybrid basis! At Scopely, we care deeply about what we do and want to encourage play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Playgami is building the best SaaS gaming platform ever! The team strives to build the world’s best products for game production, operation, and insights, powering many award-winning, loved-by-millions…",
     "hasDesc": true
@@ -14832,7 +14934,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who we are: Let's have fun shaping your future! We are Socialpoint, a world-renowned mobile game studio proudly part of the Zynga & Take-Two Interactive family. We’re the creators of hits like Dragon City, Two Dots, Top Troops, and Monster Legends, loved by hundreds of millions of players around the globe.We craft the best social games, bringing joy from Barcelona to the world. Now, we want to bring the world to Barcelona! At Socialpoint, work and play intertwine seamlessly, and we celebrate the diversity that makes us stronger. No matter who you are or where you’re from, you’re welcome here. Join us for a future where making games is as thrilling as playing them! About the Role Spend more…",
     "hasDesc": true
   },
@@ -14856,7 +14958,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. Foundation Model Evaluation 팀은 우리 파운데이션 모델과 글로벌 프론티어 LLM을 다각도로 진단하여, 모델 개발의 방향성을 데이터에 기반해 제시하는 역할을 합니다. 벤치마크는 측정 축이 다양하고 점수만으로는 모델의 실질 역량을 판별하기 어렵기 때문에, 우리는 모델이 실제로 어디서 강하고 약한지를 깊이 있게 분석하고 그 결과를 모델 개선으로 연결하는 평가 체계를 구축합니다. 글로벌 프론티어가 주목하는 표준 벤치마크와 실제 사용 맥락을 반영한 자체 평가셋을 함께 운영하며 모델 동향을 추적합니다. 평가 결과를 모델·데이터팀과 공유하여 기술 로드맵과 데이터 전략 수립에 직접 기여합니다. 우리 팀과 함께할 미션을 소개합니다. Foundation Model Evaluation 팀의 Engineer로서 하게 될 일은 다음과 같습니다: • 우리…",
     "hasDesc": true
@@ -14883,7 +14985,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -14909,7 +15011,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Ready to build the football moments players remember in Top Goal? We’re looking for the next engineering superstar to join our Top Goal team, and we need YOU! As a Junior Gameplay Engineer, you’ll work side by side with the rest of the team to build new football mechanics for the game, and you’ll see your work go live in matches played by fans around the world. WHAT YOU’LL DO: • Develop high quality pragmatic solutions to challenging problems within the performance constraints of real-time multiplayer gameplay • Design, architect and implement exciting new football mechanics in Unity Engine with C# • Collaborate closely with game teams to develop realistic, believable, and sensational…",
     "hasDesc": true
   },
@@ -14933,7 +15035,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "THE DIFFERENCE YOU’LL MAKE: Building a successful mobile game is hard. Keeping it successful for 16 years is an entirely different challenge. Top Eleven has become a global leader in football management gaming with over 300 million registered players and a passionate community that continues to shape its evolution. We’re looking for a Senior Product Manager who sees opportunity in that challenge. Someone who can uncover new growth opportunities, rethink established systems and balance innovation with what players already love. You’ll have the opportunity to make meaningful product decisions that shape the experience of millions of football fans around the world. WHO YOU’LL WORK WITH: •…",
     "hasDesc": true
@@ -14958,7 +15060,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "/",
     "hasDesc": true
   },
@@ -14984,7 +15086,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Are you an experienced data scientist who likes digging into complex data and turning what you find into strategies that shape business decisions? If so, then you are in the right place! We are looking for a driven Data Scientist to join our Analytics team and play a pivotal role in various phases, including: identifying business opportunities that can be tackled by Data Science, defining the goal and formalizing the problem, collaborating with other team members to develop solutions, implementing these solutions, and analyzing results to further understand the business impact. WHAT YOU’LL DO: • Perform A/B tests and causal inference analyses in PvP games. Be involved in research and…",
     "hasDesc": true
   },
@@ -15007,7 +15109,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Ready to turn your passion for gaming into legendary community experiences? If connecting players is your main quest, you are at the right place. We are looking for a Senior Community Manager to shape the community strategy for Top Goal, lead player-centric initiatives, and champion our players worldwide. If you love turning player insights into action, driving meaningful engagement, and collaborating with a multidisciplinary team to shape the future of gaming, let’s connect! THE DIFFERENCE YOU’LL MAKE: • You’ll shape how players connect with our games and each other. You’ll own the community strategy, turn player sentiment and feedback into actionable insights that drive user-centric…",
     "hasDesc": true
   },
@@ -15030,7 +15132,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 8 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Growth team is a transversal entity aiming to maximize and deliver the potential of any mobile product. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn applications into global hits. With…",
     "hasDesc": true
   },
@@ -15056,7 +15158,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Lead Product Analyst to join our new unannounced project in Barcelona, Spain, on a hybrid basis, working 3 days a week from the hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. We are in development stages on an ambitious, unannounced, cross-platform Strategy/MMO title, creating a team of talented and passionate game makers to join us on…",
     "hasDesc": true
   },
@@ -15083,7 +15185,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Game Security Engineer to join the team developing an unannounced AAA cross-platform game remotely in the US or Hybrid in our Culver City office. In this role, you will build and improve the security systems that protect our game and its players from cheating, tampering, automation, and other forms of abuse. You will work across prevention, detection, investigation, and response by developing client-side protections, analyzing real-world cheats, improving telemetry, and helping the development team design systems that are resilient against attack. This is a senior individual-contributor position. You will own substantial technical features and investigations…",
     "hasDesc": true
   },
@@ -15109,7 +15211,7 @@ window.JOBS = [
       "Python",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU Xsolla seeks a technically strong Security Engineer with a focus on vulnerability management to join a new security team during a critical build-out phase. You own the vulnerability management lifecycle across our infrastructure, cloud, container and application estate: from discovery and prioritization to validated findings, ready-to-apply fixes and verified closure. We are not looking for someone who forwards scanner reports. We are looking for an engineer who can independently confirm that a vulnerability is real and exploitable in our environment, understand its root cause, and come to the development or infrastructure team with a concrete, tested solution: a patch plan, a…",
     "hasDesc": true
   },
@@ -15137,7 +15239,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who We Are: Ghost Story Games is a self-publishing game development studio founded by Ken Levine (Creative Director of System Shock 2, Bioshock, and Bioshock Infinite) and former Irrational Games developers. The studio’s mission is to create narrative-driven experiences rooted in immersive world building and gameplay. The Challenge Ghost Story Games is seeking a talented remote Engineering Manager to join us on Judas, the highly anticipated game led by Ken Levine (System Shock 2, BioShock series). Unique in its bold, creative vision, Judas is also built upon novel technology by which the visual world, gameplay, and story unfolds in meaningful, dynamic ways. The result is a significant and…",
     "hasDesc": true
@@ -15166,7 +15268,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are: Ghost Story Games is a self-publishing game development studio founded by Ken Levine (Creative Director of System Shock 2, Bioshock, and Bioshock Infinite) and former Irrational Games developers. The studio’s mission is to create narrative-driven experiences rooted in immersive world building and gameplay. The Challenge Ghost Story Games is seeking a talented remote Principal Game AI Engineer to join us on Judas, the highly anticipated game led by Ken Levine (System Shock 2, BioShock series). Unique in its bold, creative vision, Judas is also built upon novel technology by which the visual world, gameplay, and story unfolds in meaningful, dynamic ways. The result is a…",
     "hasDesc": true
   },
@@ -15191,7 +15293,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who We Are: Ghost Story Games is a self-publishing game development studio founded by Ken Levine (Creative Director of System Shock 2, Bioshock, and Bioshock Infinite) and former Irrational Games developers. The studio’s mission is to create narrative-driven experiences rooted in immersive world building and gameplay. The Challenge Ghost Story Games is seeking a talented Senior Level Artist to join us on Judas, the highly anticipated game led by Ken Levine (System Shock 2, BioShock series). Unique in its bold, creative vision, Judas is also built upon novel technology by which the visual world, gameplay, and story unfolds in meaningful, dynamic ways. The result is a significant and personal…",
     "hasDesc": true
   },
@@ -15215,7 +15317,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are Kolibri Games - a mobile games developer from Berlin. We believe that with the best people, we can make games that players will enjoy for years to come. Our games have defined the idle genre, and bring enjoyment to hundreds of millions of players all around the world. This is possible due to the talented people who make us who we are. ‘Kolibris’, as we call ourselves, are on a mission to continue making great games and we're looking for new talent to join our team. We strive to offer you a fair recruitment process and a great candidate experience, as well as a friendly environment to work in, with plenty of opportunities to learn and grow. Senior Product Manager, LiveOps – Idle Bank…",
     "hasDesc": true
   },
@@ -15238,7 +15340,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Animoca Brands Animoca Brands Corporation Limited (ACN: 122 921 813) is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It has received broad industry and market recognition including Fortune Crypto 40, Top 50 Blockchain Game Companies 2025, Financial Times’ High Growth Companies Asia-Pacific, and Deloitte Tech Fast. Animoca Brands is recognized for building platforms such as Moca Network, Minds by Animoca Brands, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing services to help Web3 companies launch and grow; and investing in frontier…",
     "hasDesc": true
   },
@@ -15265,7 +15367,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家总部位于巴黎的移动游戏与应用公司，成立于 2013 年，是全球超休闲品类的头部发行商。旗下有 Paper.io http://Paper.io、Mob Control、Hole.io http://Hole.io、Helix Jump、Aquapark.io http://Aquapark.io 等全球爆款游戏，以及 BeReal、Wizz 等热门社交应用。公司拥有 1000+ 名员工，累计下载量超过 80 亿次，活跃用户超过 2 亿。 我们正在中国组建创意团队，与巴黎的试玩策略、营销买量团队直接协作。这个岗位是中国团队的首位试玩开发，负责 Mob Control 等核心产品的 2D/3D 试玩广告。 岗位职责 1. 根据创意 brief，独立开发 2D/3D 试玩广告（H5），从玩法原型做到最终交付，能独立攻克复杂 3D 玩法。 2. 与巴黎试玩策略团队协作，按反馈快速迭代。 3. 适配主流广告平台规范，优化包体和性能。 4. 沉淀可复用的模板和工具，用 AI 提升开发效率。 任职要求 1. 有多年游戏客户端、H5 小游戏或试玩广告开发经验，有在广告平台上线投放过的试玩作品，以作品和实际能力为准。 2. 精通 JavaScript / TypeScript，熟悉 HTML5、Canvas、WebGL。 3. 有 3D 试玩或 3D H5 游戏开发经验，熟练使用 Cocos Creator 或 Three.js 等 H5 引擎。 4. 熟悉主流广告平台的试玩规范，有包体压缩、资源加载、内存和渲染优化经验。 5. 有 AI…",
     "hasDesc": true
   },
@@ -15293,7 +15395,7 @@ window.JOBS = [
       "C#",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家总部位于巴黎的移动游戏与应用公司，成立于 2013 年，是全球超休闲品类的头部发行商。旗下有 Paper.io http://Paper.io、Mob Control、Hole.io http://Hole.io、Helix Jump、Aquapark.io http://Aquapark.io 等全球爆款游戏，以及 BeReal、Wizz 等热门社交应用。公司拥有 1000+ 名员工，累计下载量超过 80 亿次，活跃用户超过 2 亿。 团队介绍 增长（Growth）团队是 Voodoo 的跨职能团队，负责用户获取（营销买量）、创意素材制作、变现和相关技术能力，拥有 150+ 位专家，覆盖超休闲、混合变现、纯内购等多种游戏类型。 创意组负责制作带来用户增长的营销素材。每个游戏的增长小组里，引擎素材设计师、视频设计师和游戏开发者协作，共同为全球投放供给素材。 为什么加入我们 - 中国创意团队的早期核心成员：参与从零搭建团队、流程和工具，成长空间大 - 与巴黎总部直接协作：和总部创意、UA 团队一起工作，接触全球一线的素材方法论和投放数据 - 作品服务全球头部产品：你做的素材会在 AppLovin、TikTok、Meta、Google 等平台面向全球用户投放 - AI 工具投入大：内部有专门的 AI 素材工具平台，鼓励用 AI 提升产量和质量 - 混合办公，节奏健康：结果导向，不内卷 岗位职责 - 修改游戏已有的 Unity 工程，重新调整场景、关卡，创作玩法变体，进行数据测试，服务 20+ 款在投产品 -…",
     "hasDesc": true
   },
@@ -15320,7 +15422,7 @@ window.JOBS = [
       "Unity",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家总部位于巴黎的移动游戏与应用公司，成立于 2013 年，是全球超休闲品类的头部发行商。旗下有 Paper.io http://Paper.io、Mob Control、Hole.io http://Hole.io、Helix Jump、Aquapark.io http://Aquapark.io 等全球爆款游戏，以及 BeReal、Wizz 等热门社交应用。公司拥有 1000+ 名员工，累计下载量超过 80 亿次，活跃用户超过 2 亿。 团队介绍 增长（Growth）团队是 Voodoo 的跨职能团队，负责用户获取（营销买量）、创意素材制作、变现和相关技术能力，拥有 150+ 位专家，覆盖超休闲、混合变现、纯内购等多种游戏类型。 为什么加入我们 - 中国创意团队的早期核心成员：参与从零搭建团队、流程和工具，成长空间大 - 与巴黎总部直接协作：和总部创意、UA 团队一起工作，接触全球一线的素材方法论和投放数据 - 作品服务全球头部产品：你做的素材会在 AppLovin、TikTok、Meta、Google 等平台面向全球用户投放 - AI 工具投入大：内部有专门的 AI 素材工具平台，鼓励用 AI 提升产量和质量 - 灵活办公，节奏健康：结果导向，不内卷 岗位职责 - 为 Voodoo 旗下手游制作海外营销视频，从分镜到制作成片 - 利用游戏录屏、动画素材、达人 / UGC 和 AI 素材，创作不同视频开头、不同叙事和多种表达形式 - 使用AI，生成新的视频内容 - 每天关注素材数据（消耗、IPM、CTR…",
     "hasDesc": true
   },
@@ -15348,7 +15450,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "关于 VOODOO Voodoo 是一家总部位于巴黎的移动游戏与应用公司，成立于 2013 年，是全球超休闲品类的头部发行商。旗下有 Paper.io http://Paper.io、Mob Control、Hole.io http://Hole.io、Helix Jump、Aquapark.io http://Aquapark.io 等全球爆款游戏，以及 BeReal、Wizz 等热门社交应用。公司拥有 1000+ 名员工，累计下载量超过 80 亿次，活跃用户超过 2 亿。 团队介绍 增长（Growth）团队是 Voodoo 的跨职能团队，负责用户获取（营销买量）、创意素材制作、变现和相关技术能力，拥有 150+ 位专家，覆盖超休闲、混合变现、纯内购等多种游戏类型。 创意组负责制作带来用户增长的营销素材。Mob Control 的 3D 视频已有成熟的 UE 母版工程和 UE 负责人支持，入职后可以快速上手。 为什么加入我们 - 中国创意团队的早期核心成员：参与从零搭建团队、流程和工具，成长空间大 - 与巴黎总部直接协作：和总部创意、UA 团队一起工作，接触全球一线的素材方法论和投放数据 - 作品服务全球头部产品：你做的素材会在 AppLovin、TikTok、Meta、Google 等平台面向全球用户投放 - AI 工具投入大：内部有专门的 AI 素材工具平台，鼓励用 AI 提升产量和质量 - 灵活办公，节奏健康：结果导向，不内卷 岗位职责 - 用 UE 为 Voodoo 旗下手游（以 Mob Control 为主）制作 3D…",
     "hasDesc": true
   },
@@ -15371,7 +15473,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Technical Project Manager to join our Global team in Barcelona on a flexible hybrid basis! At Scopely, we care deeply about what we do and want to inspire play every day—whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers developing, publishing and innovating within the mobile games industry, connecting millions of people around the world every day. The team works across Scopely’s portfolio to support data-informed decision-making, operational effectiveness and the delivery of scalable technical solutions. It collaborates closely with Product…",
     "hasDesc": true
   },
@@ -15396,7 +15498,7 @@ window.JOBS = [
     "payMin": 80300,
     "payMax": 91250,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in… The key function of the Manager, Quality Assurance is to serve as a strategic QA leader across multiple QA teams within the department. They collaborate with Senior QA leadership, development, and production to actively champion change and drive QA transformation to meet departmental goals and objectives. The Manager…",
     "hasDesc": true
   },
@@ -15420,7 +15522,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT US Gismart is a value-driven mobile app developer with a strong presence in the Health & Wellness, Utilities, and Music app markets. We have recently achieved a significant milestone of over 1 billion downloads worldwide, taking a step toward our mission of cultivating the well-being of people worldwide. With headquarters in London, UK, Gismart is a dynamic global company with a reach extending across Europe and far beyond. Our team consists of 400+ professionals who bring diversity, creativity, innovation, and relentless drive to the company. Gismart unites professionals from diverse backgrounds in entertainment, music, and tech, allowing us to play to each other’s strengths and…",
     "hasDesc": true
   },
@@ -15448,7 +15550,7 @@ window.JOBS = [
       "Python",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Job Overview Server Core team develops and maintains critical core services. We work on code that handles game clusters, manages game realm connectivity, stores player data, manages player inventory and assets, distributes game sessions in the most optimized way, and integrates server with external services. Given the large number of concurrent players, our work is important for ensuring stability, and a smooth gaming experience. As a cohesive team, we value cooperation and problem-solving. If you're passionate about high-load systems and want to shape the future of a globally connected game, we would love to hear from you! Reports to Server Core Lead What will you do? • Own complex…",
     "hasDesc": true
   },
@@ -15473,7 +15575,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -15496,7 +15598,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Technical Product Manager to join our unannounced project in Barcelona on a hybrid basis or at any of our remote locations in the UK, Portugal, and Ireland. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. We are in the early stages of development on an ambitious, unannounced, cross-platform Strategy/MMO featuring a well-known IP. You have the…",
     "hasDesc": true
   },
@@ -15519,7 +15621,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "You’re invited to Dream Games Career Days! If you are a 4th-year university student, take your first step into the mobile gaming industry. Join our event to discover how our engineering teams leverage AI in the game development process and gain valuable insights into their engineering practices. You will also have the opportunity to gain hands-on experience and explore our new grad positions. This event will be held on 27th March at Four Seasons Hotel Bosphorus. We are pleased to host with accommodation and arrange travel for those joining us from outside Istanbul. Fill out the application form and ensure that you complete your application by the 4th of January. Protecting your privacy and…",
     "hasDesc": true
   },
@@ -15542,7 +15644,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "You’re invited to Dream Games Career Days! If you are a 4th-year university student, take your first step into the mobile gaming industry. Join our event for an opportunity to gain global insights from our product and marketing teams. In this event, you will also get some hands-on experience and explore our new grad positions. This event will be held on 20th March at Four Seasons Hotel Bosphorus. We are pleased to host with accommodation and arrange travel for those joining us from outside Istanbul. Fill out the application form and ensure that you complete your application by the 4th of January. Protecting your privacy and the security of your data is a top priority for Dream Games. We…",
     "hasDesc": true
   },
@@ -15568,7 +15670,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Job Overview Wargaming is looking for a proactive, excited and determined Product Analyst to join WoT Analytics team. In this role, you'll work at the intersection of data, product strategy, and business impact, transforming complex questions into actionable insights that directly influence product direction, user experience, and business outcomes. You'll lead end-to-end analytical projects, partner closely with Product, Engineering, Design, and Business teams, and become a trusted advisor on everything from product performance to user behavior to monetization optimization. Your work will directly support decision-making processes across the organization. What will you do? • Lead…",
     "hasDesc": true
   },
@@ -15596,7 +15698,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
@@ -15619,7 +15721,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Easybrain is looking for a Junior User Acquisition Manager who has experience working at Deloitte, KPMG, PwC or EY and is eager to launch user acquisition campaigns worldwide, execute marketing initiatives, and contribute to the growth of our projects. We believe that a background in audit provides a strong foundation for success in User Acquisition, thanks to its emphasis on analytical thinking, data-driven decision-making, attention to detail, and working with large datasets. Responsibilities: - Own and execute Easybrain's mobile user acquisition strategy across multiple advertising networks; - Work with data sets to create and optimize campaigns, and target users based on performance…",
     "hasDesc": true
   },
@@ -15644,7 +15746,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Easybrain is looking for a skilled User Acquisition Manager, to acquire users for iOS/Android games through different mobile advertising networks and sources (sources list is flexible/tbd). You’ll be running performance marketing campaigns, cooperate on creatives with design team, optimize targeting, volumes, action events etc. in order to maximize UA campaigns performance. Responsibilities: - Ads campaigns management; - Ads campaigns optimization (any kind) in order to improve ROI (decrease CPI, increase LTV/ARPU); - Users quality analysis (based on internal reporting tools) in order to optimize/improve UA performance; - Communication with Team Lead, Designers, Marketing Managers, Ad…",
     "hasDesc": true
   },
@@ -15667,7 +15769,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Introduction: At Huuuge Games we make top-grossing mobile games that bring people together through fun and social mobile gaming. Join the Huuuge Casino team and become the voice of one of the top social casino games in the world. Every day, millions of players read your words: in the offers they open, the events they join and the new features they discover for the first time. As a Copywriter, you will work closely with the Monetization, Art, and Product teams to turn game mechanics into clear, exciting copy that players understand at a glance. From naming a new collection to writing the launch of a new feature, your work will shape how players experience the game. This is a hands-on role…",
     "hasDesc": true
   },
@@ -15692,7 +15794,7 @@ window.JOBS = [
     "stack": [
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Due to the holiday break, our response time may be a bit longer than usual and we will most likely not return with any further information until January. At 11 bit studios, we're looking for an Expert Technical Animator who enjoys working at the intersection of animation and technology. You'll have the opportunity to design and develop animation systems in Unreal Engine, tackle technical challenges and help bring characters, creatures and machines to life. Hybrid work in our Warsaw office is preferred for this role. What will you be doing on a day-to-day basis? • Creating gameplay animations for characters, machines and animals, including locomotion, traversal, melee and ranged combat…",
     "hasDesc": true
   },
@@ -15719,7 +15821,7 @@ window.JOBS = [
       "Python",
       "Houdini"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Due to the holiday break, our response time may be a bit longer than usual and we will most likely not return with any further information until January. We're looking for an Expert Technical Artist to join our team at 11 bit studios. In this role, you'll combine your artistic understanding with technical expertise to help us create visually compelling, large-scale environments while ensuring they perform smoothly in Unreal Engine. Hybrid work in our Warsaw office is preferred for this role. What will you be doing on a day-to-day basis? • Collaborating with Environment Art and Tech/Gameplay teams to integrate visual assets into Unreal Engine and resolve technical challenges. • Designing and…",
     "hasDesc": true
   },
@@ -15745,7 +15847,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Gaming team is made up of hybrid-casual, casual and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing and launching new hit games, whilst our 'Live' games team focuses on delivering higher…",
     "hasDesc": true
   },
@@ -15771,7 +15873,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for an Associate Art Director to join our art team. Working with the Senior Art Director and creative leadership, you’ll help shape the game’s visual identity and guide art from early development through delivery. This role focuses on creative direction, visual judgment, and alignment across disciplines. You’ll translate the artistic vision into clear briefs, references, reviews, and actionable feedback. You’ll also contribute hands-on in at least one art discipline, moving between high-level direction and detailed critique, paintovers, or blockouts. What You Will Do • Partner with the Senior Art Director and creative leadership to define the game’s visual identity…",
     "hasDesc": true
   },
@@ -15794,7 +15896,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms. We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour Rotterdam) and in the UK (Behaviour UK–North & South). Our day to day revolves around two core business focuses: Services and Original Games. Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional work-for-hire development and…",
     "hasDesc": true
   },
@@ -15819,7 +15921,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms. We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour Rotterdam) and in the UK (Behaviour UK–North & South). Our day to day revolves around two core business focuses: Services and Original Games. Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional work-for-hire development and…",
     "hasDesc": true
   },
@@ -15846,7 +15948,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Senior Product Manager who excels at consumer app product strategy and hands-on execution to join our Advertising & Rewards division. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to drive product excellence for a new gaming-oriented B2C mobile app — from shaping roadmap strategy to hands-on day-to-day execution. Strong analytical and communication skills are essential, along with experience in gaming, loyalty, rewarded advertising and/or commerce. The ability to balance short-term wins with long-term strategy, bridging the gap between engineering, user experience and…",
     "hasDesc": true
   },
@@ -15872,7 +15974,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Due to the holiday break, our response time may be a bit longer than usual and we will most likely not return with any further information until January. We're looking for an experienced and versatile Senior Gameplay Programmer to join the team working on P12, a new IP from 11 bit studios. This is one of the projects marking the beginning of a new chapter for our studio, where we aim to combine engaging gameplay with something that has always been at the heart of our games - authentic emotions and experiences that stay with players long after they've finished playing. If programming is more than just writing code to you, if you enjoy exploring, experimenting, and finding creative solutions…",
     "hasDesc": true
   },
@@ -15896,7 +15998,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a QA Director to join our Stumble Guys team in our Barcelona or Dundee hubs, working in a hybrid mode 3 days from the hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. Stumble Guys is a global sensation, with millions of fans joining the party every single day and with the ambition of becoming nothing less than a beloved franchise to be…",
     "hasDesc": true
   },
@@ -15923,7 +16025,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is seeking a highly motivated Senior/Software Engineer to join our Playgami team in Barcelona on a hybrid basis! At Scopely, we care deeply about what we do and want to encourage play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Playgami is building the best SaaS gaming platform ever! The team strives to build the world’s best products for game production, operation, and insights. Powering many award-winning, loved-by-millions…",
     "hasDesc": true
@@ -15945,7 +16047,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -15968,7 +16070,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
@@ -15992,7 +16094,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": "Бэкенд",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -16016,7 +16118,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "/",
     "hasDesc": true
   },
@@ -16039,7 +16141,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Introduction: At Huuuge Games we make top-grossing mobile games that bring people together through fun and social experiences. Become part of an exciting adventure, bringing joy to millions of players around the world from our office in Warsaw. We are an in-office-first company and operate in a hybrid model (3 days from the office). We are looking for a Senior Financial Analyst to join our FP&A team - someone who turns data into clear recommendations for the business. You will work across planning, month-end close, business partnering and reporting, with a particular focus on labour costs and headcount. We value strong modelling skills, structured thinking and an AI-first, automation-minded…",
     "hasDesc": true
   },
@@ -16062,7 +16164,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms. We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour Rotterdam) and in the UK (Behaviour UK–North & South). Our day to day revolves around two core business focuses: Services and Original Games. Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional work-for-hire development and…",
     "hasDesc": true
   },
@@ -16085,7 +16187,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Corporate teams support the company’s performance and growth whilst putting people at the core of everything they do. As a French tech leader and global successful company, our Corporate teams are constantly looking for ways to innovate and increase…",
     "hasDesc": true
   },
@@ -16115,7 +16217,7 @@ window.JOBS = [
       "TypeScript",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Identity Security Engineer to join our Information Security team on a remote basis or hybrid basis if located in Barcelona. This is a hands-on engineer who will build identity controls that reduce excessive privilege and protect critical operations. You will improve access across employee, player, business partner, and non-human identities by building AI-native identity workflows: agentic systems that handle provisioning, access reviews, and remediation within explicit guardrails, with humans approving what matters. Your work will protect the identities and access that support Scopely’s critical business processes, including essential enterprise functions and…",
     "hasDesc": true
   },
@@ -16138,7 +16240,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM Yuzu is building a portfolio of real money gaming apps, combining accessible mobile gameplay with competition and real cash prizes. We’re currently developing our first games, with the ambition to launch and grow several apps. We’re a small team working across product…",
     "hasDesc": true
   },
@@ -16164,7 +16266,7 @@ window.JOBS = [
       "Unity",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for an Art Director to join an unannounced title based in our Shanghai office (5 days in the office). At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. We are in the early stages of development on an ambitious mobile game in China, and we’re assembling a team of passionate game makers to craft unforgettable characters and immersive adventures that…",
     "hasDesc": true
   },
@@ -16194,7 +16296,7 @@ window.JOBS = [
       "Kotlin",
       "Swift"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Client Engineer to join an unannounced title based in our Shanghai office (5 days in the office). At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. We are in the early stages of development on an ambitious mobile game in China, and we’re assembling a team of passionate game makers to craft unforgettable characters and immersive adventures that…",
     "hasDesc": true
   },
@@ -16219,7 +16321,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are looking for Data Analyst (CRM), to join our team in Barcelona. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. What Will You Do The CRM Analyst is the measurement and intelligence engine of the central CRM organization. Operating across all game titles, this person pulls, verifies, and reports on campaign performance; tracks trends; and ensures experimentation…",
     "hasDesc": true
@@ -16246,7 +16348,7 @@ window.JOBS = [
       "Unity",
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is looking for a Lead Game Capture Artist to join our Marketing Creative Services team, Flamed, in our Barcelona office on a hybrid basis. (3 days a week) At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. We are the in-house creative agency, Flamed, an International multidisciplinary team. We build thousands of creatives every year to support all Scopely games…",
     "hasDesc": true
@@ -16270,7 +16372,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Product Marketing Manager, Live Events, to join our Pokémon GO! Team in Mexico City on a hybrid basis, working 3 days a week from the hub. At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. What You Will Do In this role, you’ll lead product marketing for our global portfolio of real-world Pokémon GO experiences, from major tentpole events to…",
     "hasDesc": true
   },
@@ -16295,7 +16397,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is looking for a Senior Analyst, Ad Monetization, to join our Global Advertising team in Barcelona, Spain, on a hybrid basis. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. The Advertising team oversees our games' overall ads operations, strategy, and product offerings. The team collaborates with our product, sales, marketing, and other teams to help improve…",
     "hasDesc": true
   },
@@ -16318,7 +16420,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Senior Project Manager Scopely is seeking a highly motivated Senior Project Manager to join our Playgami team on-site in Barcelona! At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Playgami is building the best SaaS gaming platform ever! The team strives to create the world’s best products for game production, operation, and insights. Powering many award-winning…",
     "hasDesc": true
   },
@@ -16347,7 +16449,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is seeking a highly motivated Software Engineer to join our Playgami team in Mexico City on a hybrid basis working 3 days a week from the hub! At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Playgami is building the best SaaS gaming platform ever! The team strives to create the world’s best products for game production, operation, and insights. Powering many…",
     "hasDesc": true
   },
@@ -16372,7 +16474,7 @@ window.JOBS = [
     "stack": [
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Scopely is looking for a Software Engineer, Web/Full Stack to join our Scopely Explore Player Platform team in Mexico City on a hybrid basis, working 3 days a week from the hub. At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. What You Will Do We are seeking an execution-focused Software Engineer, Web/Full Stack. We look for engineers with a strong technical background…",
     "hasDesc": true
@@ -16401,7 +16503,7 @@ window.JOBS = [
       "Kotlin",
       "Swift"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Location: Tokyo, Japan(On-board in China) Scopely's Security team is looking for a Sr Client Security Engineer to build a new client security function in China. You will design and ship client/server-side protections for large-scale mobile games, combat sophisticated cheating ecosystems, and help ensure fair play for tens of millions of players. What You Will Do • Build, and grow the Client Security team in China, setting China specific technical direction, and operational best practices. • Design, implement, and maintain client-side detections against third‑party cheating tools, modified clients, hooking frameworks, and emulators on Android and iOS. • Own the client security integration…",
     "hasDesc": true
@@ -16433,7 +16535,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. AI Frontier 본부는 크래프톤의 핵심 AI 기술 역량을 실질적인 사업 성과로 연결하는 실행 중심 조직입니다. In-game AI, Production AI, LLM AI 등 6개 Squad가 각각의 사업을 빠르게 실험하고 스케일업합니다. 우리가 찾는 AI Native Engineer는 AI를 단순한 보조 도구가 아닌 핵심 개발 파트너로 활용하면서, 동시에 대규모 트래픽 환경에서 서비스를 안정적으로 설계·운영한 경험을 갖춘 시니어 엔지니어입니다. AI 기술이 빠르게 변화하는 만큼, 새로운 모델과 도구를 누구보다 빨리 습득하고 프로덕션에 적용하는 것도 중요하지만, 그 기술을 안정적이고 확장 가능한 서비스로 만들어 고객에게 전달하는 것이 궁극적인 목표입니다. 우리 팀과 함께할 미션을 소개합니다. • Squad(사업 실행 단위) 소속으로 PO와 함께…",
     "hasDesc": true
@@ -16466,7 +16568,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. • AI Frontier 본부는 크래프톤의 핵심 AI 기술 역량을 실질적인 사업 성과로 연결하는 실행 중심 조직입니다. In-game AI, Production AI, LLM AI 등 6개 Squad가 각각의 사업을 빠르게 실험하고 스케일업합니다. • 우리가 찾는 AI Native Engineer는 AI를 단순한 보조 도구가 아닌 핵심 개발 파트너로 활용하면서, 동시에 대규모 트래픽 환경에서 서비스를 안정적으로 설계·운영한 경험을 갖춘 시니어 엔지니어입니다. • AI 기술이 빠르게 변화하는 만큼, 새로운 모델과 도구를 누구보다 빨리 습득하고 프로덕션에 적용하는 것도 중요하지만, 그 기술을 안정적이고 확장 가능한 서비스로 만들어 고객에게 전달하는 것이 궁극적인 목표입니다. 우리 팀과 함께할 미션을 소개합니다. • 동료들과 협업하여 AI 기반 제품의…",
     "hasDesc": true
   },
@@ -16490,7 +16592,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. AI Frontier 본부는 크래프톤이 보유한 AI 기술과 선행 R&D 자산을 기반으로 새로운 제품과 사업을 만드는 조직입니다. AI는 지금 이 순간에도 사회의 많은 영역에서 균열과 새로운 기회를 동시에 만들고 있습니다. 크래프톤은 https://www.krafton.ai/ 에서 확인할 수 있는 것처럼 선도적인 AI 기술력을 확보하고 있으며, 이를 기반으로 다양한 사업화 기회를 모색하고 있습니다. 우리는 크래프톤이 보유한 AI 기술을 바탕으로 게임과 비게임 영역을 아우르며 고객에게 가치를 제공하는 서비스를 구현하는 것을 목표로 합니다. AI Frontier 본부의 Product Owner는 각 사업 영역의 mini CEO로서 역할과 책임을 맡게 됩니다. 시장과 고객에 대한 깊은 이해를 바탕으로 서비스를 기획하고, 크래프톤이 보유한 AI 기술과 리소스를…",
     "hasDesc": true
@@ -16518,7 +16620,7 @@ window.JOBS = [
     "stack": [
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. • KRAFTON AI Research 본부는 모델 개발에 필요한 GPU 인프라를 구축하고, Kubernetes 및 Slurm 기반의 AI 플랫폼을 개발·운영합니다. • GPU 클러스터 구축·운영을 비롯해 모델 학습 및 실험 환경, ML 파이프라인, 인프라 자동화, 관측성 체계를 종합적으로 다루며, 게임 제작과 서비스에 필요한 AI 워크로드가 안정적이고 효율적으로 실행될 수 있는 환경을 만들어가고 있습니다. • 이번 포지션은 이미 구축된 대규모의 GPU 인프라를 운영하고 고도화하는 동시에, 향후 확장될 인프라의 구조를 설계하고 연구·개발·서비스 조직이 이를 안정적이고 효율적으로 활용할 수 있도록 발전시키는 실무형 시니어 엔지니어 역할입니다. • 또한 실무 경험과 기술적 인사이트를 바탕으로 향후 컴퓨팅 인프라 확장 방향에 대한 기술적 검토 및 제안하며…",
     "hasDesc": true
   },
@@ -16542,7 +16644,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. AI Research 본부에 대한 더 많은 내용은 크래프톤 AI Research 본부 홈페이지 (아래 이미지 클릭) 및 크래프톤 AI Research 본부 소개 영상을 통해 확인하실 수 있습니다. (바로가기 : KRAFTON AI) 우리 팀(프로젝트)을 소개합니다. [AI Research 본부 비전] 크래프톤 AI Research 본부는 게임과 비게임 분야를 위한 자체 AI 핵심 기술을 연구 개발하여, 기존 사업의 경쟁력을 강화하는 동시에 AI 기술의 사업화를 지원하며 새로운 가치와 혁신을 창출합니다: • Multimodal Foundation Model, AI Agent 등 차세대 AI 핵심 기술을 연구·개발하여 게임과 현실 세계에서 사람과 자연스럽게 상호작용하는 지능형 Agent를 구현합니다. • AI 기술을 게임 개발과 서비스는 물론 다양한 산업 분야에 적용하여 제작 혁신…",
     "hasDesc": true
@@ -16569,7 +16671,7 @@ window.JOBS = [
     "stack": [
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. AI Transformation Dept.은 크래프톤 전사의 AI 전환(AX)을 주도하는 조직입니다. 현업 조직이 AI를 활용하여 업무 생산성을 혁신할 수 있도록 전략 수립, 기술 지원, 교육 및 직접 실행을 담당하며, 특히 AXI(AX Impact) 프로젝트를 통해 현업 밀착형 AI 업무 자동화를 추진하고 있습니다. AI DevOps Engineer는 AX 결과물이 안전하고 빠르게 개발·배포·테스트·운영될 수 있는 환경을 구축·운영하는 것을 목표로 합니다. 본 포지션은 인프라 운영을 직접 수행하기보다, AI/ML 기반 예측·자동화 체계를 설계하고 SRE 방법론을 전사에 확산·주도하는 역할입니다. 이 팀에서 함께할 동료에게 기대하는 점: • 기존 모니터링SRE 운영의 한계를 AI 기반 접근으로 돌파해 본 경험 • 개발-배포-테스트-운영 사이클의…",
     "hasDesc": true
@@ -16594,7 +16696,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. \"AI First 크래프톤을 완성하는 데이터의 심장,\" 크래프톤 AX(AI Transformation)는 전사에 AI를 도입하여, 데이터와 인프라를 기반으로 임직원들의 워크(Work)와 워크플로우(Workflow) 자동화를 가속화하고 그 압도적인 효율화 성과를 전사로 확산하는 핵심 조직입니다. Data Foundation 팀은 파편화된 전사 데이터를 통합하고, AI(LLM, AI Agent 등)가 즉각적으로 이해하고 활용할 수 있는 최적의 데이터 구조(Ontology)와 아키텍처를 설계·구축합니다. 크래프톤의 각 조직이 실제로 사용하는 데이터와 업무 맥락을 깊이 이해하고, 이를 AI가 이해할 수 있는 데이터 관리·활용 체계로 직접 기획하고 설계해 낼 분을 모십니다. 우리 팀과 함께할 미션을 소개합니다. 담당 도메인의 데이터 관리·활용 체계를 직접…",
     "hasDesc": true
   },
@@ -16622,7 +16724,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. Art Department 소개 Art Department는 크래프톤 게임 스튜디오의 아트 프로덕션 전반에 필요한 그래픽 기술과 솔루션을 지원하는 조직입니다. 그래픽 기술과 제작 파이프라인을 기반으로, 게임 개발팀이 빠르고 안정적으로 프로젝트를 시작하고 확장할 수 있도록 지원하며, 크래프톤만의 차별화된 아트 기술 서비스를 제공합니다 Art Dept는 “Scale-up the Creative”와 “AI-first”라는 회사 방향성 아래, 장인정신에 기반한 높은 퀄리티, 데이터 기반 최적화, 그리고 제작 효율화를 핵심 가치로 삼고 있습니다. 조직 구성원은 Advanced 그래픽 기술과 최신 트렌드를 선도하며, 전사 스튜디오를 대상으로 최적화된 제작 가이드라인을 제시하는 기술 파트너로서 역할을 수행합니다. 단순한 툴 지원을 넘어, 제작 과정에서 발생하는…",
     "hasDesc": true
@@ -16647,7 +16749,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. KRAFTON 구성원들이 창작의 본질에 온전히 집중할 수 있도록 최적의 IT 업무 환경을 제공하고, 효율적인 IT 자산 관리와 신속한 기술 지원을 통해 조직 전체의 업무 생산성 향상과 안정적인 운영에 기여를 목표합니다. 우리 팀과 함께할 미션을 소개합니다. • 전사 IT 자산 라이프사이클 관리 • PC, 소프트웨어 등 IT 자산의 구매부터 지급, 회수, 폐기에 이르는 전 과정을 체계적으로 관리하고, 비용 효율적인 자산 운영 전략 수립 • 임직원 IT 기술 지원 및 서비스 고도화 • 임직원이 겪는 IT 관련 이슈(HW/SW)에 대한 신속한 트러블슈팅 및 기술 지원 제공, 온/오프보딩 프로세스 지원 • IT 서비스 프로세스 개선 및 인프라 최적화 • 내부 구성원(고객)의 요구사항을 반영하여 IT 서비스 프로세스를 지속적으로 개선하고, 업무 효율을 높이는…",
     "hasDesc": true
   },
@@ -16671,7 +16773,7 @@ window.JOBS = [
     "spec": null,
     "lang": "ko",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. • PUBG IP를 기반으로 신작 및 transmedia 확장 프로젝트의 비주얼 방향성을 수립하고, IP 전반의 visual foundation을 체계화하며, 내부 및 외부 제작을 전략적으로 리딩하는 조직입니다. • 단순 제작 조직이 아니라, IP Visual Core 및 세계관 고도화 / Franchise 확장을 위한 장기적 visual system 구축 / 외부 파트너 및 스튜디오 협업 관리 / 병렬 프로젝트 대응 및 QC 체계 확립을 담당하는 전략 실행 조직입니다. 우리 팀과 함께할 미션을 소개합니다. PUBG IP Universe의 core visual foundation 및 세계관 고도화를 리딩하며, 동시에 외부 제작 및 병렬 프로젝트 대응을 매니징합니다. 비주얼 기준을 정의하고 문서화하며, 내외부 제작 파트너가 동일한 방향성과 품질 기준으로…",
     "hasDesc": true
@@ -16699,7 +16801,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. KRAFTON 게임의 신뢰할 수 있는 플레이 환경을 만들기 위해 게임 보안 솔루션과 보안 운영 체계를 개발·적용·운영하는 조직입니다. KRAFTON Security Services(이하 KSS)를 중심으로 Anti-Cheat, Anti-Tamper, 보안 운영, 데이터 분석, ML 기반 탐지 등 게임 보안에 필요한 핵심 기능과 서비스를 제공합니다. KSS는 KRAFTON의 다양한 게임 보안 기술과 운영 역량을 통합한 Game Trust Platform으로, 여러 게임 스튜디오가 빠르고 안정적으로 활용할 수 있는 표준화된 보안 플랫폼으로 발전하고 있습니다. 우리 팀과 함께할 미션을 소개합니다. KSS가 제공하는 데이터 분석 및 ML 기반 탐지 역량을 고도화하여, 게임 내 비정상 행동과 부정행위를 빠르고 정확하게 탐지·판별하는 모델을 개발합니다. 대용량…",
     "hasDesc": true
   },
@@ -16725,7 +16827,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. KRAFTON 게임의 신뢰할 수 있는 플레이 환경을 만들기 위해 게임 보안 솔루션과 보안 운영 체계를 개발·적용·운영하는 조직입니다. KRAFTON Security Services(이하 KSS)를 중심으로 Anti-Cheat, Anti-Tamper, 보안 운영, 데이터 분석, ML 기반 탐지 등 게임 보안에 필요한 핵심 기능과 서비스를 제공합니다. KSS는 KRAFTON의 다양한 게임 보안 기술과 운영 역량을 통합한 Game Trust Platform으로, 여러 게임 스튜디오가 빠르고 안정적으로 활용할 수 있는 표준화된 보안 플랫폼으로 발전하고 있습니다. 우리 팀과 함께할 미션을 소개합니다. KSS의 Anti-Cheat 및 클라이언트 보안 기능을 개발하여, 게임 실행 환경에서 발생할 수 있는 치트, 변조, 우회, 자동화, 비인가 도구 사용 등을…",
     "hasDesc": true
   },
@@ -16752,7 +16854,7 @@ window.JOBS = [
       "Unity",
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다. 예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다. We pioneer the path to players' dreams. With bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe. 우리 팀(프로젝트)을 소개합니다. • Visual Production Support Dept.는 크래프톤 산하 각 스튜디오의 비주얼 아트 제작 현장을 이해하고, 여러 스튜디오가 공통으로 활용할 수 있는 도구와 서비스를 개발·제공하여 스튜디오가 더 잘 개발할 수 있도록 돕는 조직입니다. • Visual Production Support Dept.는 에셋을 직접 생산하는 조직이 아니라, 스튜디오가 공통으로 겪는 아트 제작 문제를 재사용 가능한 도구·파이프라인·서비스로 풀어내는 중앙 지원 조직입니다. • Visual Production Support Dept.는 VR&D, Mocap, 에셋 관리, AI 활용 제작 워크플로우 등의 기능을 통해 스튜디오 제작 효율을 높이고, 검증된 도구·서비스를 축적하여 장기적인 제작 경쟁력을 강화합니다. 우리 팀과 함께할 미션을 소개합니다. • 조직 운영…",
     "hasDesc": true
   },
@@ -16779,7 +16881,7 @@ window.JOBS = [
       "JavaScript",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU You will build high-performance interfaces that power our promotional tools, segmentation dashboards, and real-time operational workflows used by game studios worldwide. This role requires strong technical skills, a product mindset, and a passion for crafting fast, elegant UIs at scale. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and…",
     "hasDesc": true
   },
@@ -16805,7 +16907,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU You will build high-performance interfaces that power our promotional tools, segmentation dashboards, and real-time operational workflows used by game studios worldwide. This role requires strong technical skills, a product mindset, and a passion for crafting fast, elegant UIs at scale. À PROPOS DE VOUS Vous bâtirez des interfaces très performantes qui alimentent nos outils promotionnels, nos tableaux de bord de segmentation et nos flux de travail opérationnels en temps réel, utilisés par des studios de jeux partout dans le monde. Ce rôle exige de solides compétences techniques, un sens du produit et la passion de concevoir des interfaces rapides et élégantes à grande échelle.…",
     "hasDesc": true
   },
@@ -16832,7 +16934,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU You will play a pivotal role in delivering high-impact software solutions across our platform. You bring curiosity, initiative, and a passion for clean, scalable systems. You collaborate effectively with teammates and cross-functional partners to design, build, and improve our technical stack. You’re hands-on, deeply engaged in the code, and consistently seeking better ways to solve complex engineering challenges. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games.…",
     "hasDesc": true
   },
@@ -16861,7 +16963,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
   },
@@ -16884,7 +16986,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -16907,7 +17009,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Baku Events Community Manager who is trustworthy, self-driven, motivated, and accountable to join our Global Experiential Marketing team. The ideal candidate is a natural relationship-builder who thrives on turning event moments into lasting community connections across the games industry in the Caucasus and Central Asia (CCA). This is a regional role: while based in Baku, you will cover the whole CCA region, not only Azerbaijan. You will use your community management, content, and relationship-building skills to grow and nurture Xsolla’s network of partners, developers and clients across the region, working closely with the events team, Social Media Manager…",
     "hasDesc": true
   },
@@ -16933,7 +17035,7 @@ window.JOBS = [
       "Unity",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This role will be on-site in Warsaw. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this…",
     "hasDesc": true
   },
@@ -16961,7 +17063,7 @@ window.JOBS = [
       "Go",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This position is Paris-based, with relocation support available. TEAM For this position, you will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is…",
     "hasDesc": true
@@ -16988,7 +17090,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Easybrain is looking for a Data Analyst to help shape product decisions across our mobile games.You will explore player behaviour, look for growth opportunities and design experiments that improve player experience and business performance. Responsibilities: - Work closely with product managers, game designers, monetization specialists to formulate and prioritise hypotheses; - Design and analyse A/B tests, from hypothesis formulation and sample size estimation to interpretation and rollout recommendations; - Analyse and monitor key product metrics, investigate changes, and identify opportunities for growth; - Research player behaviour, progression and game balance to inform product…",
     "hasDesc": true
   },
@@ -17013,7 +17115,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This role is Paris-based or Amsterdam-based. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new hit games, whilst our…",
     "hasDesc": true
@@ -17040,7 +17142,7 @@ window.JOBS = [
       "Unity",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -17068,7 +17170,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Software Engineer, Web3 for Xsolla ZK, Xsolla's Web3 ecosystem on a zkSync-based L2. This will involve working on: smart wallets built on account abstraction, SDKs that game studios and partners use to bring players on-chain, infrastructure backend services for tokenizing in-game items and currencies, ecosystem dApps: a DEX, an NFT marketplace and an auction. This is a senior fullstack role: you work across backend, frontend and smart contracts. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them…",
     "hasDesc": true
   },
@@ -17092,7 +17194,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM The Engineering & Data team builds innovative tech products and platforms to support the impressive growth of their gaming and consumer apps which allow Voodoo to stay at the forefront of the mobile gaming industry. Helix is our flagship Ad-Network team of…",
     "hasDesc": true
   },
@@ -17119,7 +17221,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU You will play a pivotal role in delivering high-impact software solutions across our platform. You bring curiosity, initiative, and a passion for clean, scalable systems. You collaborate effectively with teammates and cross-functional partners to design, build, and improve our technical stack. You’re hands-on, deeply engaged in the code, and consistently seeking better ways to solve complex engineering challenges. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games.…",
     "hasDesc": true
   },
@@ -17147,7 +17249,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
@@ -17170,7 +17272,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms. We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour Rotterdam) and in the UK (Behaviour UK–North & South). Our day to day revolves around two core business focuses: Services and Original Games. Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional work-for-hire development and…",
     "hasDesc": true
   },
@@ -17198,7 +17300,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in… The Lead Data Engineer owns Kabam's central data platform end to end, from the game telemetry standard through to the certified data layer that analytics, finance, data science and AI tools are built on. They lead the data engineering team and are accountable for the reliability, quality and cost of petabyte-scale pipelines…",
     "hasDesc": true
   },
@@ -17223,7 +17325,7 @@ window.JOBS = [
     "payMin": 87600,
     "payMax": 113150,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in… As a Senior Publishing Product Manager, you will work across a broad range of projects, supporting the full product lifecycle from early opportunity discovery through development and launch. For internal projects, you will support the new product discovery process through market trends and research, identifying comparable…",
     "hasDesc": true
   },
@@ -17248,7 +17350,7 @@ window.JOBS = [
     "payMin": 225000,
     "payMax": 300000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Thirty Madison is now part of Remedy! You can read more about the acquisition here. We are excited to join forces and continue to revolutionize healthcare accessibility! Senior Product Manager, Clinical Platform Location: Summit, NJ / 4 days in office Team: Product Company: Remedy About the Role Remedy is looking for a Senior Product Manager to play a key role in shaping and scaling our telehealth and clinical platform as we expand across multiple brands, service lines, and clinical programs. This is an opportunity to take meaningful ownership of a platform that directly impacts how care is delivered. You'll work at the intersection of clinical care, pharmacy, healthcare operations…",
     "hasDesc": true
   },
@@ -17274,7 +17376,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU You will play a pivotal role in delivering high-impact software solutions across our platform. You bring curiosity, initiative, and a passion for clean, scalable systems. You collaborate effectively with teammates and cross-functional partners to design, build, and improve our technical stack. You’re hands-on, deeply engaged in the code, and consistently seeking better ways to solve complex engineering challenges. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games.…",
     "hasDesc": true
   },
@@ -17297,7 +17399,7 @@ window.JOBS = [
     "grade": null,
     "spec": "DevOps",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for an Infrastructure Engineer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Monitor the health, performance and availability of infrastructure and services, and respond to alerts and incidents • Investigate recurring issues, identify their root causes and implement improvements to service reliability • Support development teams with infrastructure issues, including version control, build…",
     "hasDesc": true
   },
@@ -17323,7 +17425,7 @@ window.JOBS = [
       "Go",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM You will be a part of a team of 5 engineers, working on the gaming backend platform. This team collaborates closely with all departments of the company, including Core Gaming, Live Gaming and Engineering & Data. Our 'Core' games team supports internal and external studios…",
     "hasDesc": true
   },
@@ -17348,7 +17450,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM You will be an integral part of a newly established internal studio based in Warsaw, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this high-potential game up to the…",
     "hasDesc": true
   },
@@ -17373,7 +17475,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -17396,7 +17498,7 @@ window.JOBS = [
     "grade": "Middle",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Middle QA Engineer who is meticulous, technically sharp, and forward-thinking to join our engineering team. You thrive in fast-paced, agile environments and are passionate about ensuring quality at every stage of the development lifecycle. You are not only confident in manual testing but also eager to integrate AI driven testing tools and workflows to elevate productivity, test coverage, and defect detection. You bring deep expertise in exploratory and structured testing, contribute to team best practices, and are proactive in monitoring production behavior and user experiences. You stay curious about emerging tools and technologies, especially AI, and know…",
     "hasDesc": true
   },
@@ -17420,7 +17522,7 @@ window.JOBS = [
     "spec": null,
     "lang": "zh",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "岗位职责 • 你初始的核心转市策略（GTM）是 Minds 的主应用及其界面生态（已拥有庞大用户群的 Specialist、Quest 和 3D 世界）。当垂直领域确实需要时，你可以决定开发定制前端 —— 但默认策略是在核心应用内打赢胜仗，且你需要能用数据和事实捍卫这一决策。 / 核心职责 • 掌控该垂直领域的全流程产品体验 —— 专属的 Specialist Mind(s)、核心用户旅程、交易转化以及带回用户的留存闭环。 • 制定并达成核心目标：垂直领域内的活跃用户数（WAU/DAU）和完成的交易量，以及为其输送流量的留存与转化指标。这些是你的 OKR，你需要以极强的紧迫感去推进执行。 • 决定 GTM 路径：优先利用 Minds 主应用及其生态，并在有充分事实依据时，做出是否及何时构建定制前端的决策。 • 掌管该垂直领域所需的合作伙伴与生态接入路线图 —— 例如针对旅游、餐厅等领域的预订、电商或支付合作伙伴 —— 并推进这些合作落地为可运行的功能接入，而非仅仅停留在 PPT 上。 • 从 GTM 产品经理处拉取打磨完毕、可直接上市的产品模块并应用到你的垂直领域中；同时与市场团队协作进行定位与用户获取。 • 比公司里的任何人都更深入了解你的用户 —— 洞察该垂直领域特有的 User Jobs、关键时刻和体验痛点；在用户调研、原型构建和快速迭代中全面应用 AI，以一个人完成传统团队才能达到的推进速度。 任职要求 • 通常具备 5 年以上产品管理经验，有独立掌控某一产品模块并显著提升关键业务指标（特别是用户数和收入/交易量，而非仅仅是功能按时交付）的成功记录。 •…",
     "hasDesc": true
   },
@@ -17447,7 +17549,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "岗位职责 • 首先是一个商业角色，其次才是一个技术角色。我们需要能够解读数据并告诉我们“下一步该怎么做”的人，而不是只会搭建仪表板、被动等待需求的人。 • 我们目前最核心的问题是留存。获客渠道表现良好，但周活跃用户数（WAU）和重复使用率尚未达到预期。你将负责诊断并量化这一差距，而你的绩效将取决于公司是否因你的工作而做出了不同的商业行动。 • 你将处于产品、增长和 GTM（转市策略）的核心位置，成为所有业务现状、原因分析及应对策略的唯一事实来源（Single Source of Truth）。在如此激烈的赛道中，学习最快的团队才能获胜，而你就是驱动这种学习的引擎。 工作内容 • 掌控核心关键指标 —— 激活率、D1/D7/D30 留存率、周活跃用户数（WAU）、留存群组（Cohort）行为、各渠道及市场的 CPA（获客成本），以及交易和订阅转化的先行指标 —— 并建立全公司对这些数据的信任。 • 做诊断，而非仅仅做汇报：将原始的产品、账单和互动数据转化为明确、有见地的商业建议；指明驱动留存的关键因素、哪些新手引导步骤转化率高、哪些专家（Specialists）和垂直领域能培养习惯，以及投入在何处能获得回报。 • 为每一次重大上线建立测量层 —— 包括 3D World of Minds 界面、原生 App、账号级订阅等 —— 确保每一项功能的发布都有明确成功指标和定量影响分析，而非事后靠猜。 • 与 GTM 和垂直领域产品经理合作，评估市场机会大小、设定目标，并运行“实验与学习”的闭环，以此决定在哪里加码投资、哪里及时止损。 •…",
     "hasDesc": true
   },
@@ -17471,7 +17573,7 @@ window.JOBS = [
     "spec": null,
     "lang": "zh",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Animoca Brands Animoca Brands Corporation Limited (ACN: 122 921 813) is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It has received broad industry and market recognition including Fortune Crypto 40, Top 50 Blockchain Game Companies 2025, Financial Times’ High Growth Companies Asia-Pacific, and Deloitte Tech Fast. Animoca Brands is recognized for building platforms such as Moca Network, Minds by Animoca Brands, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing services to help Web3 companies launch and grow; and investing in frontier…",
     "hasDesc": true
   },
@@ -17494,7 +17596,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Us Gismart is a value-driven mobile app developer with a strong presence in the Health & Wellness, Utilities, and Music app markets. We have recently achieved a significant milestone of over 1 billion downloads worldwide, taking a step toward our mission of cultivating the well-being of people worldwide. With headquarters in London, UK, Gismart is a dynamic global company with a reach extending across Europe and far beyond. Our team consists of 400+ professionals who bring diversity, creativity, innovation, and relentless drive to the company. Gismart unites professionals from diverse backgrounds in entertainment, music, and tech, allowing us to play to each other’s strengths and…",
     "hasDesc": true
   },
@@ -17520,7 +17622,7 @@ window.JOBS = [
     "payMax": 100000,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We’re looking for an Event Manager to join our global Experiential Marketing team. You’ll lead and support the delivery of world-class events and activations across North America and international regions, ensuring every touchpoint reflects Xsolla’s innovative spirit and commitment to the gaming industry. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities…",
     "hasDesc": true
   },
@@ -17543,7 +17645,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
@@ -17571,7 +17673,7 @@ window.JOBS = [
       "JavaScript",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
@@ -17596,7 +17698,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this high-potential game up to the successful and…",
     "hasDesc": true
   },
@@ -17628,7 +17730,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Rockstar Games, we create world-class entertainment experiences. Become part of a team working on some of the most rewarding, large-scale creative projects to be found in any entertainment medium - all within an inclusive, highly-motivated environment where you can learn and collaborate with some of the most talented people in the industry. Rockstar is on the lookout for a passionate Senior Threat Intelligence Analyst to join our growing Game Security team. This role will be responsible for identifying and analyzing potential threats to Rockstar’s Live Service titles as well as the organization at large. The successful candidate will have a strong understanding of intelligence and…",
     "hasDesc": true
@@ -17652,7 +17754,7 @@ window.JOBS = [
     "payMin": 90000,
     "payMax": 125000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About You We are looking for a Product Owner to join the team behind Xsolla Partner Network (XPN). The role is based in the US, and we're open to strong candidates globally. Partner Network connects game publishers with content creators to drive discovery, engagement, and revenue. XPN is a two-sided marketplace. We help publishers run creator marketing campaigns (xsolla.com/partner-network), and we give creators a way to join those campaigns, along with tools to manage and grow their channels (xsolla.com/for/creators). Each side has its own users and goals, and each shapes the other. Helping both sides succeed together is what makes this role so interesting. You'll work closely with…",
     "hasDesc": true
   },
@@ -17677,7 +17779,7 @@ window.JOBS = [
     "spec": null,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About Xsolla Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to…",
     "hasDesc": true
   },
@@ -17703,7 +17805,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We're always excited to connect with experienced Growth Product Managers who are passionate about gaming, highly analytical, and excited about a game's commercial success across mobile and PC. If you bring together creativity, planning, and data-driven insights, we'd love to hear that you are interested in future opportunities at Outfit7. If you are someone who: • Has experience in growth, user acquisition, product marketing, publishing, or related commercial roles within the gaming industry. • Has strong understanding of mobile user acquisition, including performance marketing channels. • Has experience analyzing key growth and monetization metrics.. • Has familiarity with app store…",
     "hasDesc": true
@@ -17729,7 +17831,7 @@ window.JOBS = [
     "stack": [
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Junior Web Project Manager to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Help the team stay organised and keep track of what is happening across our projects. • Support the team in keeping Jira tickets and boards organised and up to date, including agreed priorities and statuses. • Track action items and follow up with their owners. • Organise team meetings, prepare simple agendas…",
     "hasDesc": true
   },
@@ -17752,7 +17854,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in... The Contractor shall provide the following services on an independent, deliverables basis, exercising their own professional judgment, expertise, and methods in performing the Services. WHAT YOU WILL DELIVER: User Acquisition, Re-Engagement, and Retargeting • Develop and deliver multi-channel acquisition and retargeting…",
     "hasDesc": true
   },
@@ -17779,7 +17881,7 @@ window.JOBS = [
       "Lua",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "(Version française ci-dessous) Game Engine QA With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Game Engine QA to join the team and help us in crafting the high calibre games our fans have come to expect. Responsibilities: • Perform all kinds of manual testing • Closely assist the programming team with testing specific changes before code is submitted to the main developer branches • Write new and maintain existing automated tests (Python/Pytest and Lua) • Follow priorities set by the QA Lead to…",
     "hasDesc": true
   },
@@ -17807,7 +17909,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Corporate teams support the company's performance and growth whilst putting people at the core of everything they do. As a French tech leader and global successful company, our Corporate teams are constantly looking for ways to innovate and increase…",
     "hasDesc": true
   },
@@ -17833,7 +17935,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Rockstar Games, we create world-class entertainment experiences. Become part of a team working on some of the most rewarding, large-scale creative projects to be found in any entertainment medium - all within an inclusive, highly-motivated environment where you can learn and collaborate with some of the most talented people in the industry. Rockstar is on the lookout for a talented Game Security Analyst who possesses a passion for player security. As a Game Security Analyst you will be a frontline defender committed to ensuring our games and services remain secure and enjoyable by protecting against cheaters, exploits, and account compromise. In this dynamic role you'll work closely with…",
     "hasDesc": true
   },
@@ -17861,7 +17963,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU You will play a pivotal role in delivering high-impact software solutions across our platform. You bring curiosity, initiative, and a passion for clean, scalable systems. You collaborate effectively with teammates and cross-functional partners to design, build, and improve our technical stack. You’re hands-on, deeply engaged in the code, and consistently seeking better ways to solve complex engineering challenges. À PROPOS DE VOUS Vous jouerez un rôle déterminant dans la livraison de solutions logicielles à fort impact sur l’ensemble de notre plateforme. Vous faites preuve de curiosité et d’initiative, et vous avez le souci de bâtir des systèmes propres et évolutifs. Vous…",
     "hasDesc": true
   },
@@ -17888,7 +17990,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are seeking an Analytics Engineer to join our data team, playing a key role in maintaining and evolving our analytics platform! As an Analytics Engineer you will support teams across the organisation in accessing and understanding their analytics data, helping them answer business and technical questions, identify trends…",
     "hasDesc": true
   },
@@ -17913,7 +18015,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -17940,7 +18042,7 @@ window.JOBS = [
       "SQL",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Easybrain is looking for a Machine Learning Engineer to join our Business Intelligence team. Our ML models run in production, powering LTV prediction and user acquisition optimization across a portfolio of games with billions of installs. We are now building new ML systems for ads monetization and game personalization, and many of them make decisions in real time.You will work alongside Data Scientists as an equal partner and own the engineering side of these systems: real-time services, data pipelines, and deployment and monitoring infrastructure. The role combines backend development, data engineering and MLOps, with a lot of work on large-scale data. Responsibilities: - Designing and…",
     "hasDesc": true
   },
@@ -17967,7 +18069,7 @@ window.JOBS = [
       "C#",
       "Wwise"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Lead Sound Designer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Execute the Creative Sound Design Vision • Lead, support and train the Sound Design Team • Distribute tasks to the Sound Design Team • Review and sign-off tasks for the Sound Design Team • Support to develop the Creative Sound Design Vision • Manage the collaboration with our outsourcing partners • Collaborate closely…",
     "hasDesc": true
   },
@@ -17994,7 +18096,7 @@ window.JOBS = [
       "Swift",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT THE ROLE We are looking for a proactive and forward-thinking Analytics Engineer to design, build, and scale our core data models, semantic layer, and AI-ready decision infrastructure across Amanotes. In this role, you will bridge the gap between raw data pipelines built by Data Engineering and the analytical and operational needs of Product Managers, LiveOps, User Acquisition (UA), and Leadership. You will be responsible for transforming complex, high-volume player behavioral telemetry and business data into clean, well-documented, tested, and standardized dimensional models. Beyond classical analytics engineering, you will pioneer the development of our \"insight stack\" — mapping data…",
     "hasDesc": true
   },
@@ -18018,7 +18120,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM The Product, Engineering & Data teams are Voodoo's central tech hub. We build innovative tech products that allow us to stay ahead of the game in the mobile industry. Part of our focus is to provide a state of the art growth-engine to distribute and scale our apps &…",
     "hasDesc": true
   },
@@ -18043,7 +18145,7 @@ window.JOBS = [
     "stack": [
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for an IT Infrastructure Support Lead to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Lead and manage a team of Infrastructure Support Engineers, including performance reviews and career development • Coordinate the daily support workload, setting priorities and assigning work across the team • Make sure tickets and requests are correctly logged, categorised, prioritised, and assigned •…",
     "hasDesc": true
   },
@@ -18070,7 +18172,7 @@ window.JOBS = [
       "Photoshop",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Gaming team is made up of hybrid-casual, casual and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing and launching new hit games, whilst our 'Live' games team focuses on delivering higher…",
     "hasDesc": true
   },
@@ -18095,7 +18197,7 @@ window.JOBS = [
     "payMin": 94900,
     "payMax": 112420,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company name: Kabam Games, Inc. Business Address: 733 Seymour Street, Unit 800, Vancouver, BC Job type: Full-time, Permanent Work Location: Vancouver, BC Wage Range: $130,000 - $154,000 CAD Language of Work: English Contact Info: careers@kabam.com Primary Purpose At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in… Reporting to the Lead Community Manager, the Senior Community…",
     "hasDesc": true
   },
@@ -18123,7 +18225,7 @@ window.JOBS = [
       "Python",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a DevOps Build Engineer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Design, develop, and maintain robust build pipelines for each platform • Monitor and continuously improve our automated build and CI systems • Partner with IT to scale and maintain build server infrastructure • Create and keep documentation of the build/release process up to date • Support the release manager during…",
     "hasDesc": true
   },
@@ -18148,7 +18250,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 1,000+ employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Paper.io, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team helps maximize the potential of each Voodoo product within the ecosystem. Our Growth team is split across several areas of expertise, such as user acquisition, ad monetization, video ads, playable ads, and influencer marketers. Being part of the Growth…",
     "hasDesc": true
   },
@@ -18173,7 +18275,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team is a transversal entity aiming to maximize and deliver the potential of any mobile product. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn applications into global hits. With over 150…",
     "hasDesc": true
   },
@@ -18196,7 +18298,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOUWe are looking for an Tech lead, APAC who combines strong hands-on technical depth with proven people leadership to join our team supporting Xsolla's core business in the APAC market. The ideal candidate is fluent in both Nihongo and English, comfortable acting as the technical bridge between local partners and our global engineering organization, and experienced leading a small team of engineers across regions.You'll be responsible for understanding and translating local partner requirements into technical solutions, contributing hands-on to web development, and managing and mentoring a small distributed engineering team. This is a role for someone who is equally comfortable in a…",
     "hasDesc": true
   },
@@ -18219,7 +18321,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOUWe are looking for an Tech lead, APAC who combines strong hands-on technical depth with proven people leadership to join our team supporting Xsolla's core business in the APAC market. The ideal candidate is fluent in both Korean and English, comfortable acting as the technical bridge between local partners and our global engineering organization, and experienced leading a small team of engineers across regions.You'll be responsible for understanding and translating local partner requirements into technical solutions, contributing hands-on to web development, and managing and mentoring a small distributed engineering team. This is a role for someone who is equally comfortable in a…",
     "hasDesc": true
   },
@@ -18242,7 +18344,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Introduction: At Huuuge Games, we make top-grossing mobile games that bring people together through fun and social mobile gaming. Become a part of an exciting adventure delivering fun & truly social experiences to millions of players around the world from our offices in Poland. We’re now hiring a Senior Product Manager to drive the continued success of one of our biggest titles. This is a key, hands-on role for an experienced product professional who thrives in data-driven environments, loves working cross-functionally, and wants to see measurable impact from their idea. How will you make an impact with us? • Own the vision, strategy, and execution of core product features, ensuring they…",
     "hasDesc": true
   },
@@ -18268,7 +18370,7 @@ window.JOBS = [
       "Unity",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -18296,7 +18398,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We’re hiring a Lead Game Security Engineer to join at the start of a large new project, with the opportunity to shape the security architecture used across all Asura titles and build a new Game Security team from the ground up. Based within our in-house Tech Team, you will benefit from working closely with other engineering…",
     "hasDesc": true
   },
@@ -18326,7 +18428,7 @@ window.JOBS = [
       "AWS",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are seeking an experienced and highly skilled back-end Senior Online Developer to join our tech team, to help build and support internal and external web APIs to support our game engine team. The successful candidate will join a small team and user their specialist JavaScript knowledge to be involved in the entire…",
     "hasDesc": true
   },
@@ -18349,7 +18451,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for an Associate Lead Cinematic Artist to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Author realtime cinematics and interactive dialog sequences in our proprietary engine • Develop junior talent through artistic feedback sessions and performance review cycles • Develop and enforce standard practices for an evolving pipeline and toolset • Design features to keep our workflows and technology…",
     "hasDesc": true
   },
@@ -18375,7 +18477,7 @@ window.JOBS = [
       "Unreal",
       "Maya"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Company Description People Can Fly est l'un des principaux studios indépendants de développement de jeux AAA. Notre équipe internationale est composée de centaines de personnes talentueuses qui travaillent dans nos bureaux en Pologne, au Royaume-Uni, en Irlande, aux États-Unis et au Canada, ainsi qu'à distance dans le monde entier. Fondée en 2002, notre société s'est imposée dans le genre des jeux de tir avec des titres tels que Painkiller, Bulletstorm, Gears of War: Judgement and Outriders. En tant que l'un des studios les plus chevronnés dans l'utilisation du moteur Unreal Engine, nous continuons à développer notre expertise et à dépasser les limites du possible dans le domaine du…",
     "hasDesc": true
   },
@@ -18402,7 +18504,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Senior Backend Engineer who is detail-oriented, proactive, and highly collaborative to join our Engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to design and build scalable backend systems, drive architectural improvements, and deliver resilient, high-performance services in production environments. Strong technical expertise in Go, distributed systems, and microservices architecture is essential, along with experience in building and operating cloud-native applications in containerized environments using Docker and Kubernetes. The ability to troubleshoot…",
     "hasDesc": true
   },
@@ -18429,7 +18531,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Senior Backend Engineer who is detail-oriented, proactive, and highly collaborative to join our Engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to design and build scalable backend systems, drive architectural improvements, and deliver resilient, high-performance services in production environments. Strong technical expertise in Go, distributed systems, and microservices architecture is essential, along with experience in building and operating cloud-native applications in containerized environments using Docker and Kubernetes. The ability to troubleshoot…",
     "hasDesc": true
   },
@@ -18457,7 +18559,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
@@ -18484,7 +18586,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Senior Full-Stack Engineer who is innovative, detail-oriented, and highly collaborative to join our Engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to build end-to-end solutions, design scalable architectures, and drive performance and reliability across both frontend and backend systems. Strong proficiency in React and modern frontend development practices, along with solid backend expertise in Go (or a similar language) is essential, along with experience in microservices architecture, distributed systems, and cloud-native environments using Docker and…",
     "hasDesc": true
   },
@@ -18511,7 +18613,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Senior Full-Stack Engineer who is innovative, detail-oriented, and highly collaborative to join our Engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to build end-to-end solutions, design scalable architectures, and drive performance and reliability across both frontend and backend systems. Strong proficiency in React and modern frontend development practices, along with solid backend expertise in Go (or a similar language) is essential, along with experience in microservices architecture, distributed systems, and cloud-native environments using Docker and…",
     "hasDesc": true
   },
@@ -18535,7 +18637,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "About the position We're looking for a QA Analyst to join our Quality team and help ensure the quality of Fanatee's mobile game portfolio. You'll work closely with developers, product, and design to catch issues before they reach our players, and help build a more efficient testing process as our games evolve. What you’ll do • Execute manual and exploratory testing across our game portfolio, covering functional, regression and edge-case scenarios. • Identify, document and report bugs clearly, with reproduction steps, severity and impact, so the dev team can act fast. • Build and maintain test plans and checklists for critical game flows. • Support test automation efforts, contributing to…",
     "hasDesc": true
   },
@@ -18557,7 +18659,7 @@ window.JOBS = [
     "role": "Программирование",
     "grade": "Lead",
     "spec": null,
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "HYBRID WORK MODEL: 3 DAYS PER WEEK (60%) IN OUR WROCLAW OFFICE AND 2 DAYS REMOTE About us Hi, we are Ten Square Games, and we live games! No, not a typo - but a level up from loving! We are on a mission of giving players excellent outdoor experiences on their mobiles. With global hits, such as Fishing Clash, we know how to make the best of technology, fun, and fair play. With 77 million registered players in 2025 and 300+ people on board, we keep growing and learning, having the insatiable hunger for the next success. If you also like to explore the unknown and know how to own it, we want to work with you! What is this job all about? We’re looking for a Tech Lead who will take ownership of…",
     "hasDesc": true,
     "stack": []
@@ -18588,7 +18690,7 @@ window.JOBS = [
       "Blender",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This remote role is located within a two-hour time difference of CET. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new…",
     "hasDesc": true
@@ -18619,7 +18721,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
   },
@@ -18642,7 +18744,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM New Apps is Voodoo’s zero-to-one team, building the next generation of B2C apps powered by AI and designed for mass-market audiences. From social entertainment and fitness to health and learning, we explore new opportunities to build products people love. We operate like…",
     "hasDesc": true
   },
@@ -18668,7 +18770,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
   },
@@ -18694,7 +18796,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM Our Corporate teams support the company's performance and growth whilst putting people at the core of everything they do. As a French tech leader and global successful company, our Corporate teams are constantly looking for ways to innovate and increase organization…",
     "hasDesc": true
   },
@@ -18720,7 +18822,7 @@ window.JOBS = [
       "Python",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Are you ready to dive into the world of cutting-edge video game development? Headquartered in Montreal, Behaviour Interactive is at the forefront of the gaming industry, crafting unforgettable experiences across PC, console, and mobile platforms. We’re a dynamic, independent studio of over 1200 passionate employees, with studios in Toronto (Behaviour Toronto), Rotterdam (Behaviour Rotterdam) and in the UK (Behaviour UK–North & South). Our day to day revolves around two core business focuses: Services and Original Games. Our Services team collaborates with gaming and entertainment giants like Disney, Sony, Activision, and Nintendo, delivering exceptional work-for-hire development and…",
     "hasDesc": true
   },
@@ -18745,7 +18847,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Senior Marketing Analyst | Performance Marketing | London | Permanent We’re Hutch, a mobile games developer & publisher with studios in central London, Dundee and Canada. Our mission is to build the most diverse and engaged automotive gaming community on mobile. Our games have been played by over 300 million people, with new titles in development. We believe in putting our people first. Here you can make games without sacrificing quality time with family and friends. We strive to ensure our people are happy and healthy. Our teams are small and empowered, they have the independence to take on creative and technical challenges together, to work collaboratively, to make great games and have…",
     "hasDesc": true
   },
@@ -18771,7 +18873,7 @@ window.JOBS = [
     "payMax": 209000,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Thirty Madison is now part of Remedy! You can read more about the acquisition here. We are excited to join forces and continue to revolutionize healthcare accessibility! As a Senior Software Engineer, you will be working alongside a team of dedicated engineers building the future of Remedy Meds. You will work cross-functionally with Product and Design teams and other internal and external stakeholders. Comp | Perks | Benefits • The base pay range for this position is $152,000 – $209,000 per year* • Medical, Dental, and Vision plan options • Flexible time off policy Base pay offered may vary depending on job-related knowledge, skills, and experience. An annual incentive plan and stock…",
     "hasDesc": true
   },
@@ -18797,7 +18899,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
@@ -18826,7 +18928,7 @@ window.JOBS = [
       "Blender",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who are we? Tripledot Studios is one of the largest independent mobile games companies in the world. We are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios. Our expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users. Tripledot’s guiding principle is that when people love what they do, what they do will be loved by others. We’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games. Our ambition is to be the most successful games company in the world, and…",
     "hasDesc": true
@@ -18852,7 +18954,7 @@ window.JOBS = [
     "reloc": true,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As Community Manager for Hunt: Showdown, you are the daily voice of the game in its community, and the voice of the community inside Crytek. You report to the Global Community Manager. You run the channels, plan the content, keep conversation healthy, and make sure players feel heard. When something is going wrong, you are usually the first to know, and the first to say so internally. WHAT YOU'LL DO • Own day-to-day community management for Hunt: Showdown across all community channels • Plan and deliver community content in line with the campaign calendar • Moderate and maintain a healthy community environment • Surface player sentiment, issues and trends to the Global Community Manager and…",
     "hasDesc": true
   },
@@ -18877,7 +18979,7 @@ window.JOBS = [
     "payMin": 56160,
     "payMax": 70200,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for an IT Support Engineer who is customer-service oriented, proactive, and highly organized to join our Corporate IT team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to own IT operations end-to-end for our Berlin office - from employee onboarding and equipment setup to managing our core internal systems and being the first point of contact for anyone who needs help. Strong troubleshooting and communication skills are essential, along with experience in IT support, systems administration, and hands-on hardware/software maintenance. The ability to manage multiple priorities…",
     "hasDesc": true
   },
@@ -18904,7 +19006,7 @@ window.JOBS = [
       "Python",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We are looking for a Site Reliability Engineer who is pragmatic, product-minded, and equally comfortable writing code and running production systems to join our Infrastructure department's SRE team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to own the application-level infrastructure and reliability of a high-traffic commerce domain end to end - from deploy pipelines and Kubernetes manifests to SLOs, capacity planning, and production readiness. Strong Kubernetes, observability, and software engineering skills are essential, along with experience in operating production services in a cloud…",
     "hasDesc": true
   },
@@ -18931,7 +19033,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU You are a technical product manager who owns what a model optimises for, not just the roadmap around it. You have real depth in recommendation and ranking systems, and you will own the recommendation engine behind the Xsolla Advertising Products: the ranking that decides which offers millions of players see, and in what order. You hold the bar high for how decisions get made. You can read a readout and say plainly what it does and does not support. You connect model performance to revenue without overclaiming, and you bring a low-ego, people-first approach to work that spans ML, analytics, ads operations, and commercial teams. If you are excited about using ML to build building…",
     "hasDesc": true
@@ -18964,7 +19066,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in… We are looking for an individual who is passionate in building and maintaining advanced gaming systems and tools. Working collaboratively with other engineers and designers, you will have a significant impact and influence in the direction of Kabam’s games. If leading and solving complex problems excites you, this is the…",
     "hasDesc": true
@@ -18998,7 +19100,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Chez Kabam, nous relevons constamment la barre de l'excellence dans le domaine des jeux mobiles gratuits. Nous embauchons pour la passion et la diversité, afin de triompher grâce à nos compétences collectives. Nos équipes sont composées d'une fusion de personnalités et d'intérêts unis par une nature collaborative, une culture axée sur le plaisir, et une volonté de tout mettre en œuvre pour créer d'excellents jeux. Et c'est là que vous intervenez... Nous recherchons un programmeur de jeux passionné par la construction et la maintenance de systèmes et d'outils de jeux avancés. En travaillant en collaboration avec d'autres développeurs et concepteurs, vous aurez un impact et une influence…",
     "hasDesc": true
@@ -19025,7 +19127,7 @@ window.JOBS = [
       "Python",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Easybrain is looking for a Data Scientist to join our Business Intelligence team. Our ML models run in production, powering LTV prediction and user acquisition optimization across a portfolio of games with billions of installs. Your focus will be on building new ML systems for ads monetization and game personalization from the ground up.This is a hands-on, end-to-end role focused on improving business metrics. You will own your models from problem framing through research, production deployment, validation, and post-launch iteration. Responsibilities: - Researching and developing ads monetization optimization (floor pricing, ad load balancing) - an open research problem: from studying the…",
     "hasDesc": true
@@ -19057,7 +19159,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Homa, we’re building games for billions of people to play, love, and come back to for years. We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen. We develop our own games and partner with studios, all powered by Homa Lab, our proprietary platform. It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster. Every game we launch makes the next one better. So far, we’ve launched 80+ titles, reached over 2 billion downloads, and brought All in Hole into the world’s top 50 grossing games. And we’re just getting started. AI is at the heart of how we…",
     "hasDesc": true
@@ -19085,7 +19187,7 @@ window.JOBS = [
       "Maya",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "As a leading mobile games developer, Jam City is looking to “level up” our talent. We’re on the hunt for innovators who consider themselves dynamic, collaborative and thrive in a fast-paced environment. PERKS & BENEFITS Unlimited Vacation, Paid Sick Days, Kin Care & Holidays* 100% Covered Medical and Company-Sponsored Dental & Vision (Plans Vary)* Life Insurance, 401k, Flexible Spending Accounts, & More* Wellness Activities & Programs 12 Weeks Paid Parental Leave* Happy Hours Company Events *Only applies to full-time positions. We are looking for a Level Design Artist to create Hidden Object scenes on a brand new game at the Jam City Narrative Game division. Your role is to contribute to…",
     "hasDesc": true
@@ -19113,7 +19215,7 @@ window.JOBS = [
       "Photoshop",
       "Spine"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Easybrain is looking for a Senior 2D Unity Animator who will own the animation quality of game mechanics and interfaces across our products used by millions of players daily. In this role, you will not only create animations, but also shape game feel, improve usability, and elevate the overall player experience through great animations. We value animators who think in terms of product impact, challenge existing solutions, and propose better ones. Responsibilities: - Developing high-quality 2D animations for game mechanics, UI, and UX feedback in Unity and Spine; - Own animation quality from concept to final implementation in the product; - Create and fine-tune VFX and particle systems to…",
     "hasDesc": true
@@ -19140,7 +19242,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Job Overview Wargaming is looking for a Render Developer to join our Game Engine Development team. This position includes working on development of a cross-platform game engine which is written in C++. What will you do? • Implement new and improve existing graphic features • Refactoring, code optimization, fix graphic bugs • Writing code according to code style • Creation of tech documentation What are we looking for? • 2+ year of experience in commercial C++ development • Experience in any graphics API (DirectX, Vulkan, OpenGL) • Experience in writing shaders (GSL, HLSL) • Basic knowledge of linear algebra (vectors, matrices, quaternions) • Experience in creation of own 3D demo…",
     "hasDesc": true
@@ -19167,7 +19269,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Head of Fund Analytics & Automation who is a hands-on builder, rigorous with data, and fluent in finance conversations to join our Credit Fund team in the office of the Chief Credit Officer. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to design, build, and operate the fund's entire data and automation stack end to end — and then own it as the fund goes live. The credit fund is being built with a deliberately small team. Instead of hiring several analysts and operations staff, we want one senior technical hire who can do both: engineer the platform and sit across the…",
     "hasDesc": true
@@ -19196,7 +19298,7 @@ window.JOBS = [
       "C#",
       "Python"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "At Rockstar Games, we create world-class entertainment experiences. Become part of a team working on some of the most rewarding, large-scale creative projects to be found in any entertainment medium - all within an inclusive, highly-motivated environment where you can learn and collaborate with some of the most talented people in the industry. Rockstar is on the lookout for a passionate Senior Cheat Software Engineer. As a Senior Cheat Software Engineer you’ll work closely with other engineering and product teams to research and implement solutions that mitigate threats to the player experience while staying ahead of evolving attack vectors. This is a full-time, permanent and in-office…",
     "hasDesc": true
   },
@@ -19220,7 +19322,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in engine programming. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Motion Capture Engineer in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve playing an active role during our MoCap and PCap shoots, supporting with hardware issues and setting up our camera systems, whilst maintaining a friendly and…",
     "hasDesc": true
@@ -19244,7 +19346,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Evangelist – Community is the public face of Xsolla in the game developer ecosystem, building trust, engagement, and advocacy across online and offline communities. This role focuses on technical content creation including coding, SDKs and APIs, community presence, and relationship-building to help game developers discover, adopt, and succeed with Xsolla’s products. We are looking for a specialist based in the CIS region or Serbia. The ideal candidate combines strong technical expertise with excellent communication skills, thrives in partner-facing interactions, and is ready to travel regularly across the CIS region. You will act as a storyteller and…",
     "hasDesc": true
@@ -19271,7 +19373,7 @@ window.JOBS = [
       "Unity",
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Evangelist – Integrations is a hands-on technical advocate who empowers game developers to successfully integrate Xsolla’s products and features into their games. This role blends deep technical expertise, solution-building skills, and community presence to help developers create smooth, scalable, and high-quality implementations. We are looking for a specialist based in the CIS region or Serbia. The ideal candidate combines technical proficiency with strong communication skills and is motivated to support developers in building successful integrations. You will work directly with partners, lead technical workshops, create integration-focused resources, and…",
     "hasDesc": true
@@ -19295,7 +19397,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Experience Director is a senior leader within Xsolla’s Developer Relations team, responsible for managing regional developer evangelists, driving high-impact lighthouse integration cases, and building deep, lasting engagement with the game developer community. This role blends technical expertise, community presence, and leadership to ensure that Xsolla delivers world-class experiences for developers at every touchpoint. You will lead by example, engaging directly with developers at conferences, meetups, and online communities, while mentoring your team to create exceptional developer content, integrations, and advocacy initiatives. ABOUT US Xsolla is a global…",
     "hasDesc": true
@@ -19323,7 +19425,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM The Engineering & Data team builds innovative tech products and platforms to support the growth of their gaming and consumer apps which allow Voodoo to stay at the forefront of the mobile industry. The team plays a key role in Voodoo’s long-term strategy by accelerating…",
     "hasDesc": true
@@ -19349,7 +19451,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team is a transversal entity aiming to maximize and deliver the potential of any mobile product. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn applications into global hits. With over 150…",
     "hasDesc": true
   },
@@ -19376,7 +19478,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT THE ROLE We are looking for a hands-on Site Reliability Engineer to strengthen the security, resilience, and operational reliability of our infrastructure, CI/CD pipelines, cloud environments, and internal platforms. This role goes beyond day-to-day security operations. You will help design and implement practical guardrails, tools, and processes that reduce vulnerabilities, prevent key leakage, improve security hygiene, and support broader governance and compliance goals across the organization. In addition to owning core security responsibilities, this role should be broad enough in systems and operations to support cross-team collaboration and share workload when needed across…",
     "hasDesc": true
@@ -19406,7 +19508,7 @@ window.JOBS = [
       "Maya",
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This remote role is located within a two-hour time difference of CET. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new…",
     "hasDesc": true
@@ -19430,7 +19532,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for an accomplished Principal Machine Learning Engineer to join our global ML organization. In this role, you will drive innovation across our machine learning ecosystem, architect advanced ML solutions, and mentor junior ML engineers around the world. You will play a key part in shaping our technical direction—leading complex ML initiatives, elevating engineering standards, and guiding teams as they build scalable, production‑ready machine learning systems. If you are ambitious, energized by solving challenging technical problems, passionate about developing talent, and excited to influence the future of ML/AI in the video game industry, this could be the perfect…",
     "hasDesc": true
@@ -19458,7 +19560,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. This remote role is located within a two-hour time difference of CET. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new…",
     "hasDesc": true
@@ -19485,7 +19587,7 @@ window.JOBS = [
     "payMax": 130000,
     "permit": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About Xsolla Xsolla is a global commerce and financial technology company for the video game industry. Headquartered in Los Angeles with offices and operations worldwide, Xsolla provides the tools, infrastructure and capital solutions that help developers and publishers fund, launch, distribute and monetize their games across every market and platform. The company serves thousands of game businesses globally, from independent studios to the largest publishers, and is expanding a dedicated capital markets and investment platform serving the interactive entertainment ecosystem. The Capital Markets Group The Capital Markets Group (CMG) sits within Xsolla's Global Strategic Initiatives function…",
     "hasDesc": true
@@ -19511,7 +19613,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Join us full-time at our stunning office located in the heart of Krakow! Situated in a historic building just steps away from the vibrant city center, our workspace blends timeless charm with modern amenities, providing an inspiring setting for your personal and professional growth. Responsibilities • Support the creation of 2D and 3D assets for environments, UI, icons, characters, and VFX. • Help maintain and develop the game’s visual style across all aspects of production. • Assist in preparing visuals for marketing materials (e.g., screenshots, promo banners, app store assets). • Work closely with senior artists and designers to implement assets in Unity. • Take part in optimizing and…",
     "hasDesc": true
@@ -19538,7 +19640,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Join us and be part of creating As a Unity Animator, you will have the unique opportunity to shape the visual experience of a project with global reach, where players explore and acquire real-world properties through engaging, dynamic animations. Join us full-time at our stunning office located in the heart of Krakow! Situated in a historic building just steps away from the vibrant city center, our workspace blends timeless charm with modern amenities, providing an inspiring setting for your personal and professional growth. If you’re moving to Krakow to join us, we’ve got you covered with a relocation package designed to make the process seamless and stress-free. Responsibilities • Develop…",
     "hasDesc": true
@@ -19565,7 +19667,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Join us and be part of creating As a Technical Artist, you will bridge the gap between art and technology to ensure our game looks visually stunning and runs smoothly across various devices. This is your chance to leave a mark on a project with global impact. Join us full-time at our stunning office located in the heart of Krakow! Situated in a historic building just steps away from the vibrant city center, our workspace blends timeless charm with modern amenities, providing an inspiring setting for your personal and professional growth. If you’re moving to Krakow to join us, we’ve got you covered with a relocation package designed to make the process seamless and stress-free.…",
     "hasDesc": true
@@ -19594,7 +19696,7 @@ window.JOBS = [
       "Houdini",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Are you a talented Technical Artist or VFX Artist with a passion for creating breathtaking real-time visual effects? We have an exciting short-term project that calls for your expertise. Join us on this dynamic journey to craft immersive experiences in the world of computer graphics and gaming. As a Technical Artist / VFX Artist, your primary role will be to create captivating real-time visual effects that enrich the worlds of computer graphics and gaming. You will be a key contributor to the development process, working closely with artists, animators, and programmers to ensure that the visual elements of the game or project meet the highest standards of quality and creativity. Your…",
     "hasDesc": true
@@ -19618,7 +19720,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "As a Project Manager, you will lead the execution of medium-size and/or complex to large projects and ensure that all related activities are performed in accordance with Reality Games policy, quality standards, financial targets, and schedule commitments. You will support the management in overseeing team development and process improvement to continually increase the effectiveness of project execution. You may also carry accountability for a portfolio of projects. In this, you will directly report to the management (CEO and COO) and closely work with the Product Owner. This is a full-time role based in our Cracow, Poland office. Your duties: • Lead the project team and establish the…",
     "hasDesc": true
@@ -19642,7 +19744,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Your job will be to work as a facilitator, keeping different departments abreast of things and making sure that all the pieces come together. You should merge business knowledge with a passion for games! You will be working closely with the Product Owner to maintain comprehensive project plans, documentation, and statuses throughout the life of the projects; Proactively and continuously follow up with all project participants and track statuses; Participate in all team meetings, and being responsible for reporting project statuses; Work collaboratively with all stakeholders; Perform multiple tasks and duties as assigned by Product Owner, eg. RESPONSIBILITIES AT THIS POSITION • Creating…",
     "hasDesc": true
@@ -19666,7 +19768,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Product Owner Reality Games is seeking a highly motivated and experienced Product Owner to join our dynamic Product department. As a Product Owner, you will play a crucial role in driving the success of our innovative gaming products. Responsibilities: • Collaborate with cross-functional teams to define product vision and strategy. • Gather and prioritize product requirements based on market research and customer feedback. • Create and maintain product roadmaps, ensuring alignment with business goals. • Work closely with development teams to ensure timely and successful product delivery. • Conduct user acceptance testing and gather feedback to continuously improve product quality. • Monitor…",
     "hasDesc": true
@@ -19694,7 +19796,7 @@ window.JOBS = [
     "stack": [
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Site Reliability Engineer (Monetization) who is pragmatic, product-minded, and equally comfortable writing code and running production systems to join our Infrastructure department's SRE team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to own the application-level infrastructure and reliability of a high-traffic commerce domain end to end - from deploy pipelines and Kubernetes manifests to SLOs, capacity planning, and production readiness. Strong Kubernetes, observability, and software engineering skills are essential, along with experience in operating production…",
     "hasDesc": true
@@ -19720,7 +19822,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "Scopely is seeking a highly motivated Senior Analytics Engineer to join our Playgami team in Barcelona on a hybrid basis! At Scopely, we care deeply about what we do and want to inspire play every day - whether in our work environments alongside our talented colleagues or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing, and innovating the mobile games industry, connecting millions of people worldwide daily. Playgami is building the best SaaS gaming platform ever! The team strives to build the world’s best products for game production, operation, and insights. Powering many award-winning, loved-by-millions…",
     "hasDesc": true
   },
@@ -19746,7 +19848,7 @@ window.JOBS = [
       "TypeScript",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About You We’re looking for a Web3 Fullstack Engineer to build the layer where web2 and web3 meet. Our mission is seamless web2 ↔ web3 integration — letting players and developers interact with digital items and move them through their full lifecycle (mint, own, trade, transfer, redeem, retire) without ever having to think about which side of the chain they’re on. You’ll work across the whole stack: wallet-connected frontends, high-throughput backend services, and the smart contract and indexing layers that make on-chain items feel as fast and familiar as anything in web2. This is a hands-on engineering role with broad ownership. A player buying an item with a credit card, a game granting…",
     "hasDesc": true
@@ -19772,7 +19874,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global video game commerce company that provides a comprehensive suite of tools and services for game developers and publishers - including payments, distribution, game stores, launcher solutions, and partner network services. Our platform processes transactions across 200+ geographies, supporting thousands of games and millions of players worldwide. Quality is not optional - it is foundational to every product we ship. ROLE OVERVIEW The Director of QA is a senior technical leadership role responsible for owning and scaling Xsolla's quality engineering function across multiple product lines, teams, and time zones. You will define and drive the strategic vision for…",
     "hasDesc": true
@@ -19801,7 +19903,7 @@ window.JOBS = [
       "Java",
       "Kotlin"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -19827,7 +19929,7 @@ window.JOBS = [
     "stack": [
       "Go"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -19853,7 +19955,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT THE ROLE This is a business-facing product role. You own the internal products that Amanotes uses to license music and run its games. Your users are the Music Licensing, Finance, Game Studio and AdOps teams. Your job is to understand how they work, decide what to build next, and work with engineering until it ships and gets used. WHAT YOU WILL DO • Work closely with business stakeholders to understand their needs and pain points. • Own the product vision, roadmap and backlog for music licensing and game management tools. • Prioritize work based on business value and keep stakeholders aligned on decisions. • Turn business needs into clear requirements the engineering team can deliver…",
     "hasDesc": true
@@ -19880,7 +19982,7 @@ window.JOBS = [
       "Python",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU Xsolla seeks a security engineer to join a new security team during a critical build-out phase. You work across application security and infrastructure security - reviewing code, hardening cloud environments, supporting incident response, and partnering with engineering teams to improve security posture across the company. This is a generalist role well-suited to an early-team hire. You are comfortable working across domains rather than specializing in one, and you grow into deeper expertise as the team and program mature. You collaborate closely with the security program manager and work directly with engineering teams on secure design, findings, and remediation. Our tech stack…",
     "hasDesc": true
@@ -19904,7 +20006,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT THE TEAM LiveOps Team owns the long-term growth of Amanotes’ live game portfolio through product strategy, business performance, player experience, and operational excellence. We focus on maximizing retention, engagement, and monetization across mature titles by making smart product decisions, running effective LiveOps, and building strong cross-functional teams. ABOUT THIS ROLE We are looking for a Product Lead to help drive the next stage of growth for our LiveOps team and game portfolio. This role is responsible for setting product direction, growing Product Owners, and driving business outcomes across live game titles through strong strategic, cross-functional, and people…",
     "hasDesc": true
@@ -19931,7 +20033,7 @@ window.JOBS = [
       "Python",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "OBJECTIVES We are looking for a Data Scientist with strong Machine Learning capability to design, validate, and productionize models that improve player experience and business outcomes across Amanotes games and data products. This role will help Amanotes move from descriptive analytics to intelligent decisioning by turning user, product, and business data into ML-powered actions such as dynamic difficulty adjustment, recommendation, offer personalization, and ad optimization. WHAT YOU WILL DO • Work on high-impact personalization and optimization use cases such as song recommendation, dynamic difficulty adjustment, ad frequency optimization, personalized IAP offers, churn prevention, and…",
     "hasDesc": true
   },
@@ -19958,7 +20060,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a NetSuite ERP Engineer who is an exceptionally strong operator, technically adept, and a collaborative partner ready to take full ownership of our enterprise NetSuite OneWorld environment. The ideal candidate brings deep expertise across NetSuite administration, development, and integrations, thrives on process optimization and day-to-day delivery in a fast-paced, high-growth environment, and is excited to build, maintain, and continuously improve a world-class financial systems platform. Your success will be defined by your ability to ensure system reliability and streamline financial operations, enabling Finance and Accounting leadership to focus on strategic…",
     "hasDesc": true
@@ -19987,7 +20089,7 @@ window.JOBS = [
       "SQL",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We're looking for a Staff Engineer to join our Identity & Access Management (IAM) platform team. This is an individual contributor role with outsized technical scope: you'll be the technical anchor for how Xsolla builds secure, high-scale auth infrastructure — setting direction, making hard architectural calls, and raising the bar across the org. You will own the strategy behind authentication, authorization, and session management at scale, and evolve our OAuth 2.0 / OIDC flows and token lifecycle to meet both product and compliance needs. You operate with significant autonomy, but your decisions ripple across teams — so you'll spend real time building buy-in with engineering and…",
     "hasDesc": true
@@ -20017,7 +20119,7 @@ window.JOBS = [
     "stack": [
       "Blender"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We want you to #JOINTHEREBELLION! For 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd. We are always looking for talented Senior, Lead and Director-level artists to join us here at Rebellion. If you can't find a role currently listed that matches what you are looking for, you can send in an open application here and the team may get in touch in the future if a suitable vacancy opens up! We are open to…",
     "hasDesc": true
@@ -20045,7 +20147,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Crytek is looking for an experienced and passionate Lead Systems & Performance Engineer to join the Hunt: Showdown 1896 team in our new state-of-the-art office in Frankfurt, Germany. In this role, you will own and drive the development of core systems and performance initiatives from planning and design through implementation and optimization. Working closely with engineers and cross-disciplinary teams, you will provide technical leadership and feature ownership while contributing hands-on to the continued evolution of Hunt: Showdown 1896. WHAT YOU'LL DO • Provide technical and people leadership for the Systems & Performance team. • Lead the design, development, and optimization of systems…",
     "hasDesc": true
@@ -20071,7 +20173,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We're looking for Product Managers responsible for creating amazing games and building the best experience for our users in collaboration with a talented team. At Bigger, we are focused on player motivation and engagement, and our Product team is the key player that will help us fulfil this mission. If you are a passionate product manager who loves games and shares our passion for enjoying and crafting games, come and join us! ABOUT THIS ROLE: - Take full responsibility of the games from design to their main metrics - Develop a strategic roadmap for improving the experience for millions of players - Analyze user data to improve the user experience and monitor main metrics - Iterate with A/B…",
     "hasDesc": true
@@ -20094,7 +20196,7 @@ window.JOBS = [
     "role": "Продакт",
     "grade": "Junior",
     "spec": null,
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "HYBRID WORK MODEL: 3 DAYS PER WEEK (60%) IN OUR WROCLAW OFFICE AND 2 DAYS REMOTE About us Hi, we are Ten Square Games, and we live games! No, not a typo - but a level up from loving! We are on a mission of giving players excellent outdoor experiences on their mobiles. With global hits, such as Fishing Clash, we know how to make the best of technology, fun, and fair play. With 77 million registered players in 2024 and 300+ people on board, we keep growing and learning, having the insatiable hunger for the next success. If you also like to explore the unknown and know how to own it, we want to work with you! What is this job all about? Are you a recent graduate obsessed with gaming and…",
     "hasDesc": true,
@@ -20119,7 +20221,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Kabam, we’re constantly raising the bar of excellence in free-to-play gaming. We hire for passion and diversity so that we can triumph in our collective skill. Our teams are made up of a fusion of personalities and interests bound together by a collaborative nature, fun-loving culture, and a drive to do what it takes to make great games. And this is where you come in... The Growth Marketing Manager, ASO (Contract) will unify ASO strategy and execution into a single point of contact to ensure streamlined strategy and execution. This role is critical for driving organic growth for live service titles like MCoC and Shop Titans, while leading the Go-To-Market (GTM) strategy for upcoming new…",
     "hasDesc": true
@@ -20147,7 +20249,7 @@ window.JOBS = [
     "stack": [
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU Xsolla is looking for a Senior Frontend Software Developer to join a team responsible for building the platform powering all user-facing experiences. This role offers a unique opportunity to collaborate with both local and international teams, focusing on user-centric software that elevates the digital experience for Xsolla’s global audience. In this role you will have the opportunity to contribute in building high-performance frontend solutions used by game developers worldwide. This position requires strong frontend and e-commerce experience, the ability to work on complex technical initiatives, and the capability to support predictable, reliable delivery. ABOUT US Xsolla is a…",
     "hasDesc": true
@@ -20171,7 +20273,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Level Designer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Build white box versions of areas after consulting with all relevant parties • Handoff areas to environment art, scripting, combat and cinematics while helping them elevate the experience • Finalize areas for shipping • Understand the role an area plays in the composition of the game experience, based on the narrative and…",
     "hasDesc": true
@@ -20198,7 +20300,7 @@ window.JOBS = [
       "Unity",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM Our Gaming team is made up of hybrid-casual, casual, and mid-core experts. Our 'Core' games team supports internal and external studios worldwide in creating, developing, and launching new hit games, whilst our 'Live' games team focuses on delivering higher…",
     "hasDesc": true
@@ -20224,7 +20326,7 @@ window.JOBS = [
     "payMin": 109500,
     "payMax": 142350,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Principal Engineer to take architectural ownership of the agent-readable Shop Builder platform. This is the most senior individual contributor role on the DevX and AI team, and the decisions you make here — which surfaces to expose, which formats to support, which standards to set — will bind the platform for years. You are not a manager, but your influence is org-wide. You define how developers and AI agents interact with Shop Builder's foundational capabilities: UI as Data, custom blocks, themes, data binding, catalog, payments. You are the technical authority on what the platform exposes and how, and you are deeply hands-on with the hardest parts of that…",
     "hasDesc": true
@@ -20250,7 +20352,7 @@ window.JOBS = [
     "payMin": 94900,
     "payMax": 109500,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Tech Lead to drive delivery and cross-team coordination for the Shop Builder DevX and AI team. You are the bridge between architecture and execution: you take the technical direction set by the Principal Engineer and turn it into a running, shipping team. You lead a squad of three engineers building the developer surface that Shop Builder is missing — MCP server, CLI, SDK, documentation pipeline, local dev environment, deploy and versioning path. You set the delivery cadence, remove blockers, coordinate inbound dependencies from payments, auth, live ops, and catalog, and own the quality of what ships. This is a hands-on role. You write production code, lead…",
     "hasDesc": true
@@ -20278,7 +20380,7 @@ window.JOBS = [
       "Python",
       "Wwise"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games. As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Tech Audio Designer in Quebec to join the team and help us in crafting the high calibre games our fans have come to expect. Responsibilities - Execute the technical Audio Vision under the supervision of the Tech Audio Director. - Execute and maintain the entire audio pipeline, from asset production through implementation, integration, and deployment. - Communicate with stakeholders and feature groups to ensure smooth…",
     "hasDesc": true
@@ -20306,7 +20408,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are seeking a visionary Staff Software Engineer – Identity & Access Management to architect, build, and scale the foundational security layer of our global ecosystem. In this role, you will take full ownership of our authentication and authorization infrastructure, ensuring that millions of users can securely interact with our services. Working at the intersection of security, platform stability, and developer experience, you will lead the design of mission-critical systems—from identity federation and complex token lifecycles to fine-grained access control models. This is a high-impact position for an engineer who excels in the Golang ecosystem and thrives on the complexity of…",
     "hasDesc": true
@@ -20336,7 +20438,7 @@ window.JOBS = [
       "Photoshop",
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads and reach 200 million+ active users every month, making Voodoo the #3 mobile publisher worldwide in downloads, after Google and Meta. We were backed by Goldman Sachs, Tencent and GBL along the way. TEAM You will be an integral part of a newly established internal studio, a dynamic and focused team dedicated to one of our most promising prototype in scale. This studio is specifically chartered to improve this high-potential game up to the successful and…",
     "hasDesc": true
@@ -20362,7 +20464,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are seeking an experienced Senior Product Owner to help define, build, and scale the Xsolla Money Account. This role is ideal for someone who thrives in complex problem spaces, enjoys working hands-on with engineering and partners, and is motivated by turning ambiguity into shipped, high-quality products. The Xsolla Money Account is a strategic initiative to build embedded financial services for gamers, creators, and developers. The product spans wallet capabilities, card issuing, payouts, and future financial tools that remove friction from how value moves across the gaming ecosystem. Sitting at the intersection of fintech and gaming, the Money Account enables new business…",
     "hasDesc": true
@@ -20392,7 +20494,7 @@ window.JOBS = [
       "Unreal",
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Who is SkyBox Labs? Recognized as one of BC's Top Employers (2025), SkyBox Labs is a game development studio that works on some of the world’s most iconic games. The studio is currently working on projects in the Minecraft universe, supporting the dev team at Bungie on Destiny 2, supporting development of Fallout 76, in addition to work on unannounced IP. Since our inception in 2011, SkyBox Labs has evolved from a small team of eight individuals to a fully established team of Engineers, Artists, Animators, Designers, Producers, and more. Come join our hybrid team in our Burnaby, BC studio today! PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work…",
     "hasDesc": true
@@ -20420,7 +20522,7 @@ window.JOBS = [
     "stack": [
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU The ideal candidate will be responsible for designing, implementing, and managing cutting-edge network and infrastructure solutions, as well as providing support to development teams. À PROPOS DE VOUS La personne idéale sera responsable de concevoir, de mettre en œuvre et de gérer des solutions de réseau et d’infrastructure de pointe, et de soutenir les équipes de développement. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of…",
     "hasDesc": true
   },
@@ -20448,7 +20550,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Full-Stack Engineer who is curious, detail-oriented, and collaborative to join our Engineering team. The best candidate will be someone who enjoys working in a fast-paced, team-oriented environment and is eager to contribute to end-to-end solutions, learn scalable architecture patterns, and help improve performance and reliability across both frontend and backend systems. Proficiency in React and modern frontend development practices, along with backend experience in Go (or a similar language) is essential, along with exposure to microservices architecture and containerized environments using Docker and Kubernetes. The ability to contribute to features from…",
     "hasDesc": true
@@ -20472,7 +20574,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "With multiple awards to our name, Larian Studios is dedicated to creating best-in-class role-playing games. As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Writer to join the team and help us continue to craft the high quality games our fans expect. At Larian, a Writer is not just a dialogue writer, but a storyteller, a scene designer, a collaborator, and at heart - a player. They work closely with other creatives to deliver the breadth and richness of agency that we want to experience in games, and to give players the choices that make them ask “Are they really going to allow me to do that?!” Only to discover that not…",
     "hasDesc": true
@@ -20501,7 +20603,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are seeking a highly analytical and hands-on Senior FinOps Engineer to lead and mature our cloud and infrastructure financial management capabilities across GCP, AWS, and on-prem environments. As part of our talented infrastructure team, you will drive cost transparency, optimize cloud spend at scale, and partner with engineering, product, and finance teams to ensure that Xsolla’s global infrastructure is efficient, predictable, and aligned with business priorities. The ideal candidate brings a deep technical understanding of modern cloud platforms (GCP / AWS) and experience working in Kubernetes-centric environments. You excel at turning complex usage patterns into actionable…",
     "hasDesc": true
@@ -20531,7 +20633,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Senior Software Engineer (Full-Stack) who is architecturally strong, quality-driven, and highly collaborative to join our Engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to lead full-stack architecture decisions, build scalable distributed systems, and drive shared platform strategies across backend, frontend, and cloud ecosystems. Strong expertise in Go and React (JavaScript/TypeScript), along with deep knowledge of cloud-native architecture patterns and event-driven system design, is essential, along with experience in building and delivering commercial…",
     "hasDesc": true
@@ -20555,7 +20657,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "At Easybrain, we create casual games enjoyed by millions worldwide, and we’re looking for a Product Manager with deep expertise and a clear vision of how to achieve measurable results. As part of the Product team, you’ll create games that help people relax while keeping their minds sharp. Join us and make games people love! What you’ll get with us: - High level of autonomy and responsibility; - Full ownership of the product: make key decisions and define its direction, supported by data; - Freedom to experiment: test hypotheses with access to Big Data and analytics; - Transparency and teamwork: work closely with marketing, analytics, and monetization specialists; - Expert environment…",
     "hasDesc": true
@@ -20586,7 +20688,7 @@ window.JOBS = [
       "Kubernetes",
       "Perforce"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Senior Devops Full Stack Developer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Work closely with other teams to design tools and improve the development process • Maintain and improve our internal libraries used across all our web applications • Design and implement pipelines to automate development processes • Extend, maintain and improve our existing tools • Provide support for…",
     "hasDesc": true
@@ -20613,7 +20715,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We're looking for a passionate and creative 2D Artist to join our team and create high-quality game art that brings our games to life. As part of the Bigger team, you will work closely with Product Managers, Game Developers, and fellow Artists to shape the visual identity of our games and craft engaging gaming experiences enjoyed by millions of players around the world. If you have a strong artistic eye, a passion for mobile games, and a desire to create visually outstanding experiences, we'd love to meet you! ABOUT THIS ROLE: - Create high-quality 2D game assets, including characters, environments, objects, and illustrations. - Develop artwork from initial concepts to polished…",
     "hasDesc": true
@@ -20641,7 +20743,7 @@ window.JOBS = [
     "stack": [
       "TypeScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We're looking for a Senior Software Engineer to own the technical foundation for Xsolla's field marketing tooling, a greenfield initiative spanning mobile and web applications used by internal teams and external partners at scale. You'll design and build systems that operate in high-traffic, low-reliability environments and integrate deeply with our CRM, marketing automation, and product ecosystems. This role demands someone who thinks in systems, not screens. You'll make architecture decisions around real-time data sync, API orchestration across multiple third-party platforms, and device-level hardware integrations, all while shipping fast enough to keep pace with a global events…",
     "hasDesc": true
   },
@@ -20666,7 +20768,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in writing. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Writer in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve close collaboration with our core teams to create engaging narratives, dialogue, and story content that bring our worlds and characters to life. Writers at…",
     "hasDesc": true
@@ -20693,7 +20795,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games. As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Gameplay Programmer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Work on all aspects of systems of the game: engine features, gameplay, UI, audio, animation, scripting, tools. • Work closely together with the other departments to implement the needed game components; • Work together with almost all content creators to deliver required features; • Write robust, maintainable…",
     "hasDesc": true
@@ -20717,7 +20819,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOUWe are seeking a highly skilled Senior Software Engineer – Payments to design, build, and maintain core components of our payment processing platform — spanning both credit card acquiring and alternative payment methods (APMs). Working closely with the Tech Lead and cross-functional partners in Product, Finance, and Risk, you will take ownership of critical payment flows across the full ecosystem: from real-time card authorization through clearing, settlement, and reconciliation, to wallets, bank transfers, local payment methods, and beyond.This role is for an engineer who thrives in complex, high-stakes financial systems, cares deeply about data integrity, and brings both the…",
     "hasDesc": true
@@ -20746,7 +20848,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We’re looking for a Senior Backend Software Engineer who thrives on solving complex technical challenges and building distributed systems that scale. You’re someone who’s comfortable working with Go, embraces microservices architecture, and understands how to build robust, event-driven systems used by millions of users. You have experience working in containerized environments, designing resilient services, and contributing to system design and infrastructure decisions. You take ownership of your code from design to deployment, and enjoy collaborating with cross-functional teams to deliver high-impact, production-ready solutions. If you’re passionate about building backend systems…",
     "hasDesc": true
@@ -20775,7 +20877,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Senior Frontend Software Engineer who is innovative, detail-oriented, and highly collaborative to join our Engineering team. The ideal candidate is someone who thrives in a fast-paced, exceptionally dynamic setting and is passionate about building high-performance, scalable user interfaces that power the global video game commerce ecosystem. Strong proficiency in React and the modern TypeScript ecosystem is essential. You should have a deep understanding of state management (Redux, Zustand), modern build tools, and the ability to architect clean, maintainable frontend systems. Since we operate at a global scale, experience with performance optimization…",
     "hasDesc": true
@@ -20804,7 +20906,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Senior Software Engineer (React Native) who is architecturally strong, quality-driven, and highly collaborative to join our Mobile Engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to lead mobile architecture decisions, build scalable cross-platform applications, and drive shared code strategies across web and mobile ecosystems. Strong expertise in React Native and JavaScript/TypeScript, along with deep knowledge of mobile architecture patterns and state management, is essential, along with experience in building and delivering commercial mobile applications…",
     "hasDesc": true
@@ -20829,7 +20931,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We're always looking for curious, driven people to grow with us. We love people who are eager to learn and passionate about games or tech. No matter your background, if you're ready to dig in and make an impact, we want to hear from you.",
     "hasDesc": true
@@ -20858,7 +20960,7 @@ window.JOBS = [
       "TypeScript",
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Senior Software Engineer (React Native) who is architecturally strong, quality-driven, and highly collaborative to join our Mobile Engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to lead mobile architecture decisions, build scalable cross-platform applications, and drive shared code strategies across web and mobile ecosystems. Strong expertise in React Native and JavaScript/TypeScript, along with deep knowledge of mobile architecture patterns and state management, is essential, along with experience in building and delivering commercial mobile applications…",
     "hasDesc": true
@@ -20882,7 +20984,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT THE ROLE At Amanotes, we're building AI-powered products that help game studios improve artwork creation, UI design and game production workflows. We're looking for a Product Owner who enjoys working closely with users, understanding their challenges and turning real needs into practical solutions. You'll collaborate with Product Lead, who drives product vision and direction, while taking ownership of day-to-day product activities, from discovery to delivery and adoption. WHAT YOU WILL DO - Product Discovery: Understand user needs, clarify requirements and explore practical solutions with the team - Product Delivery: Manage backlogs, sprint planning, user stories, acceptance criteria…",
     "hasDesc": true
   },
@@ -20907,7 +21009,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games. As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Gameplay Programming Intern to join the team and help us in crafting the high caliber games our fans have come to expect. REQUIREMENTS • Solid knowledge of C++ • Strong understanding of basic C++ concepts (types, OOP, memory management, etc.) • Ability to write robust code without infinite loops or memory leaks • Portfolio of personal C++ project(s) (with source code), not older than 2 years • Projects must be personal work (university coursework…",
     "hasDesc": true
@@ -20933,7 +21035,7 @@ window.JOBS = [
     "payMin": 81000,
     "payMax": 91800,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Product Manager to own and develop the Quest Platform — a major company initiative that consolidates all quest-related functionality in one place and integrates it across all Xsolla products. This includes quests within products such as Web Shop, Xsolla Player, and Cloud Gaming. You will work closely with Engineering, Design, Marketing, and cross-product teams to create engaging quest experiences, drive user engagement, and ensure seamless integration across all Xsolla products. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies…",
     "hasDesc": true
@@ -20957,7 +21059,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Senior QA Engineer with strong Web3 experience to join our engineering team. You are meticulous, technically sharp, and deeply curious about decentralized technologies. You understand the nuances of blockchain interactions, wallet integrations, smart contract behavior, and hybrid on‑chain/off‑chain systems. You thrive in fast‑paced, agile environments and bring a proactive approach to quality—anticipating risks, validating distributed systems, and ensuring seamless user experiences across Web3‑enabled features. You are confident in manual testing, comfortable with API‑level validation, and eager to integrate AI‑driven testing tools to improve coverage, speed…",
     "hasDesc": true
@@ -20987,7 +21089,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "RESPONSIBILITIES • Design, develop, and maintain web applications using Go or Python on the backend and React on the frontend. • Write clean, maintainable, and efficient code following best practices and modern architectural principles. • Participate in code reviews, system design discussions, and technical decision-making. • Collaborate closely with other engineers, designers, and product managers to deliver high-quality solutions. • Develop and maintain APIs for internal and external integrations. • Contribute to improving CI/CD pipelines, deployment processes, and monitoring systems. • Take ownership of features: from planning to release and support. REQUIREMENTS • 3+ years of…",
     "hasDesc": true
@@ -21013,7 +21115,7 @@ window.JOBS = [
     "payMin": 80000,
     "payMax": 120000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Tech Lead to drive the technical direction, architecture, and delivery of Xsolla’s fraud prevention and risk systems. This role requires deep fintech and payments experience, strong understanding of Anti-Fraud Systems (AFS), and the ability to lead engineers building high-throughput, low-latency, decision-critical systems. You will work closely with Product, Data Science, Risk Operations, Compliance, and Platform teams to design and evolve fraud detection, prevention, and investigation capabilities at global scale. À PROPOS DE VOUS Nous recherchons un(e) responsable technique pour piloter l’orientation technique, l’architecture et la livraison des systèmes de…",
     "hasDesc": true
@@ -21043,7 +21145,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We’re looking for a Backend Software Engineer with a strong infrastructure mindset to join our Technology team. This role sits at the intersection of backend development and platform engineering, with Kubernetes as a first-class concern, not just a deployment target. Our platform dynamically scales hundreds of servers daily, orchestrating isolated runtime environments inside Kubernetes pods. You’ll help design, build, and evolve the backend services and infrastructure systems that make this possible—focusing heavily on Infrastructure as Code, dynamic scaling, and reliability at scale. If you enjoy working close to the metal (while still writing application code), thinking in…",
     "hasDesc": true
@@ -21073,7 +21175,7 @@ window.JOBS = [
       "AWS",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Video Streaming Engineer who is innovative, detail-oriented, and passionate about building high-performance video streaming solutions to join our Technology team. The ideal candidate thrives in a fast-paced, collaborative, and dynamic environment, and is excited to architect, optimize, and maintain advanced video streaming pipelines and infrastructure for global audiences. Strong technical expertise in GStreamer, Chromium Embedded Framework (CEF), FFmpeg, Docker, Rust, C++, and modern video codecs and protocols is essential. You will be responsible for designing and implementing low-latency, high-quality video streaming systems, integrating with a variety of…",
     "hasDesc": true
@@ -21100,7 +21202,7 @@ window.JOBS = [
     "stack": [
       "Figma"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "OBJECTIVES • Tiles Hop, Dancing Road, and Magic Tiles 3 is a top-ranked music games with a passionate global audience. As a Senior Product Owner – LiveOps, you will play a pivotal role in shaping and growing games that have already reached millions of players globally. This role is for someone who’s not only passionate about games, but also thrives in data-driven decision-making, rapid experimentation, and cross-functional collaboration. You’ll be empowered to define the product vision, own the roadmap, and drive performance across retention, monetization, and user satisfaction. WHAT YOU WILL DO Product Ownership: • Define and own the roadmap for key features or game areas, ensuring…",
     "hasDesc": true
@@ -21130,7 +21232,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a data-driven problem solver who thrives at the intersection of engineering and science. You have strong ownership and work autonomously in fast-paced environments, balancing velocity with reliability. As a collaborative mentor, you raise the bar for team quality and discipline while translating complex technical concepts into business value. You're passionate about building scalable solutions and have excellent cross-functional communication skills that bridge engineering and business stakeholders. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie…",
     "hasDesc": true
@@ -21157,7 +21259,7 @@ window.JOBS = [
       "Unity",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About Us: Location: Zabytkowy Dworzec Kolejowy Kraków — Full-Time, in-office (Mon–Fri) About the Project We're building revolutionary, location-based mobile games that blend the world's most iconic gaming IPs with cutting-edge geolocation technology, real-time data analytics, and AI-driven personalization. Our mission is to redene how players experience the world around them, turning everyday locations into extraordinary gaming adventures. Players walk, explore, buy, trade, and compete in real-world properties, powered by: • Geolocation data generated by millions of players • Big data analytics for real-time decision-making • Scalable backend systems handling millions of concurrent users •…",
     "hasDesc": true
@@ -21183,7 +21285,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 1,000+ employees, 8 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Paper.io, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team helps maximize the potential of each Voodoo product within the ecosystem. Our Growth team is split across several areas of expertise, such as user acquisition, ad monetization, video ads, playable ads, and influencer marketers. Being part of the Growth…",
     "hasDesc": true
@@ -21209,7 +21311,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Come build something incredible with us! As we prepare for full monetization launches across Europe and beyond, we're seeking a Senior QA Specialist who can help us ensure a seamless, high-quality gameplay experience across thousands of device variations, real-world environments, and server connections. This is a critical role where you’ll directly influence the player experience, game stability, and market readiness at a global scale. Role Overview As a Senior QA Specialist, you will own end-to-end quality control across mobile platforms (Android/iOS). You’ll work closely with developers, designers, product managers, and data engineers to proactively identify, track, and resolve gameplay…",
     "hasDesc": true
@@ -21238,7 +21340,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -21265,7 +21367,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -21291,7 +21393,7 @@ window.JOBS = [
     "stack": [
       "Go"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -21319,7 +21421,7 @@ window.JOBS = [
       "SQL",
       "Docker"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "RESPONSIBILITIES • Develop and maintain new functionality; • Design and implement new services to support product features; • Proactively propose ideas for improving the product; • Collaborate with engineers, product managers, designers, and QA to deliver end-to-end solutions; • Own your code in production by monitoring, debugging, and continuously improving service performance and reliability; • Write automated tests and follow CI/CD best practices to ensure high-quality deployments; • Participate in code reviews, technical discussions, and knowledge sharing across teams. REQUIREMENTS • Experience in programming and backend development of industrial web applications using PHP and/or…",
     "hasDesc": true
@@ -21351,7 +21453,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -21379,7 +21481,7 @@ window.JOBS = [
     "stack": [
       "JavaScript"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a MIT (Monetization Integration Team) Tech Lead to drive the technical direction and delivery of monetization-focused integration solutions. This includes leading the development of HTML-based integration flows, UI components, and tools that help partners implement Xsolla’s monetization products quickly and reliably. The role blends hands-on engineering, architectural ownership, and leadership of a team working on integration-level and user-facing experiences. À PROPOS DE VOUS Nous recherchons un(e) responsable technique pour l’équipe MIT (équipe d’intégration de la monétisation, Monetization Integration Team) afin de piloter l’orientation technique et la…",
     "hasDesc": true
@@ -21406,7 +21508,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are Kolibri Games - a mobile games developer from Berlin. We believe that with the best people, we can make games that players will enjoy for years to come. Our games have defined the idle genre, and bring enjoyment to hundreds of millions of players all around the world. This is possible due to the talented people who make us who we are. ‘Kolibris’, as we call ourselves, are on a mission to continue making great games and we're looking for new talent to join our team. We strive to offer you a fair recruitment process and a great candidate experience, as well as a friendly environment to work in, with plenty of opportunities to learn and grow. Game Economy Designer (f/m/d) We are looking…",
     "hasDesc": true
@@ -21432,7 +21534,7 @@ window.JOBS = [
     "payMin": 94900,
     "payMax": 109500,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Tech Lead for the Frontend Platform Team to provide technical leadership for Xsolla’s core platform responsible for powering all user-facing experiences. This role combines deep engineering expertise with people leadership, guiding a team of approximately eight developers. The Tech Lead shapes the platform’s architecture, improves developer workflows, and ensures high-quality, scalable solutions that support storefronts, widgets, and other monetization-focused experiences used across the Xsolla ecosystem. This position requires strong frontend and platform-level experience, the ability to lead complex technical initiatives, and the capability to support…",
     "hasDesc": true
@@ -21458,7 +21560,7 @@ window.JOBS = [
     "payMin": 97200,
     "payMax": 108000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are seeking a Tech Lead to own the architecture, integrations, and technical direction for systems that bridge Xsolla’s platform with external backend gaming service providers. This role requires strong technical leadership, deep understanding of game backend ecosystems, and the ability to design scalable integration workflows across multiple platforms. You will guide a team delivering high-impact features that unify services. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize…",
     "hasDesc": true
@@ -21484,7 +21586,7 @@ window.JOBS = [
     "payMin": 87600,
     "payMax": 105850,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Tech Lead to own the technical direction of the LiveOps Monetization platform. You will guide engineers across backend and frontend stacks, make architectural decisions, and ensure our systems scale to the demands of real-time operations. This role is hands-on with a strong emphasis on leadership, mentoring, and roadmap execution. À PROPOS DE VOUS Nous recherchons un(e) responsable technique qui assumera la direction technique de la plateforme de monétisation LiveOps. Vous guiderez les ingénieurs sur les volets backend et frontend, prendrez les décisions d’architecture et veillerez à ce que nos systèmes soient en mesure de répondre aux exigences des opérations…",
     "hasDesc": true
@@ -21513,7 +21615,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Tech Lead to drive technical strategy and delivery for the Subscriptions platform. This is a role between management and hands-on engineering, requiring both strong technical depth and operational leadership. A key part of this role is providing accurate ETAs, being accountable for delivery SLAs, and ensuring high-quality execution across the team. À PROPOS DE VOUS Nous recherchons un(e) responsable technique pour piloter la stratégie technique et la livraison de la plateforme d’abonnements. Ce rôle se situe entre la gestion et l’ingénierie concrète, et exige à la fois une grande expertise technique et un solide leadership opérationnel. Une part importante du…",
     "hasDesc": true
@@ -21537,7 +21639,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About Us: Reality Games is a fast-growing mobile gaming company with a focus on harnessing big data and AI to create immersive, location-based gaming experiences. We’re passionate about innovation, and we’re scaling globally with our latest project. About the Role: Location: Kraków – On-site (office only) Contract: Full-time We’re looking for a hands-on, fast-moving Performance Creative Producer who will manage the end-to-end production of performance ads for our games. This includes sourcing creators, purchasing ads, coordinating designers, giving feedback, and delivering high-quality assets for UA testing. This is a pure production role—operational, quick, and quality-driven. You must be…",
     "hasDesc": true
@@ -21564,7 +21666,7 @@ window.JOBS = [
       "Go",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -21593,7 +21695,7 @@ window.JOBS = [
       "Go",
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for Senior Backend Engineers who are innovative, collaborative, and adaptable to join our engineering team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and dynamic environment and drive best practices in software development. Strong technical expertise, analytical skills, and communication abilities are essential, along with experience in software development and design across various technologies and frameworks. If you’re passionate about advancing technology solutions, designing scalable and maintainable systems, and love partnering with diverse teams to create innovative and impactful solutions, we would love to hear from…",
     "hasDesc": true
@@ -21621,7 +21723,7 @@ window.JOBS = [
       "Blender",
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. With 1000+ employees, 8 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Paper.io, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team is a transversal entity aiming to maximize and deliver the potential of any mobile product. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn applications into global hits. With over 150…",
     "hasDesc": true
@@ -21649,7 +21751,7 @@ window.JOBS = [
       "Docker",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "RESPONSIBILITIES • Design, develop, and maintain scalable backend services for key components of the Xsolla platform. • Architect and evolve microservices-based systems to support large-scale, high-performance operations. • Implement and optimize database structures and queries for maximum efficiency and reliability. • Ensure high availability, performance, and fault tolerance across distributed services. • Lead efforts to improve CI/CD pipelines, deployment processes, and system observability. • Conduct code reviews, mentor team members, and foster a culture of engineering excellence. • Collaborate closely with product, frontend, and DevOps teams to deliver reliable and innovative…",
     "hasDesc": true
   },
@@ -21672,7 +21774,7 @@ window.JOBS = [
     "grade": "Senior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Senior QA Engineer who is meticulous, technically sharp, and forward-thinking to join our engineering team. You thrive in fast-paced, agile environments and are passionate about ensuring quality at every stage of the development lifecycle. You are not only confident in manual testing but also eager to integrate AI driven testing tools and workflows to elevate productivity, test coverage, and defect detection. You bring deep expertise in exploratory and structured testing, contribute to team best practices, and are proactive in monitoring production behavior and user experiences. You stay curious about emerging tools and technologies, especially AI, and know…",
     "hasDesc": true
@@ -21696,7 +21798,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Work setup: hybrid (on-site preferred) Contract: Full-time Compensation: negotiable Note: Polish and international candidates are welcome. (English C1 required; Polish not required) About us Reality Metaverse is a Web3/GameFi ecosystem. We build and scale: • games (including Telegram mini-apps like Reality Rush), • WNFTs and the RMV token (utility, rewards, events), • a global community of players and investors (AMAs, contests, airdrops, referral campaigns). We move fast, iterate with product/dev, and explain Web3 in a friendly way for newcomers. Responsibilities Social Media (≈60%) • Plan and publish content on X, Telegram, Discord, YouTube/Shorts, TikTok, Instagram. • Editorial calendar…",
     "hasDesc": true
@@ -21722,7 +21824,7 @@ window.JOBS = [
     "payMin": 73000,
     "payMax": 124100,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU You're a hands-on mobile engineer with 4+ years of experience, primarily in React Native across iOS and Android, who's ready to step into (or continue in) a tech lead role. You've shipped commercial apps end-to-end, and you care as much about clean architecture and solid CI/CD practices as you do about mentoring the people around you. You communicate clearly across distributed, cross-functional teams and know how to align technical decisions with business goals. Experience with gaming ecosystems or virtual currency platforms is a plus - a passion for building great mobile products is a must. ABOUT US Xsolla is a global commerce company with robust tools and services to help…",
     "hasDesc": true
@@ -21751,7 +21853,7 @@ window.JOBS = [
       "Kotlin",
       "Swift"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU You're a senior mobile engineer with 6+ years of experience building native iOS and Android apps using Swift, Kotlin, and/or React Native, with a proven track record of shipping commercial products end-to-end. You lead by example setting engineering standards, mentoring developers, and driving architecture decisions while staying close to the code. You thrive in cross-functional, globally distributed teams and know how to translate business goals into solid technical direction. Familiarity with gaming ecosystems or virtual currency platforms is a bonus, what's essential is your ability to own delivery and elevate the team around you. ABOUT US Xsolla is a global commerce company…",
     "hasDesc": true
@@ -21779,7 +21881,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU Xsolla is seeking a Principal Engineer with deep expertise in Identity and Golang backend development to lead the evolution of our authentication and authorization stack — enabling developers and players to connect safely and effortlessly across the Xsolla ecosystem. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources…",
     "hasDesc": true
@@ -21803,7 +21905,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Senior Sound Composer – Mobile Game Location: Zabytkowy Dworzec Kolejowy Kraków — Full-Time, in-office (Mon–Fri) Team: Core Development Team Your Mission As Lead Audio Designer, you will be responsible for creating the soundtrack of an entire world. From ambient loops to iconic motifs, you will design the sonic identity that makes every step, purchase, and competition feel alive. You will also help us build our in-house studio from scratch and set the creative standard for audio in location-based gaming. What You’ll Be Doing • Define the Sonic Identity: Build the audio DNA of the game — from catchy loops to adaptive soundscapes that respond to player actions and locations. • Category-Based…",
     "hasDesc": true
@@ -21827,7 +21929,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Reality Games is seeking a talented 2D Generalist Join Our Creative Team as a 2D Graphic Designer! 🎮 Do you love turning ideas into eye-catching visuals? We’re looking for a Creative 2D Graphic Designer to help us bring our mobile games to life on the App Store and Google Play. If you enjoy working on dynamic projects, creating stunning graphics in multiple styles and languages, and collaborating with a passionate team, this role is for you! Join us full-time at our stunning office located in the heart of Krakow. Situated in a historic building just steps away from the vibrant city center, our workspace blends timeless charm with modern amenities, providing an inspiring setting for your…",
     "hasDesc": true
@@ -21851,7 +21953,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Evangelist – Community is the public face of Xsolla in the game developer ecosystem, building trust, engagement, and advocacy across online and offline communities. This role focuses on technical content creation including coding, SDKs and APIs, community presence, and relationship-building to help game developers discover, adopt, and succeed with Xsolla’s products. We are looking for a specialist based in the APAC region. The ideal candidate combines strong technical expertise with excellent communication skills, thrives in partner-facing interactions, and is ready to travel regularly across the APAC region. You will act as a storyteller and connector—translating…",
     "hasDesc": true
@@ -21878,7 +21980,7 @@ window.JOBS = [
       "Unity",
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Evangelist – Integrations is a hands-on technical advocate who empowers game developers to successfully integrate Xsolla’s products and features into their games. This role blends deep technical expertise, solution-building skills, and community presence to help developers create smooth, scalable, and high-quality implementations. We are looking for a specialist based in the APAC region. The ideal candidate combines technical proficiency with strong communication skills and is motivated to support developers in building successful integrations. You will work directly with partners, lead technical workshops, create integration-focused resources, and contribute to…",
     "hasDesc": true
@@ -21902,7 +22004,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Marketing Manager executes regional developer marketing strategies to build awareness, drive adoption, and foster engagement with Xsolla’s products among game developers. This role combines regional market expertise, campaign management skills, and developer community understanding to deliver impactful marketing programs that convert interest into integrations. Working closely with Developer Evangelists, the Development Experience Director, and the global Developer Marketing Director, you will ensure that Xsolla’s voice and presence resonate in the most relevant events, channels, and communities in your region. ABOUT US Xsolla is a global commerce company with robust…",
     "hasDesc": true
@@ -21926,7 +22028,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Relations Director is a senior leader within Xsolla’s Developer Relations team, responsible for managing regional developer evangelists, driving high-impact lighthouse integration cases, and building deep, lasting engagement with the game developer community. This role blends technical expertise, community presence, and leadership to ensure that Xsolla delivers world-class experiences for developers at every touchpoint. You will lead by example, engaging directly with developers at conferences, meetups, and online communities, while mentoring your team to create exceptional developer content, integrations, and advocacy initiatives. ABOUT US Xsolla is a global…",
     "hasDesc": true
@@ -21949,7 +22051,7 @@ window.JOBS = [
     "role": "Продакт",
     "grade": "Lead",
     "spec": null,
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "HYBRID WORK MODEL: 3 DAYS PER WEEK (60%) IN OUR WROCLAW OFFICE AND 2 DAYS REMOTE About us Hi, we are Ten Square Games, and we live games! No, not a typo - but a level up from loving! We are on a mission of giving players excellent outdoor experiences on their mobiles. With global hits, such as Fishing Clash, we know how to make the best of technology, fun, and fair play. With 77 million registered players in 2025 and 300+ people on board, we keep growing and learning, having the insatiable hunger for the next success. If you also like to explore the unknown and know how to own it, we want to work with you! What is this job all about? As Head of Product (f/m/d) you’ll have the chance to…",
     "hasDesc": true,
@@ -21974,7 +22076,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU The Developer Marketing Manager executes regional developer marketing strategies to build awareness, drive adoption, and foster engagement with Xsolla’s products among game developers. This role combines regional market expertise, campaign management skills, and developer community understanding to deliver impactful marketing programs that convert interest into integrations. Working closely with Developer Evangelists, the Development Experience Director, and the global Developer Marketing Director, you will ensure that Xsolla’s voice and presence resonate in the most relevant events, channels, and communities in your region. ABOUT US Xsolla is a global commerce company with robust…",
     "hasDesc": true
@@ -21998,7 +22100,7 @@ window.JOBS = [
     "grade": "Lead",
     "spec": "Фронтенд",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "ABOUT YOU We’re seeking an ambitious Team Lead with strong communication skills, strong work ethic, and the ability and desire to work in an exciting and demanding environment. You will help us to adopt our products to the China market. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and…",
     "hasDesc": true
   },
@@ -22021,7 +22123,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU Join our dynamic International Support Team at Xsolla and play a pivotal role in ensuring seamless experiences for our global user base. As part of our multilingual support team, you'll have the exciting opportunity to assist gamers and partners around the world, helping resolve issues and build lasting relationships. If you're empathetic, love helping people, and enjoy problem-solving, this is your chance to contribute to the gaming industry in a meaningful way. Work alongside passionate professionals, interact with game developers, and make a real impact on the gaming community! ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve…",
     "hasDesc": true
@@ -22050,7 +22152,7 @@ window.JOBS = [
       "SQL",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM The Engineering & Data team builds innovative tech products and platforms to support the impressive growth of their gaming and consumer apps which allow Voodoo to stay at the forefront of the mobile gaming industry. Within the Data team, you’ll join the BI/Prediction Team…",
     "hasDesc": true
@@ -22074,7 +22176,7 @@ window.JOBS = [
     "payMin": 150000,
     "payMax": 175000,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Developer Evangelist – Community to be the public face of Xsolla in the game developer ecosystem, building trust, engagement, and advocacy across online and offline communities. This role focuses on technical content creation including coding, SDKs, and APIs, community presence, and relationship-building to help game developers discover, adopt, and succeed with Xsolla’s products. You will act as a storyteller and connector—translating complex technical concepts into accessible, inspiring content while ensuring Xsolla has a strong, credible voice in the most relevant developer spaces. ABOUT US Xsolla is a global commerce company with robust tools and services…",
     "hasDesc": true
@@ -22101,7 +22203,7 @@ window.JOBS = [
       "Unity",
       "Unreal"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT YOU We are looking for a Developer Evangelist – Integrations to be a hands-on technical advocate who empowers game developers to successfully integrate Xsolla’s products and features into their games. This role blends deep technical expertise, solution-building skills, and community presence to help developers create smooth, scalable, and high-quality implementations. You will work directly with partners, lead technical workshops, create integration-focused resources, and contribute to lighthouse cases—benchmark integrations that inspire both the industry and internal teams. ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the…",
     "hasDesc": true
@@ -22131,7 +22233,7 @@ window.JOBS = [
       "ZBrush",
       "Substance"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "As a leading mobile games developer, Jam City is looking to “level up” our talent. We’re on the hunt for innovators who consider themselves dynamic, collaborative and thrive in a fast-paced environment. PERKS & BENEFITS Unlimited Vacation, Paid Sick Days, Kin Care & Holidays* 100% Covered Medical and Company-Sponsored Dental & Vision (Plans Vary)* Life Insurance, 401k, Flexible Spending Accounts, & More* Wellness Activities & Programs 12 Weeks Paid Parental Leave* Happy Hours Company Events *Only applies to full-time positions. We are looking for a Principal 3D Generalist to work on a brand new game at the Jam City Narrative Game division. As a generalist, you are a jack of all trades. You…",
     "hasDesc": true
   },
@@ -22161,7 +22263,7 @@ window.JOBS = [
       "AWS",
       "Kubernetes"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win…",
     "hasDesc": true
@@ -22185,35 +22287,9 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Join us full-time at our stunning office located in the heart of Krakow! Situated in a historic building just steps away from the vibrant city center, our workspace blends timeless charm with modern amenities, providing an inspiring setting for your personal and professional growth. In-Game: • Design and produce 2D/3D assets, UI elements, icons, and illustrations. • Help maintain a consistent visual style across the game. • Collaborate with designers and developers. • Optimize assets for mobile performance. Marketing & Branding: • Create promotional graphics for the App Store, Google Play, social media, and ad campaigns. • Work with the product and UA teams to develop strong visual…",
-    "hasDesc": true
-  },
-  {
-    "id": "lv-xsolla-89827fb8-d3bc-4007-b459-a3020044ea06",
-    "title": "Director of Engineering, Data",
-    "company": "Xsolla",
-    "locations": [
-      "Canada"
-    ],
-    "remote": false,
-    "rkind": null,
-    "salary": "120 000 CA$ – 160 000 CA$",
-    "posted": "2025-07-01",
-    "url": "https://jobs.lever.co/xsolla/89827fb8-d3bc-4007-b459-a3020044ea06",
-    "source": "lever",
-    "site": "xsolla.com",
-    "industry": "gamedev",
-    "role": "Программирование",
-    "grade": "Lead",
-    "spec": null,
-    "payMin": 87600,
-    "payMax": 116800,
-    "stack": [],
-    "seen": "2026-12-24",
-    "hasRu": true,
-    "descShort": "ABOUT YOU You are a strategic and tactical Director of Engineering, Data, with deep expertise in data platforms and machine learning systems. You will lead a distributed team of data engineers, ML engineers, and data scientists delivering the recommendation engines, personalization systems, and data infrastructure that power products used by millions of players worldwide. The ideal candidate is a collaborative leader with strong technical foundations and a proven track record of shipping end-to-end ML systems into production. You hold the bar high for what gets shipped: reliable pipelines, reproducible models, thoughtful feature engineering, and observability built in from the start. You…",
     "hasDesc": true
   },
   {
@@ -22237,7 +22313,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Join us at Reality Games, an ambitious gaming studio based in the iconic Railway Station building in the heart of Krakow’s historic center. With over 25 million players worldwide enjoying our flagship title Landlord Real Estate Tycoon, we're now launching an exciting new project: Role Overview We're looking for a passionate and experienced Senior UI/UX Artist to help bring our vision to life. In this role, you'll play a critical part in shaping the user experience and interface of our games, working closely with the Principal UX/UI Mobile Game Artist and Head of Product. You’ll merge creative vision with user-centered design to craft engaging, intuitive, and visually compelling interfaces…",
     "hasDesc": true
@@ -22263,7 +22339,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "ABOUT VOODOO Founded in 2013, Voodoo is a tech company that creates mobile games and apps with a mission to entertain the world. Gathering 800 employees, 7 billion downloads, and over 200 million active users, Voodoo is the #3 mobile publisher worldwide in terms of downloads after Google and Meta. Our portfolio includes chart-topping games like Mob Control and Block Jam, alongside popular apps such as BeReal and Wizz. TEAM Our Growth team is a transversal entity aiming to maximize and deliver the potential of any mobile product. It combines user acquisition, creative content production, monetization, and the tech capabilities required to turn applications into global hits. With over 150…",
     "hasDesc": true
@@ -22289,7 +22365,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in animation. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As an Animator in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve close collaboration with our core teams to create fluid and expressive animations, both cinematic and gameplay-driven, that bring our characters and…",
     "hasDesc": true
@@ -22315,7 +22391,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in character art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Character Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve close collaboration with art and design teams to create detailed, visually striking, and lore-driven characters for our games. We encourage…",
     "hasDesc": true
@@ -22341,7 +22417,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in cinematic art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Cinematic Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve crafting high-quality cinematic sequences that blend storytelling, animation, lighting, and camera work to elevate the player experience.…",
     "hasDesc": true
@@ -22366,7 +22442,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in concept and 2D art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Concept and 2D Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve generating visual ideas and illustrations that guide the look and feel of characters, environments, props, and UI across our…",
     "hasDesc": true
@@ -22391,7 +22467,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in environment art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As an Environment Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve crafting immersive and detailed worlds through modular assets, terrain work, props, and scene composition to bring our environments to…",
     "hasDesc": true
@@ -22418,7 +22494,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in gameplay programming. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Gameplay Programmer in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve implementing and optimizing key gameplay systems and mechanics—from character control to AI and game interactions that shape the…",
     "hasDesc": true
@@ -22444,7 +22520,7 @@ window.JOBS = [
     "spec": "Геймплей",
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in gameplay scripting. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Gameplay Scripter in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve scripting events, quests, character behaviors, and game logic to create dynamic gameplay experiences and seamless player…",
     "hasDesc": true
@@ -22470,7 +22546,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in level design. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Level Designer in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve designing engaging, immersive, and interactive environments that support gameplay, narrative, and player exploration. We encourage you to use…",
     "hasDesc": true
@@ -22496,7 +22572,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in lighting art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Lighting Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve creating lighting that enhances atmosphere, storytelling, and player engagement while ensuring visual consistency across environments. We…",
     "hasDesc": true
@@ -22522,7 +22598,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in production. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Producer in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve coordinating teams, managing project schedules, and ensuring that development processes run smoothly and efficiently while maintaining a high level of…",
     "hasDesc": true
@@ -22548,7 +22624,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in sound design. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Sound Designer in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve creating immersive audio experiences for our games, including sound effects, environmental sounds, dialogue, and dynamic music systems. We…",
     "hasDesc": true
@@ -22574,7 +22650,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in technical animation or rigging. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Technical Animator or Rigger in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve creating and maintaining animation rigs, supporting the animation pipeline, building animation tools and logic…",
     "hasDesc": true
@@ -22599,7 +22675,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in technical art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a Technical Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve bridging the gap between art and technology, ensuring art assets are optimized, Building efficient tools and pipelines for our Art teams…",
     "hasDesc": true
@@ -22625,7 +22701,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! As a Technical QA specialist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve identifying technical issues, developing testing strategies, and working closely with our code teams. You may also contribute to automation testing efforts, helping to build and maintain test systems that ensure the stability and performance of tools, gameplay features, and other systems before they’re integrated into the game. We encourage you to use this opportunity to tell us about yourself — your background and skill! In the…",
     "hasDesc": true
@@ -22651,7 +22727,7 @@ window.JOBS = [
     "spec": null,
     "lang": "fr",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "(Version française ci-dessous) Thank you for your interest in a career at Larian Studios! We’re always looking to connect with talented and passionate developers — especially those with expertise in visual effects. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios. As a VFX Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve creating dynamic, stunning visual effects that enhance the player experience and bring magical, environmental, and cinematic moments to life. We…",
     "hasDesc": true
@@ -22674,7 +22750,7 @@ window.JOBS = [
     "role": "Продакт",
     "grade": "Senior",
     "spec": null,
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "HYBRID WORK MODEL: 3 DAYS PER WEEK (60%) IN OUR WROCLAW OFFICE AND 2 DAYS REMOTE About us Hi, we are Ten Square Games, and we live games! No, not a typo - but a level up from loving! We are on a mission of giving players excellent outdoor experiences on their mobiles. With global hits, such as Fishing Clash, we know how to make the best of technology, fun, and fair play. With 77 million registered players in 2025 and 300+ people on board, we keep growing and learning, having the insatiable hunger for the next success. If you also like to explore the unknown and know how to own it, we want to work with you! What is this job all about? We’re seeking a dynamic, data-driven thinker to join our…",
     "hasDesc": true,
@@ -22701,7 +22777,7 @@ window.JOBS = [
     "stack": [
       "C++"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games. As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for a Gameplay Programmer to join the team and help us in crafting the high calibre games our fans have come to expect. RESPONSIBILITIES • Work on all aspects of the game: gameplay, UI, audio, animation, scripting, engine features; • Deliver features ready for testing and review, no matter how many components of the game it touches; • Work together with almost all content creators to deliver required features; • Write robust, maintainable, auto-testable…",
     "hasDesc": true
@@ -22727,7 +22803,7 @@ window.JOBS = [
     "stack": [
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We're looking for Game Developers who will grow with the challenges of chart-topping games. At Bigger, Game Developer are not only software programmers, but they are also designers. Together with the Product Team, you will architect gaming experiences that will reach millions of players. While creating best-in-class feelings for our users, you’ll be solving thousands of engineering problems along the way. If you are a passionate Game Developer who loves games and shares our passion for enjoying and crafting games, come and join us! ABOUT THIS ROLE: - Build high-quality games to create amazing experience for millions of players - Involve and contribute to all aspects of game development…",
     "hasDesc": true
@@ -22754,7 +22830,7 @@ window.JOBS = [
       "Java",
       "AWS"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We're looking for a Software Engineer who will grow with the challenges of chart-topping games. Working closely with the Game Development Team, you will architect and maintain the large-scale backend architecture of mobile games that reach millions of players. While creating best-in-class feelings for our users, you’ll solve thousands of engineering problems along the way. ABOUT THIS ROLE: - Create and maintain scalable, low-latency backend services to support game and platform functionality - Analyze and improve the efficiency, scalability and stability of the system - Secure and improve game performance, reliability and security issues - Involve and contribute to all aspects of game…",
     "hasDesc": true
@@ -22780,7 +22856,7 @@ window.JOBS = [
     "stack": [
       "SQL"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We’re looking for a talented Data Analyst to help us turn data into actionable insights that will shape the future of gaming. This is your chance to be part of an exciting, high-impact project that will reach players worldwide. This role will report to the Head of Analytics. This is a full-time, in-office position based in the iconic railway station building in Krakow. If you have a knack for solving complex problems, love working with data, and want to be part of a team that’s pushing the boundaries of mobile gaming, this is the opportunity for you. Join us in creating something truly innovative and make your mark on one of the most iconic games of all time. Come build something incredible…",
     "hasDesc": true
@@ -22804,7 +22880,7 @@ window.JOBS = [
     "grade": null,
     "spec": "Данные и ML",
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "This role will report to the Head of Analytics. This is a full-time, in-office position based in the iconic railway station building in Krakow. If you thrive on solving complex challenges, love working with cutting-edge technology, and want to be part of a team shaping the future of gaming, this opportunity is for you. Join us in creating something truly innovative and make your mark on one of the most iconic games of all time. Come build something incredible with us! We Are Looking for a Machine Learning Developer to Join Our Team! This role will report to the Head of Analytics. This is a full-time, in-office position based in the iconic railway station building in Krakow. Key…",
     "hasDesc": true
@@ -22828,7 +22904,7 @@ window.JOBS = [
     "grade": "Junior",
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "If you're looking for an opportunity to level up your career, work with an amazing team, and add a truly standout experience to your portfolio, this is it! Looking for a way to kickstart your career in mobile game development? Our Junior QA Intern position is the perfect opportunity for you! As a Junior QA Intern, you'll learn the ropes of game testing and quality assurance from experienced professionals. You'll get hands-on experience with industry-standard tools, develop and execute test plans, and learn how to report and track bugs. The ideal candidate should have a basic understanding of software development, and be currently enrolled in a degree program in Computer Science, Game…",
     "hasDesc": true
@@ -22852,7 +22928,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Reality Games is seeking a talented 3D Generalist to join our Product department As a 3D Generalist, you will be responsible for creating high-quality 3D assets and animations that bring our virtual world to life. • Collaborate with the art and design teams to develop visually stunning environments and characters • Create and implement 3D models, textures, and animations for in-game assets • Optimize assets for performance while maintaining visual quality • Stay up-to-date on industry trends and best practices in 3D design and animation By blending artistic creativity with technical expertise, you’ll contribute to delivering an unforgettable experience for fans of this globally recognized…",
     "hasDesc": true
@@ -22879,7 +22955,7 @@ window.JOBS = [
     "stack": [
       "Unity"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Reality Games is a fast-growing mobile gaming company with a focus on harnessing big data to create immersive, location-based gaming experiences. We’re passionate about innovation, and we’re scaling globally with our latest project. We are looking for a talented Unity Developer to join our Product department at Reality Games. As a Unity Developer, you will be responsible for creating engaging and immersive gaming experiences for our players. You will work closely with our team to create and develop high-quality games that push the boundaries of creativity and innovation. Join Our Team and work in a one-of-a-kind office located in a beautifully, historic railway station, nestled in the heart…",
     "hasDesc": true
@@ -22904,7 +22980,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are seeking a dynamic and creative Art Director / Brand Manager to join our team, responsible for both brand partnerships and the development of advertising content for our mobile game. In this role, you will blend creative leadership with strategic business acumen to craft innovative brand integrations and impactful ads that enhance the player experience and contribute to the commercial success of the game. This is a unique opportunity for a creative visionary with experience in mobile gaming, advertising, and brand partnerships to lead both artistic direction and business development efforts, ensuring that our game is represented authentically and compellingly across all major…",
     "hasDesc": true
@@ -22931,7 +23007,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are looking for an experienced Software Engineer to join our performance marketing team. As a Software Engineer, you will modify and iterate on the gameplay to create playable ads. You will need to be creative to make games as attractive as possible for the advertising campaigns and take on considerable ownership and responsibility. You will work closely with marketing managers and artists to create playable ads that millions of people will play worldwide. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for!…",
     "hasDesc": true
@@ -22956,7 +23032,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a passionate new grad to join our team as a Performance Marketing Specialist. You will be responsible for supporting marketing goals and helping the team conduct marketing campaigns that create awareness around the product. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for! RESPONSIBILITIES • Helping in the creation, planning, and management of mobile marketing campaigns • Analyzing the effectiveness of campaigns and optimizing accordingly • Creating campaign structure, maintaining and monitoring…",
     "hasDesc": true
   },
@@ -22979,7 +23055,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a passionate Performance Marketing Specialist to join our team. As a Performance Marketing Specialist, you will be responsible for supporting marketing goals and helping the team to conduct marketing campaigns that create awareness around the product. You will also work closely with design, product, and technical teams to ensure the best execution and improvement of digital marketing strategies. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for! RESPONSIBILITIES • Helping in the creation, planning…",
     "hasDesc": true
   },
@@ -23008,7 +23084,7 @@ window.JOBS = [
       "C#",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "About Spyke Games We are a leading mobile gaming company founded by gaming veterans who have built and scaled massive gaming businesses for the past decade. We want to build the next generation of mobile game franchises to be played by millions of people around the globe for years. We are bringing together the smartest, the most talented and ‘fun to work with’ group of people united around this single mission. Fostered with team spirit and collaboration, we strive to create a passionate, energetic and eager to learn “geek” culture focused on games. We’re hiring extraordinary people to help, build and grow mobile games and to dream up new ideas that will reach millions around the world. In…",
     "hasDesc": true
@@ -23032,7 +23108,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "Reality Games is a fast-growing mobile game studio that uses real-world data to create innovative and addictive games. Our first hit, Landlord Real Estate Tycoon, has already attracted over 20 million players! 🎮 As our team continues to grow, we’re currently looking for a Junior Customer Support Specialist to join our Growth Team - someone eager to develop their skills while managing a community of over 4 million players (and counting!). It's a full-time, work-from-office position in the historical railway station building in Kraków. Your responsibilities: • Resolving player issues • Managing Discord and engaging with the community • Supporting in-game events and LiveOps • Optimizing…",
     "hasDesc": true
@@ -23057,7 +23133,7 @@ window.JOBS = [
     "spec": null,
     "reloc": true,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We’re looking for a Game Designer to join our team on-site in our Kraków office, located in the historic building of the Old Kraków Train Station. This unique workspace fosters creativity and collaboration, perfectly aligning with the close-knit teamwork we value. To support candidates relocating to Kraków, we’re offering a relocation package. More details about this will be shared during the recruitment process. Responsibilities • Design and balance core gameplay mechanics, systems, and progression loops. • Create feature specs and documentation for new game systems, events, and content. • Collaborate closely with developers, artists, and producers to bring your ideas to life. • Use data…",
     "hasDesc": true
@@ -23085,7 +23161,7 @@ window.JOBS = [
       "Unity",
       "C#"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are looking for a passionate new grad to join our team as a Software Engineer. This is an exciting opportunity to contribute to all areas of game development, including programming graphics, game logic, and user interface using Unity. It is not required to have prior game development experience since we believe a competent software engineer can develop great things in any field. You will work effectively as part of a multi-disciplinary team of engineers, artists, and game designers to create games that will be played by millions of people all around the world. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If…",
     "hasDesc": true
@@ -23111,7 +23187,7 @@ window.JOBS = [
     "stack": [
       "Photoshop"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for a passionate Illustrator to join our Marketing team. As an Illustrator, you will create characters, environments, and objects from concept to final artwork. In the studio, you will work closely with the marketing team and motion graphic designers to create ads that millions of people will watch daily. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for! RESPONSIBILITIES • Developing visual concepts and ideas for new ads • Creating appealing characters, environments, and objects • Working on the…",
     "hasDesc": true
   },
@@ -23134,7 +23210,7 @@ window.JOBS = [
     "grade": null,
     "spec": null,
     "stack": [],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "descShort": "We are looking for an experienced Visual Development Artist to join our team. As a Visual Development Artist, you will develop the look for characters, environments, and game items. In the studio, you will work closely with the engineers, game designers, and other artists to create games that will be played by millions of people all around the world. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for! RESPONSIBILITIES • Developing visual concepts and ideas for games • Creating character concepts including model sheets…",
     "hasDesc": true
   },
@@ -23162,7 +23238,7 @@ window.JOBS = [
       "C#",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are looking for a passionate Game Developer to join our team. You will contribute to all areas of game development, including programming of graphics, game logic, and user interface using Unity. You will work effectively as part of a multi-disciplinary team of developers, artists, and game designers to create games that will be played by millions of people all around the world. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a fast-growing company, you might be the person we are looking for! RESPONSIBILITIES • Designing, implementing, and testing game features • Delivering…",
     "hasDesc": true
@@ -23191,7 +23267,7 @@ window.JOBS = [
       "C#",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are looking for a passionate Software Engineer to join our team. You will contribute to all areas of game development, including programming of graphics, game logic, and user interface using Unity. It is not required to have prior game development experience since we believe a competent software engineer can develop great things in any field. You will work effectively as part of a multi-disciplinary team of engineers, artists, and game designers to create games that will be played by millions of people all around the world. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a…",
     "hasDesc": true
@@ -23220,7 +23296,7 @@ window.JOBS = [
       "C#",
       "Java"
     ],
-    "seen": "2026-12-24",
+    "seen": "2026-12-25",
     "hasRu": true,
     "descShort": "We are looking for a Senior Software Engineer to join our team. You will contribute to all areas of game development, including programming of graphics, game logic, and user interface using Unity. It is not required to have prior game development experience since we believe a competent software engineer can develop great things in any field. You will work effectively as part of a multi-disciplinary team of engineers, artists and game designers to create games that will be played by millions of people all around the world. At Dream Games, all team members have a genuine chance to contribute to the final product and have an impact on the company. If you want to be a team member of a…",
     "hasDesc": true
